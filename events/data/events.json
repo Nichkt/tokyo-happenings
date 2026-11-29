@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-11-28T19:00:05Z",
+ "generatedAt": "2026-11-29T19:26:07Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-11-29",
- "until": "2027-02-21",
+ "from": "2026-11-30",
+ "until": "2027-02-22",
  "regions": [
   {
    "id": "ADACHI",
@@ -191,7 +191,7 @@
   },
   {
    "name": "Arakawa City events",
-   "events": 6
+   "events": 5
   },
   {
    "name": "asakusajinja.jp",
@@ -199,11 +199,11 @@
   },
   {
    "name": "Chofu City events",
-   "events": 3
+   "events": 2
   },
   {
    "name": "Edogawa City events",
-   "events": 5
+   "events": 2
   },
   {
    "name": "Fuchu City events",
@@ -211,7 +211,7 @@
   },
   {
    "name": "GO TOKYO",
-   "events": 16
+   "events": 14
   },
   {
    "name": "Kita City events",
@@ -227,19 +227,15 @@
   },
   {
    "name": "Minato City events",
-   "events": 3
+   "events": 2
   },
   {
    "name": "Nerima City sightseeing events",
    "events": 2
   },
   {
-   "name": "Ota City events",
-   "events": 1
-  },
-  {
    "name": "Setagaya City events",
-   "events": 5
+   "events": 2
   },
   {
    "name": "Suginami City events",
@@ -247,7 +243,7 @@
   },
   {
    "name": "Tachikawa City events",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Taito City events",
@@ -255,11 +251,11 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 132
+   "events": 123
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 22
+   "events": 21
   },
   {
    "name": "Tokyo Weekender",
@@ -275,7 +271,7 @@
   },
   {
    "name": "Yoyogi Park Events & Festivals",
-   "events": 2
+   "events": 1
   }
  ],
  "events": [
@@ -312,31 +308,6 @@
    },
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 3,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "7575ddb684",
-   "series": "b71f39777c",
-   "title": "Koyo Autumn Leaves Festival 2026",
-   "start": "2026-10-29",
-   "end": "2026-11-29",
-   "dates": "Oct 29–Nov 29",
-   "region": "TAMA",
-   "category": "SEASONAL",
-   "url": "https://www.gotokyo.org/en/spot/ev070/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev070/images/ev070_gd10075_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-10-29",
-    "end": "2026-11-30",
-    "notes": "https://www.gotokyo.org/en/spot/ev070/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
   },
   {
@@ -694,39 +665,6 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T00:00:30Z"
-  },
-  {
-   "id": "cc924945cc",
-   "series": "98a07b9124",
-   "title": "Fuji-Kawaguchiko Fall Leaves Festival",
-   "start": "2026-11-07",
-   "end": "2026-11-29",
-   "startMinute": 540,
-   "endMinute": 1260,
-   "dates": "Nov 7–29",
-   "time": "9 AM–9 PM",
-   "place": "Kawaguchi",
-   "placeLines": "Kawaguchi",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Revel in a traditional Japanese festival under the autumn leaves.",
-   "description": "Revel in a traditional Japanese festival under the autumn leaves. Crowds will flock to the food, performances and illuminations.",
-   "url": "https://tokyocheapo.com/events/fuji-kawaguchiko-fall-leaves-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/07/mt-fuji-kawaguchiko-iStock-881331810-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Kawaguchi",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-07",
-    "end": "2026-11-30",
-    "notes": "Hours: 9 AM–9 PM\n\nRevel in a traditional Japanese festival under the autumn leaves.\n\nhttps://tokyocheapo.com/events/fuji-kawaguchiko-fall-leaves-festival/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z"
   },
   {
    "id": "ca3214f5c3",
@@ -1215,70 +1153,6 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "08821cb4bc",
-   "series": "181e3fb20f",
-   "title": "Meiji Jingu Gaien Autumn Leaves Illumination",
-   "start": "2026-11-21",
-   "end": "2026-11-29",
-   "startMinute": 990,
-   "endMinute": 1170,
-   "dates": "Nov 21–29",
-   "time": "4:30–7:30 PM",
-   "place": "Jingugaien",
-   "placeLines": "Jingugaien",
-   "region": "SHIBUYA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "In late fall the ginkgo trees in Meiji Jingu Shrine's outer gardens turn bright yellow.",
-   "url": "https://tokyocheapo.com/events/jingugaien-itcho-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/11/meiji-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Jingugaien",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-21",
-    "end": "2026-11-30",
-    "notes": "Hours: 4:30–7:30 PM\n\nIn late fall the ginkgo trees in Meiji Jingu Shrine's outer gardens turn bright yellow.\n\nhttps://tokyocheapo.com/events/jingugaien-itcho-festival/"
-   },
-   "firstSeen": "2026-11-16T21:06:45Z"
-  },
-  {
-   "id": "f53505404e",
-   "series": "8ad2e4d8d7",
-   "title": "Roof Park Art Fes on the KK Line (Tokyo Sky Corridor)",
-   "start": "2026-11-21",
-   "end": "2026-11-29",
-   "startMinute": 1020,
-   "endMinute": 1230,
-   "dates": "Nov 21–29",
-   "time": "5–8:30 PM",
-   "place": "Ginza",
-   "placeLines": "Ginza",
-   "region": "CHUO",
-   "category": "COMMUNITY",
-   "cost": "¥800 – ¥1,500",
-   "free": false,
-   "summary": "Glowing sculptures and a timber-and-acrobats circus on Ginza's retired expressway, open on foot for nine nights.",
-   "url": "https://tokyocheapo.com/events/roof-park-art-fes-kk-line/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/kk-line-roof-park-art-fes-halo-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ginza",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-21",
-    "end": "2026-11-30",
-    "notes": "Hours: 5–8:30 PM\n\nGlowing sculptures and a timber-and-acrobats circus on Ginza's retired expressway, open on foot for nine nights.\n\nhttps://tokyocheapo.com/events/roof-park-art-fes-kk-line/"
-   },
-   "firstSeen": "2026-11-10T18:43:58Z"
-  },
-  {
    "id": "09a62b219e",
    "series": "3a1952c44c",
    "title": "Chiikawa Christmas Market",
@@ -1337,36 +1211,6 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "8b2e2ec05d",
-   "series": "f0d69867b6",
-   "title": "JVA Festa",
-   "start": "2026-11-25",
-   "end": "2026-11-29",
-   "startMinute": 840,
-   "endMinute": 1140,
-   "dates": "Nov 25–29",
-   "time": "2–7 PM",
-   "place": "Chofu City Green Hall",
-   "placeLines": "Chofu City Green Hall\n2-47-1 Kojimacho, Chofu",
-   "region": "TAMA",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Experience film and television art exhibitions featuring actual set displays, costumes, wigs, and prop fittings.",
-   "url": "https://www.city.chofu.lg.jp/040040/p024006.html",
-   "sources": [
-    "Chofu City events"
-   ],
-   "map": "Chofu City Green Hall, 2-47-1 Kojimacho, Chofu",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-25",
-    "end": "2026-11-30",
-    "notes": "Hours: 2–7 PM\n\nExperience film and television art exhibitions featuring actual set displays, costumes, wigs, and prop fittings.\n\nhttps://www.city.chofu.lg.jp/040040/p024006.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
    "id": "741c3e9a96",
@@ -1438,68 +1282,6 @@
    "changed": "2026-11-17T19:56:05Z"
   },
   {
-   "id": "dc72031e4f",
-   "series": "d6c05112bf",
-   "title": "Takahashi Korekiyo Memorial Park Light-up",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "startMinute": 1020,
-   "endMinute": 1200,
-   "dates": "Nov 26–29",
-   "time": "5–8 PM",
-   "place": "Takahashi Korekiyo Memorial Park, Minato",
-   "placeLines": "Takahashi Korekiyo Memorial Park, Minato\n7-3-39 Akasaka, Minato",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "This autumn illumination event features art displays, music performances, and traditional food offerings.",
-   "url": "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1126korekiyo.html",
-   "image": "https://www.city.minato.tokyo.jp/images/182237/20261112135723.jpg",
-   "imageCredit": "Minato City events",
-   "sources": [
-    "Minato City events"
-   ],
-   "map": "Takahashi Korekiyo Memorial Park, 7-3-39 Akasaka, Minato",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-26",
-    "end": "2026-11-30",
-    "notes": "Hours: 5–8 PM\n\nThis autumn illumination event features art displays, music performances, and traditional food offerings.\n\nhttps://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1126korekiyo.html"
-   },
-   "firstSeen": "2026-11-12T18:59:59Z"
-  },
-  {
-   "id": "bbe8299337",
-   "series": "aa50c11e3c",
-   "title": "Ikebukuro Egg Festival 2026",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "dates": "Nov 27–29",
-   "place": "Ikebukuro",
-   "placeLines": "Ikebukuro",
-   "region": "TOSHIMA",
-   "category": "COMMUNITY",
-   "cost": "¥1,500 (advance sales)",
-   "free": false,
-   "summary": "A celebration of raw eggs on rice, this unique festival is a simple ode to the much-loved dish of tamago kake gohan and offers an all-you-can-eat eggsperience...",
-   "description": "A celebration of raw eggs on rice, this unique festival is a simple ode to the much-loved dish of tamago kake gohan and offers an all-you-can-eat eggsperience with eggs from across the country!",
-   "url": "https://tokyocheapo.com/events/ikebukuro-egg-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/10/kake-gohan-egg-iStock-980229342-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ikebukuro",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-27",
-    "end": "2026-11-30",
-    "notes": "A celebration of raw eggs on rice, this unique festival is a simple ode to the much-loved dish of tamago kake gohan and offers an all-you-can-eat eggsperience...\n\nhttps://tokyocheapo.com/events/ikebukuro-egg-festival/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z"
-  },
-  {
    "id": "ac42fe8715",
    "series": "72091a6632",
    "title": "Otaguro Park Autumn Illumination",
@@ -1529,31 +1311,6 @@
    "firstSeen": "2026-11-10T18:43:58Z"
   },
   {
-   "id": "ba598c747e",
-   "series": "0951ca2f84",
-   "title": "52nd Kutsu no Megumi Shoe Festival",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "dates": "Nov 28–29",
-   "region": "TAITO",
-   "category": "COMMUNITY",
-   "url": "https://www.gotokyo.org/en/spot/ev108/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev108/images/ev108_main_pxfree_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-28",
-    "end": "2026-11-30",
-    "notes": "https://www.gotokyo.org/en/spot/ev108/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "268748a0f8",
    "series": "ea1d53b15c",
    "title": "Adachi Luminous Night Festival 2026",
@@ -1577,75 +1334,6 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "f269cb704e",
-   "series": "7ea4673e37",
-   "title": "Philippine Festival",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "startMinute": 540,
-   "endMinute": 1200,
-   "dates": "Nov 28–29",
-   "time": "9 AM–8 PM",
-   "place": "Yoyogi",
-   "placeLines": "Yoyogi",
-   "region": "SHIBUYA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of Japan's biggest events of the year celebrating the Philippines.",
-   "url": "https://tokyocheapo.com/events/philippine-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2014/07/77e90bc29b96-philippine_festival-1-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo",
-    "Yoyogi Park Events & Festivals"
-   ],
-   "map": "Yoyogi",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-28",
-    "end": "2026-11-30",
-    "notes": "Hours: 9 AM–8 PM\n\nOne of Japan's biggest events of the year celebrating the Philippines.\n\nhttps://tokyocheapo.com/events/philippine-festival/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "39a85f68a0",
-   "series": "ffd84e0dd2",
-   "title": "UNU Farmers Market",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Nov 28–29",
-   "time": "10 AM–4 PM",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "FARMERS",
-   "cost": "Free",
-   "free": true,
-   "summary": "Pick up fresh veg and much, much more.",
-   "url": "https://tokyocheapo.com/events/unu-farmers-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub6-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-28",
-    "end": "2026-11-30",
-    "notes": "Hours: 10 AM–4 PM\n\nPick up fresh veg and much, much more.\n\nhttps://tokyocheapo.com/events/unu-farmers-market/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-11-25T20:32:05Z"
   },
   {
    "id": "d36efd1219",
@@ -1681,38 +1369,6 @@
    "firstSeen": "2026-11-12T18:59:59Z"
   },
   {
-   "id": "e352accb98",
-   "series": "a5e52b2aa6",
-   "title": "Arakawa Kirakira Parade",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "startMinute": 1020,
-   "endMinute": 1050,
-   "dates": "Nov 28–29",
-   "time": "5–5:30 PM",
-   "place": "Arakawa Yuen",
-   "placeLines": "Arakawa Yuen\n6-35-11 Nishiogu, Arakawa",
-   "region": "ARAKAWA",
-   "category": "SEASONAL",
-   "cost": "Park admission fee",
-   "free": false,
-   "summary": "Illuminated electric bicycles parade through the glowing park grounds playing music.",
-   "url": "https://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade11.html",
-   "image": "https://www.city.arakawa.tokyo.jp/images/40379/parado.jpg",
-   "imageCredit": "Arakawa City events",
-   "sources": [
-    "Arakawa City events"
-   ],
-   "map": "Arakawa Yuen, 6-35-11 Nishiogu, Arakawa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-28",
-    "end": "2026-11-30",
-    "notes": "Hours: 5–5:30 PM\n\nIlluminated electric bicycles parade through the glowing park grounds playing music.\n\nhttps://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade11.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
    "id": "915ce8ced9",
    "series": "e095cb9e2d",
    "title": "Hagiyama Park Autumn Leaves Light-Up",
@@ -1742,356 +1398,6 @@
     "notes": "Hours: 5:30–8:30 PM\n\nFree: more than 100 Japanese maples lit up in a dark Kodaira park, a few minutes from the station.\n\nhttps://tokyocheapo.com/events/hagiyama-park-autumn-light-up/"
    },
    "firstSeen": "2026-11-09T21:29:49Z"
-  },
-  {
-   "id": "e0ad76cb18",
-   "series": "929fda09e1",
-   "title": "[OPEN] Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "dates": "Sun, Nov 29",
-   "place": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-29",
-    "end": "2026-11-30",
-    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-28T19:00:05Z"
-  },
-  {
-   "id": "1f8e08079f",
-   "series": "08f85f3e39",
-   "title": "Hanazono Shrine Antique Market",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 420,
-   "endMinute": 960,
-   "dates": "Sun, Nov 29",
-   "time": "7 AM–4 PM",
-   "place": "Shinjuku",
-   "placeLines": "Shinjuku",
-   "region": "SHINJUKU",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Blue skies are the perfect time to visit this small antique fair.",
-   "description": "Blue skies are the perfect time to visit this small antique fair. Enjoy some casual browsing without the pressure and noise of the larger markets.",
-   "url": "https://tokyocheapo.com/events/hanazono-antique-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Tokyo-flea-market-iStock-844908670-gyro-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shinjuku",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-28T22:00:00Z",
-    "end": "2026-11-29T07:00:00Z",
-    "notes": "Blue skies are the perfect time to visit this small antique fair.\n\nhttps://tokyocheapo.com/events/hanazono-antique-market/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-24T21:23:02Z"
-  },
-  {
-   "id": "406f77c111",
-   "series": "1c25df1276",
-   "title": "Japanese Red Cross Soshigaya Bazaar",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 600,
-   "endMinute": 720,
-   "dates": "Sun, Nov 29",
-   "time": "10 AM–12 PM",
-   "place": "Soshigakudai Station Square, Setagaya",
-   "placeLines": "Soshigakudai Station Square, Setagaya\nSoshigaya 1-8-12, Setagaya",
-   "region": "SETAGAYA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Find a variety of second-hand goods and daily necessities at this charity bazaar.",
-   "url": "https://www.city.setagaya.lg.jp/01026/33928.html",
-   "sources": [
-    "Setagaya City events"
-   ],
-   "map": "Soshigakudai Station Square, Soshigaya 1-8-12, Setagaya",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T01:00:00Z",
-    "end": "2026-11-29T03:00:00Z",
-    "notes": "Find a variety of second-hand goods and daily necessities at this charity bazaar.\n\nhttps://www.city.setagaya.lg.jp/01026/33928.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "0b567ffbb6",
-   "series": "59fcfded65",
-   "title": "Kyopura Puratto Autumn Festival",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 600,
-   "endMinute": 870,
-   "dates": "Sun, Nov 29",
-   "time": "10 AM–2:30 PM",
-   "place": "Kyodo Plaza Koiwa, Edogawa",
-   "placeLines": "Kyodo Plaza Koiwa, Edogawa\n2-14-17 Kitakoiwa, Edogawa",
-   "region": "EDOGAWA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "Children can enjoy various game booths, food stalls with autumn flavors, futsal experiences, and a mini planetarium.",
-   "url": "https://www.city.edogawa.tokyo.jp/event/kpk-fall.html",
-   "image": "https://www.city.edogawa.tokyo.jp/images/74948/1.jpg",
-   "imageCredit": "Edogawa City events",
-   "sources": [
-    "Edogawa City events"
-   ],
-   "map": "Kyodo Plaza Koiwa, 2-14-17 Kitakoiwa, Edogawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T01:00:00Z",
-    "end": "2026-11-29T05:30:00Z",
-    "notes": "Children can enjoy various game booths, food stalls with autumn flavors, futsal experiences, and a mini planetarium.\n\nhttps://www.city.edogawa.tokyo.jp/event/kpk-fall.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "51240a8656",
-   "series": "4a6e10eaf3",
-   "title": "Ota Welfare Festival En Market",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sun, Nov 29",
-   "time": "10 AM–4 PM",
-   "place": "Ota City Industrial Plaza PiO",
-   "placeLines": "Ota City Industrial Plaza PiO\n1-20-20 Minamikamata, Ota",
-   "region": "OTA",
-   "category": "COMMUNITY",
-   "summary": "Visitors can buy sweets and crafts made at local facilities and enjoy food at a welfare café.",
-   "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/sagyo_seihin/jishuseisanhin_aroma.html",
-   "sources": [
-    "Ota City events"
-   ],
-   "map": "Ota City Industrial Plaza PiO, 1-20-20 Minamikamata, Ota",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T01:00:00Z",
-    "end": "2026-11-29T07:00:00Z",
-    "notes": "Visitors can buy sweets and crafts made at local facilities and enjoy food at a welfare café.\n\nhttps://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/sagyo_seihin/jishuseisanhin_aroma.html"
-   },
-   "firstSeen": "2026-11-26T20:17:43Z"
-  },
-  {
-   "id": "00ebc70f56",
-   "series": "b49a01aed8",
-   "title": "Recycle World in Tobu",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 600,
-   "endMinute": 840,
-   "dates": "Sun, Nov 29",
-   "time": "10 AM–2 PM",
-   "place": "Tobu Kumin-kan Parking Lot and Surrounding Roads, Edogawa",
-   "placeLines": "Tobu Kumin-kan Parking Lot and Surrounding Roads, Edogawa\n1-17-1 Higashimizue, Edogawa",
-   "region": "EDOGAWA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy a flea market, food stands, food drives, and local Komatsuna vegetable sales.",
-   "url": "https://www.city.edogawa.tokyo.jp/event/261129recycle.html",
-   "image": "https://www.city.edogawa.tokyo.jp/images/75159/recycle.jpg",
-   "imageCredit": "Edogawa City events",
-   "sources": [
-    "Edogawa City events"
-   ],
-   "map": "Tobu Kumin-kan Parking Lot and Surrounding Roads, 1-17-1 Higashimizue, Edogawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T01:00:00Z",
-    "end": "2026-11-29T05:00:00Z",
-    "notes": "Enjoy a flea market, food stands, food drives, and local Komatsuna vegetable sales.\n\nhttps://www.city.edogawa.tokyo.jp/event/261129recycle.html"
-   },
-   "firstSeen": "2026-11-11T17:49:00Z"
-  },
-  {
-   "id": "371512a7ea",
-   "series": "dfad03d378",
-   "title": "Soshigaya Recycle Fair",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 600,
-   "endMinute": 720,
-   "dates": "Sun, Nov 29",
-   "time": "10 AM–12 PM",
-   "place": "Soshigakudai Station Square, Setagaya",
-   "placeLines": "Soshigakudai Station Square, Setagaya\nSoshigaya 1-8-11, Setagaya",
-   "region": "SETAGAYA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Browse a flea market, try repair services for toys and umbrellas, and join recycling quizzes.",
-   "url": "https://www.city.setagaya.lg.jp/01026/33244.html",
-   "image": "https://www.city.setagaya.lg.jp/images/33244/recycle_mark.png",
-   "imageCredit": "Setagaya City events",
-   "sources": [
-    "Setagaya City events"
-   ],
-   "map": "Soshigakudai Station Square, Soshigaya 1-8-11, Setagaya",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T01:00:00Z",
-    "end": "2026-11-29T03:00:00Z",
-    "notes": "Browse a flea market, try repair services for toys and umbrellas, and join recycling quizzes.\n\nhttps://www.city.setagaya.lg.jp/01026/33244.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "7b27721f6c",
-   "series": "47a41ffaae",
-   "title": "Seijo Community Cultural Festival",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 630,
-   "endMinute": 870,
-   "dates": "Sun, Nov 29",
-   "time": "10:30 AM–2:30 PM",
-   "place": "Kinuta General Branch Office and Seijo Hall, Setagaya",
-   "placeLines": "Kinuta General Branch Office and Seijo Hall, Setagaya\nSeijo 6-2-1, Setagaya",
-   "region": "SETAGAYA",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Generations come together for stage performances, food corners, and kids' activities.",
-   "url": "https://www.city.setagaya.lg.jp/01051/20700.html",
-   "image": "https://www.city.setagaya.lg.jp/images/20700/img_1047.jpg",
-   "imageCredit": "Setagaya City events",
-   "sources": [
-    "Setagaya City events"
-   ],
-   "map": "Kinuta General Branch Office and Seijo Hall, Seijo 6-2-1, Setagaya",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T01:30:00Z",
-    "end": "2026-11-29T05:30:00Z",
-    "notes": "Generations come together for stage performances, food corners, and kids' activities.\n\nhttps://www.city.setagaya.lg.jp/01051/20700.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "a7b682e848",
-   "series": "57d8d5343d",
-   "title": "Youth Carnival",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 660,
-   "endMinute": 1080,
-   "dates": "Sun, Nov 29",
-   "time": "11 AM–6 PM",
-   "place": "Komatsugawa Elementary School yard and surrounding areas, Edogawa",
-   "placeLines": "Komatsugawa Elementary School yard and surrounding areas, Edogawa",
-   "region": "EDOGAWA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "This lively neighborhood festival features portable shrines, food stalls, stage performances, and family-friendly activities.",
-   "url": "https://www.city.edogawa.tokyo.jp/event/46seikani.html",
-   "image": "https://www.city.edogawa.tokyo.jp/images/73673/mikoshi.jpg",
-   "imageCredit": "Edogawa City events",
-   "sources": [
-    "Edogawa City events"
-   ],
-   "map": "Komatsugawa Elementary School yard and surrounding areas, Edogawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T02:00:00Z",
-    "end": "2026-11-29T09:00:00Z",
-    "notes": "This lively neighborhood festival features portable shrines, food stalls, stage performances, and family-friendly activities.\n\nhttps://www.city.edogawa.tokyo.jp/event/46seikani.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "a14ff318d9",
-   "series": "e432bf26a4",
-   "title": "Takamatsuri Neo Autumn Festival",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 780,
-   "endMinute": 960,
-   "dates": "Sun, Nov 29",
-   "time": "1–4 PM",
-   "place": "Takamatsu Gakushukan, Tachikawa",
-   "placeLines": "Takamatsu Gakushukan, Tachikawa\n3-22-5 Takamatsu-cho, Tachikawa",
-   "region": "TAMA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "political": true,
-   "summary": "Children can enjoy traditional games, craft activities, stamp rallies, and dances planned by university students.",
-   "url": "https://www.city.tachikawa.lg.jp/event/e-kouza/1028617.html",
-   "sources": [
-    "Tachikawa City events"
-   ],
-   "map": "Takamatsu Gakushukan, 3-22-5 Takamatsu-cho, Tachikawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T04:00:00Z",
-    "end": "2026-11-29T07:00:00Z",
-    "notes": "Children can enjoy traditional games, craft activities, stamp rallies, and dances planned by university students.\n\nhttps://www.city.tachikawa.lg.jp/event/e-kouza/1028617.html"
-   },
-   "firstSeen": "2026-11-06T07:18:52Z"
-  },
-  {
-   "id": "841f64ba4f",
-   "series": "279a3857c4",
-   "title": "Edo Wave 2026: Tokyo International Music Fest",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "startMinute": 870,
-   "endMinute": 1320,
-   "dates": "Sun, Nov 29",
-   "time": "2:30–10 PM",
-   "place": "Kabukicho",
-   "placeLines": "Kabukicho",
-   "region": "SHINJUKU",
-   "category": "CULTURAL",
-   "free": false,
-   "summary": "Explore some of Tokyo's best music and art at this unique music event.",
-   "url": "https://tokyocheapo.com/events/edo-wave/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/09/upload-3-362x193.png",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Kabukicho",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-29T05:30:00Z",
-    "end": "2026-11-29T13:00:00Z",
-    "notes": "Explore some of Tokyo's best music and art at this unique music event.\n\nhttps://tokyocheapo.com/events/edo-wave/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "624f635193",
