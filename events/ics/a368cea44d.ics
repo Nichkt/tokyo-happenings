@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a368cea44d-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART:20261206T020000Z
+DTEND:20261206T080000Z
+SUMMARY:Tokyo Nakano Show
+LOCATION:Nakano
+DESCRIPTION:Nakano Station is getting a new west gate (and finally an eleva
+ tor)\, and the neighborhood is celebrating with a street festival: stages\
+ , workshops\, and food...\n\nhttps://tokyocheapo.com/events/tokyo-nakano-s
+ how/
+URL:https://tokyocheapo.com/events/tokyo-nakano-show/
+END:VEVENT
+END:VCALENDAR

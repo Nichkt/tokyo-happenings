@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5d48050cd-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART:20261212T020000Z
+DTEND:20261212T090000Z
+SUMMARY:Responsible Marché: Xmas Edition
+LOCATION:Meguro
+DESCRIPTION:Ethical gifts\, organic food\, and workshops at a free Christma
+ s market in Meguro.\n\nhttps://tokyocheapo.com/events/responsible-marche-c
+ hristmas/
+URL:https://tokyocheapo.com/events/responsible-marche-christmas/
+END:VEVENT
+END:VCALENDAR

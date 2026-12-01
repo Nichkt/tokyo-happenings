@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5f7b311dbe-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Ueno Antique Market
+LOCATION:Ueno Park\, Taito
+DESCRIPTION:Browse and purchase vintage items\, antiques\, and unique colle
+ ctibles at the park.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/tou
+ buk/ueno/event
+URL:https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
+END:VEVENT
+END:VCALENDAR

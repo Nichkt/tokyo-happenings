@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bf0f3e0a2e-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Hatsumode
+DESCRIPTION:https://www.gotokyo.org/en/spot/ev110/index.html
+URL:https://www.gotokyo.org/en/spot/ev110/index.html
+END:VEVENT
+END:VCALENDAR

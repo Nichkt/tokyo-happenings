@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4982f8316-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:Daruma-ichi (Fair)
+DESCRIPTION:https://www.gotokyo.org/en/spot/ev177/index.html
+URL:https://www.gotokyo.org/en/spot/ev177/index.html
+END:VEVENT
+END:VCALENDAR

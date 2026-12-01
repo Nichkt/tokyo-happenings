@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9c36dbca1f-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:World Christmas Festival
+LOCATION:Ueno Park\, Taito
+DESCRIPTION:Celebrate the holiday season with international food and festiv
+ e goods from around the world.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/j
+ imusho/toubuk/ueno/event
+URL:https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
+END:VEVENT
+END:VCALENDAR

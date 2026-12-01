@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc894d6659-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Mt. Takao Light-Welcoming Festival
+DESCRIPTION:https://www.gotokyo.org/en/spot/ev182/index.html
+URL:https://www.gotokyo.org/en/spot/ev182/index.html
+END:VEVENT
+END:VCALENDAR

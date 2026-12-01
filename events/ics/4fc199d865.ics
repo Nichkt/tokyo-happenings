@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4fc199d865-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:Dig Shibuya Art and Tech Festival
+LOCATION:Shibuya
+DESCRIPTION:Art and tech take over Shibuya's streets and screens for four d
+ ays\, mostly for free.\n\nhttps://tokyocheapo.com/events/dig-shibuya/
+URL:https://tokyocheapo.com/events/dig-shibuya/
+END:VEVENT
+END:VCALENDAR

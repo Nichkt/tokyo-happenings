@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4b661d8f8c-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Minato Blossom Festa
+LOCATION:TBS Akasaka Sacas Plaza\, 5-3-6 Akasaka\, Minato
+DESCRIPTION:Experience global cultures and connections through booths and p
+ erformances.\n\nhttps://www.city.minato.tokyo.jp/kouhou/event/20261212-blo
+ ssomfesta.html
+URL:https://www.city.minato.tokyo.jp/kouhou/event/20261212-blossomfesta.htm
+ l
+END:VEVENT
+END:VCALENDAR

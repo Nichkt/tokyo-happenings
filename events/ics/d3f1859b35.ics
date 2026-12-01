@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d3f1859b35-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:WaiWai Festival
+LOCATION:Fuchu City Plaza\, Foris\, and Keyaki Namiki-dori
+DESCRIPTION:Hours: 10 AM–5 PM\n\nThis festival features art exhibitions\,
+  musical performances\, handmade goods sales\, and adaptive sports experie
+ nces.\n\nhttps://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html
+URL:https://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html
+END:VEVENT
+END:VCALENDAR

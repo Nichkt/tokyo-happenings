@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5d1ababbd-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART:20261206T013000Z
+DTEND:20261206T063000Z
+SUMMARY:Winter Wanpaku Festival
+LOCATION:Wanpaku Tengoku\, 1-47-8 Oshiage\, Sumida
+DESCRIPTION:Children can enjoy DIY crafts\, making kiritanpo\, vegetable ta
+ sting\, and play equipment.\n\nhttps://www.city.sumida.lg.jp/eventcalendar
+ /kodomo_kosodate/251011akiwanpakufes.html
+URL:https://www.city.sumida.lg.jp/eventcalendar/kodomo_kosodate/251011akiwa
+ npakufes.html
+END:VEVENT
+END:VCALENDAR

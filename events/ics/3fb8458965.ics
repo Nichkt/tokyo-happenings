@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3fb8458965-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:Taito City Cultural Festival
+LOCATION:Lifelong Learning Center\, Taito
+DESCRIPTION:Hours: 9:30 AM–4:30 PM\n\nLocal groups showcase stage perform
+ ances\, art exhibits\, and traditional tea ceremonies.\n\nhttps://www.city
+ .taito.lg.jp/gakushu/shogaigakushu/kozaeventannai/bunkakatsudo/58bunkasai.
+ html
+URL:https://www.city.taito.lg.jp/gakushu/shogaigakushu/kozaeventannai/bunka
+ katsudo/58bunkasai.html
+END:VEVENT
+END:VCALENDAR

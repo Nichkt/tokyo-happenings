@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1050ed605e-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART:20261212T010000Z
+DTEND:20261212T070000Z
+SUMMARY:Ikebukuro Transportation Festival
+LOCATION:Ikebukuro Nishi-guchi Park Global Ring\, 1-8-26 Nishi-ikebukuro\, 
+ Toshima
+DESCRIPTION:Enjoy bus displays\, quiz contests\, stamp rallies\, and childr
+ en's driver uniform photo sessions.\n\nhttps://www.city.toshima.lg.jp/333/
+ machizukuri/kotsu/bus/2610060942.html
+URL:https://www.city.toshima.lg.jp/333/machizukuri/kotsu/bus/2610060942.htm
+ l
+END:VEVENT
+END:VCALENDAR

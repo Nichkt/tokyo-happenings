@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c9197a3671-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261201T000957Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Pieroth Wine Experience Christmas at Tokyo Midtown Hibiya
+LOCATION:Hibiya
+DESCRIPTION:Hours: 11 AM–9 PM\n\nFree tastings of 50-plus wines at Tokyo 
+ Midtown Hibiya in the run-up to Christmas.\n\nhttps://tokyocheapo.com/even
+ ts/world-wine-festival-winter/
+URL:https://tokyocheapo.com/events/world-wine-festival-winter/
+END:VEVENT
+END:VCALENDAR

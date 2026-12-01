@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-11-29T19:26:07Z",
+ "generatedAt": "2026-12-01T00:09:57Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-11-30",
- "until": "2027-02-22",
+ "from": "2026-12-01",
+ "until": "2027-02-23",
  "regions": [
   {
    "id": "ADACHI",
@@ -207,11 +207,11 @@
   },
   {
    "name": "Fuchu City events",
-   "events": 1
+   "events": 2
   },
   {
    "name": "GO TOKYO",
-   "events": 14
+   "events": 18
   },
   {
    "name": "Kita City events",
@@ -219,7 +219,7 @@
   },
   {
    "name": "Machida City sightseeing events",
-   "events": 3
+   "events": 5
   },
   {
    "name": "Meguro City events",
@@ -227,7 +227,7 @@
   },
   {
    "name": "Minato City events",
-   "events": 2
+   "events": 3
   },
   {
    "name": "Nerima City sightseeing events",
@@ -242,16 +242,20 @@
    "events": 6
   },
   {
+   "name": "Sumida City events",
+   "events": 1
+  },
+  {
    "name": "Tachikawa City events",
    "events": 1
   },
   {
    "name": "Taito City events",
-   "events": 3
+   "events": 4
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 123
+   "events": 128
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -263,11 +267,11 @@
   },
   {
    "name": "Toshima City events",
-   "events": 5
+   "events": 6
   },
   {
    "name": "Ueno Park events",
-   "events": 1
+   "events": 7
   },
   {
    "name": "Yoyogi Park Events & Festivals",
@@ -335,37 +339,6 @@
     "start": "2026-10-31",
     "end": "2026-12-26",
     "notes": "The Moomins, famously, have no idea what Christmas is.\n\nhttps://tokyocheapo.com/events/moomin-valley-park-christmas/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "6dbcec4cdb",
-   "series": "002ad1dc0a",
-   "title": "Nagatoro Autumn Leaves Festival",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "dates": "Nov 1–30",
-   "place": "Chichibu",
-   "placeLines": "Chichibu",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "A secluded spot to see some of the most vibrant autumn leaves in Japan.",
-   "url": "https://tokyocheapo.com/events/nagatoro-autumn-leaves-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/11/IMG_8534-1-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Chichibu",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-01",
-    "end": "2026-12-01",
-    "notes": "A secluded spot to see some of the most vibrant autumn leaves in Japan.\n\nhttps://tokyocheapo.com/events/nagatoro-autumn-leaves-festival/"
    },
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
@@ -1745,6 +1718,31 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "894f7e3c75",
+   "series": "6c72a4b824",
+   "title": "Kanto-Koshin Regional Nishikigoi Show",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "dates": "Dec 5–6",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito",
+   "region": "TAITO",
+   "category": "CULTURAL",
+   "summary": "Prize-winning colored carp from across the region are displayed for visitors to admire.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-05",
+    "end": "2026-12-07",
+    "notes": "Prize-winning colored carp from across the region are displayed for visitors to admire.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "f40037d2ec",
    "series": "73ccdc52ad",
    "title": "Minato Manufacturing, Commerce, and Tourism Fair",
@@ -2027,6 +2025,39 @@
    "firstSeen": "2026-11-24T21:23:02Z"
   },
   {
+   "id": "f835c8e0f8",
+   "series": "d35d7c0e8d",
+   "title": "RE:3 Market: Book and Coffee Festival in Koenji",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Sat, Dec 5",
+   "time": "10 AM–4 PM",
+   "place": "Koenji",
+   "placeLines": "Koenji",
+   "region": "SUGINAMI",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Coffee, books and a street flea market take over the grounds of Myoho-ji Temple in Suginami for a day each December.",
+   "description": "Coffee, books and a street flea market take over the grounds of Myoho-ji Temple in Suginami for a day each December. What to expect Eight coffee shops and bookstores from around Tokyo set up ...",
+   "url": "https://tokyocheapo.com/events/re3-market/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/myohoji-temple-soshido-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Koenji",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-05T01:00:00Z",
+    "end": "2026-12-05T07:00:00Z",
+    "notes": "Coffee, books and a street flea market take over the grounds of Myoho-ji Temple in Suginami for a day each December.\n\nhttps://tokyocheapo.com/events/re3-market/"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "9a1f1f8ee2",
    "series": "ffd84e0dd2",
    "title": "UNU Farmers Market",
@@ -2203,6 +2234,33 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "5f7b311dbe",
+   "series": "cc1865c51d",
+   "title": "Ueno Antique Market",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "dates": "Sun, Dec 6",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito",
+   "region": "TAITO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Browse and purchase vintage items, antiques, and unique collectibles at the park.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-06",
+    "end": "2026-12-07",
+    "notes": "Browse and purchase vintage items, antiques, and unique collectibles at the park.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "8b0ee598f3",
@@ -2590,6 +2648,70 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
+   "id": "c5d1ababbd",
+   "series": "4e5a778fef",
+   "title": "Winter Wanpaku Festival",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "startMinute": 630,
+   "endMinute": 930,
+   "dates": "Sun, Dec 6",
+   "time": "10:30 AM–3:30 PM",
+   "place": "Wanpaku Tengoku, Sumida",
+   "placeLines": "Wanpaku Tengoku, Sumida\n1-47-8 Oshiage, Sumida",
+   "region": "SUMIDA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "kids": true,
+   "summary": "Children can enjoy DIY crafts, making kiritanpo, vegetable tasting, and play equipment.",
+   "url": "https://www.city.sumida.lg.jp/eventcalendar/kodomo_kosodate/251011akiwanpakufes.html",
+   "sources": [
+    "Sumida City events"
+   ],
+   "map": "Wanpaku Tengoku, 1-47-8 Oshiage, Sumida",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-06T01:30:00Z",
+    "end": "2026-12-06T06:30:00Z",
+    "notes": "Children can enjoy DIY crafts, making kiritanpo, vegetable tasting, and play equipment.\n\nhttps://www.city.sumida.lg.jp/eventcalendar/kodomo_kosodate/251011akiwanpakufes.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "a368cea44d",
+   "series": "fa11344b9b",
+   "title": "Tokyo Nakano Show",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "startMinute": 660,
+   "endMinute": 1020,
+   "dates": "Sun, Dec 6",
+   "time": "11 AM–5 PM",
+   "place": "Nakano",
+   "placeLines": "Nakano",
+   "region": "NAKANO",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food...",
+   "description": "Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food stalls all around the station. What ...",
+   "url": "https://tokyocheapo.com/events/tokyo-nakano-show/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/nakano-station-west-gate-building-render-south-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Nakano",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-06T02:00:00Z",
+    "end": "2026-12-06T08:00:00Z",
+    "notes": "Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food...\n\nhttps://tokyocheapo.com/events/tokyo-nakano-show/"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "2b3173bfb2",
    "series": "ea702a0146",
    "title": "Akibasan Fire Festival",
@@ -2620,6 +2742,35 @@
     "notes": "This aptly named festival focuses on protection from fire.\n\nhttps://tokyocheapo.com/events/akibasan-fire-festival/"
    },
    "firstSeen": "2026-11-28T19:00:05Z"
+  },
+  {
+   "id": "417d6d7ecc",
+   "series": "0b21f60f0f",
+   "title": "Omiya Toka-ichi Fair",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "dates": "Thu, Dec 10",
+   "place": "Omiya",
+   "placeLines": "Omiya",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Saitama's big December kumade fair: around 350 stalls at Hikawa Shrine, free to browse, every December 10.",
+   "url": "https://tokyocheapo.com/events/omiya-toka-ichi-fair/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/05/iStock-1284674643-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Omiya",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-10",
+    "end": "2026-12-11",
+    "notes": "Saitama's big December kumade fair: around 350 stalls at Hikawa Shrine, free to browse, every December 10.\n\nhttps://tokyocheapo.com/events/omiya-toka-ichi-fair/"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "dcc1113d01",
@@ -2811,6 +2962,62 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "0157a27f80",
+   "series": "360d04b1a5",
+   "title": "Latin America Festival",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "dates": "Dec 12–13",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito",
+   "region": "TAITO",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy Latin American food, music, and dance performances at the fountain plaza.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "notes": "Enjoy Latin American food, music, and dance performances at the fountain plaza.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "4b661d8f8c",
+   "series": "1f31125668",
+   "title": "Minato Blossom Festa",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "dates": "Dec 12–13",
+   "place": "TBS Akasaka Sacas Plaza, Minato",
+   "placeLines": "TBS Akasaka Sacas Plaza, Minato\n5-3-6 Akasaka, Minato",
+   "region": "MINATO",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Experience global cultures and connections through booths and performances.",
+   "url": "https://www.city.minato.tokyo.jp/kouhou/event/20261212-blossomfesta.html",
+   "image": "https://www.city.minato.tokyo.jp/images/183453/minatoblossomfesta.jpg",
+   "imageCredit": "Minato City events",
+   "sources": [
+    "Minato City events"
+   ],
+   "map": "TBS Akasaka Sacas Plaza, 5-3-6 Akasaka, Minato",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "notes": "Experience global cultures and connections through booths and performances.\n\nhttps://www.city.minato.tokyo.jp/kouhou/event/20261212-blossomfesta.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "18866bf569",
    "series": "65e7d6240e",
    "title": "Plaza Shinmei Festival",
@@ -2838,6 +3045,33 @@
     "notes": "A community festival featuring various exhibits, hands-on activity corners, and stage performances.\n\nhttps://www.city.minato.tokyo.jp/kouhou/event/261212-purazashinmei.html"
    },
    "firstSeen": "2026-11-14T17:13:09Z"
+  },
+  {
+   "id": "07a69e69d1",
+   "series": "e8831fec96",
+   "title": "Thai National Festival",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "dates": "Dec 12–13",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito",
+   "region": "TAITO",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy authentic Thai cuisine, cultural performances, and traditional goods at this lively outdoor festival.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "notes": "Enjoy authentic Thai cuisine, cultural performances, and traditional goods at this lively outdoor festival.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "2ab4fa37a8",
@@ -2942,6 +3176,39 @@
    "changed": "2026-11-25T20:32:05Z"
   },
   {
+   "id": "1050ed605e",
+   "series": "548a1e416b",
+   "title": "Ikebukuro Transportation Festival",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Sat, Dec 12",
+   "time": "10 AM–4 PM",
+   "place": "Ikebukuro Nishi-guchi Park Global Ring, Toshima",
+   "placeLines": "Ikebukuro Nishi-guchi Park Global Ring, Toshima\n1-8-26 Nishi-ikebukuro, Toshima",
+   "region": "TOSHIMA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "political": true,
+   "summary": "Enjoy bus displays, quiz contests, stamp rallies, and children's driver uniform photo sessions.",
+   "url": "https://www.city.toshima.lg.jp/333/machizukuri/kotsu/bus/2610060942.html",
+   "image": "https://www.city.toshima.lg.jp/images/58091/ikebus.jpg",
+   "imageCredit": "Toshima City events",
+   "sources": [
+    "Toshima City events"
+   ],
+   "map": "Ikebukuro Nishi-guchi Park Global Ring, 1-8-26 Nishi-ikebukuro, Toshima",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-12T01:00:00Z",
+    "end": "2026-12-12T07:00:00Z",
+    "notes": "Enjoy bus displays, quiz contests, stamp rallies, and children's driver uniform photo sessions.\n\nhttps://www.city.toshima.lg.jp/333/machizukuri/kotsu/bus/2610060942.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "fc290f6cf1",
    "series": "c633b53530",
    "title": "Sasazuka Flea Market",
@@ -3008,6 +3275,70 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "c9197a3671",
+   "series": "dfcf8dbb3b",
+   "title": "Pieroth Wine Experience Christmas at Tokyo Midtown Hibiya",
+   "start": "2026-12-12",
+   "end": "2026-12-25",
+   "startMinute": 660,
+   "endMinute": 1260,
+   "dates": "Dec 12–25",
+   "time": "11 AM–9 PM",
+   "place": "Hibiya",
+   "placeLines": "Hibiya",
+   "region": "CHIYODA",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Free tastings of 50-plus wines at Tokyo Midtown Hibiya in the run-up to Christmas.",
+   "url": "https://tokyocheapo.com/events/world-wine-festival-winter/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/11/wine-tasting-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Hibiya",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-12",
+    "end": "2026-12-26",
+    "notes": "Hours: 11 AM–9 PM\n\nFree tastings of 50-plus wines at Tokyo Midtown Hibiya in the run-up to Christmas.\n\nhttps://tokyocheapo.com/events/world-wine-festival-winter/"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "b5d48050cd",
+   "series": "b0335f577b",
+   "title": "Responsible Marché: Xmas Edition",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "startMinute": 660,
+   "endMinute": 1080,
+   "dates": "Sat, Dec 12",
+   "time": "11 AM–6 PM",
+   "place": "Meguro",
+   "placeLines": "Meguro",
+   "region": "MEGURO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Ethical gifts, organic food, and workshops at a free Christmas market in Meguro.",
+   "url": "https://tokyocheapo.com/events/responsible-marche-christmas/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/09/cf685e7475a5-2025_xmas_marche_banner-362x193.png",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Meguro",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-12T02:00:00Z",
+    "end": "2026-12-12T09:00:00Z",
+    "notes": "Ethical gifts, organic food, and workshops at a free Christmas market in Meguro.\n\nhttps://tokyocheapo.com/events/responsible-marche-christmas/"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "7a2805d648",
@@ -3306,6 +3637,36 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 2,
    "changed": "2026-11-25T20:32:05Z"
+  },
+  {
+   "id": "d3f1859b35",
+   "series": "fd866b695d",
+   "title": "WaiWai Festival",
+   "start": "2026-12-13",
+   "end": "2026-12-14",
+   "startMinute": 600,
+   "endMinute": 1020,
+   "dates": "Dec 13–14",
+   "time": "10 AM–5 PM",
+   "place": "Fuchu City Plaza, Foris, and Keyaki Namiki-dori",
+   "placeLines": "Fuchu City Plaza, Foris, and Keyaki Namiki-dori",
+   "region": "TAMA",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "This festival features art exhibitions, musical performances, handmade goods sales, and adaptive sports experiences.",
+   "url": "https://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html",
+   "sources": [
+    "Fuchu City events"
+   ],
+   "map": "Fuchu City Plaza, Foris, and Keyaki Namiki-dori",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-13",
+    "end": "2026-12-15",
+    "notes": "Hours: 10 AM–5 PM\n\nThis festival features art exhibitions, musical performances, handmade goods sales, and adaptive sports experiences.\n\nhttps://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "96339fc330",
@@ -3750,6 +4111,33 @@
     "notes": "Visitors can view festive Christmas decorations and enjoy extended evening museum hours with a gallery talk at the historic missionary house.\n\nhttps://www.city.toshima.lg.jp/129/bunka/bunka/shiryokan/kyusenkyoshikan/2510071320.html"
    },
    "firstSeen": "2026-11-04T21:05:06Z"
+  },
+  {
+   "id": "c778c4a3e0",
+   "series": "eeeaaa74ad",
+   "title": "Sanriku Now Festival",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "dates": "Dec 19–20",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito",
+   "region": "TAITO",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "Taste fresh seafood and specialties from the Sanriku region.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-19",
+    "end": "2026-12-21",
+    "notes": "Taste fresh seafood and specialties from the Sanriku region.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "05b6fa5d2b",
@@ -4509,6 +4897,33 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "9c36dbca1f",
+   "series": "8b533afa96",
+   "title": "World Christmas Festival",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "dates": "Dec 26–27",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito",
+   "region": "TAITO",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Celebrate the holiday season with international food and festive goods from around the world.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-26",
+    "end": "2026-12-28",
+    "notes": "Celebrate the holiday season with international food and festive goods from around the world.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "fc254e9320",
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
@@ -4915,7 +5330,7 @@
    "placeLines": "Shibuya",
    "region": "SHIBUYA",
    "category": "SEASONAL",
-   "cost": "¥6,700 – ¥7,700",
+   "cost": "¥7,000 (advance sales)",
    "free": false,
    "summary": "Join a good bash this New Year's Eve at Liquidroom, a well-known, popular live music venue in Shibuya.",
    "url": "https://tokyocheapo.com/events/liquidroom-new-year/",
@@ -4999,6 +5414,52 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T00:36:06Z"
+  },
+  {
+   "id": "bf0f3e0a2e",
+   "series": "20a57317c0",
+   "title": "Hatsumode",
+   "start": "2027-01-01",
+   "end": "2027-01-20",
+   "dates": "Jan 1–20",
+   "region": "SHIBUYA",
+   "category": "SEASONAL",
+   "url": "https://www.gotokyo.org/en/spot/ev110/index.html",
+   "image": "https://www.gotokyo.org/en/spot/ev110/images/ev110_main_450_gd10034.webp",
+   "imageCredit": "GO TOKYO",
+   "sources": [
+    "GO TOKYO"
+   ],
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-01",
+    "end": "2027-01-21",
+    "notes": "https://www.gotokyo.org/en/spot/ev110/index.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "bc894d6659",
+   "series": "631e20e4aa",
+   "title": "Mt. Takao Light-Welcoming Festival",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "dates": "Fri, Jan 1",
+   "region": "TAMA",
+   "category": "COMMUNITY",
+   "url": "https://www.gotokyo.org/en/spot/ev182/index.html",
+   "image": "https://www.gotokyo.org/en/spot/ev182/images/ev182_gd10159_main_450.webp",
+   "imageCredit": "GO TOKYO",
+   "sources": [
+    "GO TOKYO"
+   ],
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-01",
+    "end": "2027-01-02",
+    "notes": "https://www.gotokyo.org/en/spot/ev182/index.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "c7adfcf224",
@@ -5248,6 +5709,29 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "c7dc7d73a6",
+   "series": "1e7a2a6150",
+   "title": "Vitality Market, Daruma Market",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "dates": "Jan 9–10",
+   "region": "TAMA",
+   "category": "NIGHT_MARKET",
+   "url": "https://www.gotokyo.org/en/spot/ev116/index.html",
+   "image": "https://www.gotokyo.org/en/spot/ev116/images/ev116_gd10162_main_450.webp",
+   "imageCredit": "GO TOKYO",
+   "sources": [
+    "GO TOKYO"
+   ],
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-09",
+    "end": "2027-01-11",
+    "notes": "https://www.gotokyo.org/en/spot/ev116/index.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "df8bbcd84b",
    "series": "f2bf9b06b3",
    "title": "Rockin’on Sonic 2027",
@@ -5310,6 +5794,36 @@
     "notes": "Hours: 5 PM\n\nIlluminated electric bicycles parade through the magical park grounds while playing music.\n\nhttps://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade1.html"
    },
    "firstSeen": "2026-11-04T21:05:06Z"
+  },
+  {
+   "id": "9ee6e12814",
+   "series": "70a2aa9ee3",
+   "title": "Machida Sunday Morning Market",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "startMinute": 450,
+   "endMinute": 490,
+   "dates": "Sun, Jan 10",
+   "time": "7:30–8:10 AM",
+   "place": "Welcia Machida Sakai-gawa Store Parking Lot",
+   "placeLines": "Welcia Machida Sakai-gawa Store Parking Lot\n2-10-1 Kiso-higashi, Machida",
+   "region": "TAMA",
+   "category": "FARMERS",
+   "cost": "Free",
+   "free": true,
+   "summary": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.",
+   "url": "https://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html",
+   "sources": [
+    "Machida City sightseeing events"
+   ],
+   "map": "Welcia Machida Sakai-gawa Store Parking Lot, 2-10-1 Kiso-higashi, Machida",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-09T22:30:00Z",
+    "end": "2027-01-09T23:10:00Z",
+    "notes": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "45ca0d99e9",
@@ -5514,6 +6028,36 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "ff0fc68fd5",
+   "series": "a2e068e555",
+   "title": "Machi-Vege Market",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "startMinute": 660,
+   "endMinute": 765,
+   "dates": "Mon, Jan 18",
+   "time": "11 AM–12:45 PM",
+   "place": "Machida City Hall Front Entrance",
+   "placeLines": "Machida City Hall Front Entrance\n2-2-22 Morino, Machida",
+   "region": "TAMA",
+   "category": "FARMERS",
+   "cost": "Free",
+   "free": true,
+   "summary": "Certified local farmers sell freshly harvested vegetables directly to consumers.",
+   "url": "https://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/machibejiiti.html",
+   "sources": [
+    "Machida City sightseeing events"
+   ],
+   "map": "Machida City Hall Front Entrance, 2-2-22 Morino, Machida",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-18T02:00:00Z",
+    "end": "2027-01-18T03:45:00Z",
+    "notes": "Certified local farmers sell freshly harvested vegetables directly to consumers.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/machibejiiti.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "d25b022ce8",
@@ -5726,6 +6270,29 @@
    "firstSeen": "2026-11-25T20:32:05Z"
   },
   {
+   "id": "d4982f8316",
+   "series": "bce7405fc7",
+   "title": "Daruma-ichi (Fair)",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "dates": "Thu, Jan 28",
+   "region": "TAMA",
+   "category": "COMMUNITY",
+   "url": "https://www.gotokyo.org/en/spot/ev177/index.html",
+   "image": "https://www.gotokyo.org/en/spot/ev177/images/ev177_gd10156_main_450.webp",
+   "imageCredit": "GO TOKYO",
+   "sources": [
+    "GO TOKYO"
+   ],
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-28",
+    "end": "2027-01-29",
+    "notes": "https://www.gotokyo.org/en/spot/ev177/index.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
    "id": "a1eb48e823",
    "series": "68e314ec43",
    "title": "Manpukuji Hibushi Fire-Walking Festival",
@@ -5784,6 +6351,36 @@
    "firstSeen": "2026-11-06T18:07:45Z",
    "revision": 1,
    "changed": "2026-11-07T16:55:27Z"
+  },
+  {
+   "id": "3fb8458965",
+   "series": "76d0fcc61d",
+   "title": "Taito City Cultural Festival",
+   "start": "2027-01-30",
+   "end": "2027-02-07",
+   "startMinute": 570,
+   "endMinute": 990,
+   "dates": "Jan 30–Feb 7",
+   "time": "9:30 AM–4:30 PM",
+   "place": "Lifelong Learning Center, Taito",
+   "placeLines": "Lifelong Learning Center, Taito",
+   "region": "TAITO",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Local groups showcase stage performances, art exhibits, and traditional tea ceremonies.",
+   "url": "https://www.city.taito.lg.jp/gakushu/shogaigakushu/kozaeventannai/bunkakatsudo/58bunkasai.html",
+   "sources": [
+    "Taito City events"
+   ],
+   "map": "Lifelong Learning Center, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-30",
+    "end": "2027-02-08",
+    "notes": "Hours: 9:30 AM–4:30 PM\n\nLocal groups showcase stage performances, art exhibits, and traditional tea ceremonies.\n\nhttps://www.city.taito.lg.jp/gakushu/shogaigakushu/kozaeventannai/bunkakatsudo/58bunkasai.html"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "3233080e69",
@@ -6070,6 +6667,35 @@
     "notes": "https://trx.jp/en/schejule"
    },
    "firstSeen": "2026-11-16T21:06:45Z"
+  },
+  {
+   "id": "4fc199d865",
+   "series": "b28ec8f6e6",
+   "title": "Dig Shibuya Art and Tech Festival",
+   "start": "2027-02-11",
+   "end": "2027-02-14",
+   "dates": "Feb 11–14",
+   "place": "Shibuya",
+   "placeLines": "Shibuya",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Art and tech take over Shibuya's streets and screens for four days, mostly for free.",
+   "url": "https://tokyocheapo.com/events/dig-shibuya/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/12/54fce263912c-DIG_SHIBUYA_CROSSING-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibuya",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-11",
+    "end": "2027-02-15",
+    "notes": "Art and tech take over Shibuya's streets and screens for four days, mostly for free.\n\nhttps://tokyocheapo.com/events/dig-shibuya/"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "6f78763fdd",
