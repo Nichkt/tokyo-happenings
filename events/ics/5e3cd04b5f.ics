@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e3cd04b5f-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261202T090902Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Countdown Japan 26/27
+LOCATION:Makuhari Messe\, Tokyo
+DESCRIPTION:Countdown Japan 26/27 is Japan's largest New Year's music festi
+ val with top performers like Candy Tune\, Le Sserafim\, Monaki and Enhypen
+ .\n\nhttps://www.tokyoweekender.com/event/countdown-japan-2627/
+URL:https://www.tokyoweekender.com/event/countdown-japan-2627/
+END:VEVENT
+END:VCALENDAR

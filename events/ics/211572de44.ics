@@ -4,13 +4,13 @@ PRODID:-//Nicholas Ton//Tokyo Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:624f635193-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261116T210645Z
+UID:211572de44-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261202T090902Z
 SEQUENCE:0
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
-SUMMARY:The Holiday Scene Christmas Market
+SUMMARY:The Holiday Scene Christmas Market in Shinjuku
 LOCATION:Shinjuku
 DESCRIPTION:A movie-themed Christmas market on a rooftop right above Shinju
  ku Station.\n\nhttps://tokyocheapo.com/events/the-holiday-scene-christmas-

@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-01T00:09:57Z",
+ "generatedAt": "2026-12-02T09:09:02Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-01",
- "until": "2027-02-23",
+ "from": "2026-12-02",
+ "until": "2027-02-24",
  "regions": [
   {
    "id": "ADACHI",
@@ -251,11 +251,11 @@
   },
   {
    "name": "Taito City events",
-   "events": 4
+   "events": 5
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 128
+   "events": 129
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -263,7 +263,7 @@
   },
   {
    "name": "Tokyo Weekender",
-   "events": 19
+   "events": 20
   },
   {
    "name": "Toshima City events",
@@ -1373,9 +1373,9 @@
    "firstSeen": "2026-11-09T21:29:49Z"
   },
   {
-   "id": "624f635193",
-   "series": "6390c49c84",
-   "title": "The Holiday Scene Christmas Market",
+   "id": "211572de44",
+   "series": "69746b1515",
+   "title": "The Holiday Scene Christmas Market in Shinjuku",
    "start": "2026-12-01",
    "end": "2026-12-25",
    "dates": "Dec 1–25",
@@ -1387,7 +1387,7 @@
    "free": false,
    "summary": "A movie-themed Christmas market on a rooftop right above Shinjuku Station.",
    "url": "https://tokyocheapo.com/events/the-holiday-scene-christmas-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/holiday-scene-christmas-market-shinjuku-362x193.jpg",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/holiday-scene-christmas-market-santa-mural-docomo-tower-362x193.jpg",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
     "Tokyo Cheapo"
@@ -1399,40 +1399,7 @@
     "end": "2026-12-26",
     "notes": "A movie-themed Christmas market on a rooftop right above Shinjuku Station.\n\nhttps://tokyocheapo.com/events/the-holiday-scene-christmas-market/"
    },
-   "firstSeen": "2026-11-16T21:06:45Z"
-  },
-  {
-   "id": "1352ebcca2",
-   "series": "1f2649123c",
-   "title": "Machida Tenmangu Antique Fair",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "startMinute": 420,
-   "endMinute": 900,
-   "dates": "Tue, Dec 1",
-   "time": "7 AM–3 PM",
-   "place": "Machida",
-   "placeLines": "Machida",
-   "region": "TAMA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "With over 120 stalls full of antique items of all shapes and sizes, it's no wonder this market is a lively spot on the first of the month.",
-   "description": "With over 120 stalls full of antique items of all shapes and sizes, it's no wonder this market is a lively spot on the first of the month. Pop by and enjoy digging for some hidden treasure.",
-   "url": "https://tokyocheapo.com/events/machida-tenmangu-antique-fair/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Flea-market-Japan-iStock-530003716-akiyoko-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Machida",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-11-30T22:00:00Z",
-    "end": "2026-12-01T06:00:00Z",
-    "notes": "With over 120 stalls full of antique items of all shapes and sizes, it's no wonder this market is a lively spot on the first of the month.\n\nhttps://tokyocheapo.com/events/machida-tenmangu-antique-fair/"
-   },
-   "firstSeen": "2026-11-28T19:00:05Z"
+   "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
    "id": "081ed2542c",
@@ -1594,6 +1561,35 @@
     "notes": "Dip your toes into a new culture at the Czech Festival.\n\nhttps://tokyocheapo.com/events/czech-festival/"
    },
    "firstSeen": "2026-11-24T21:23:02Z"
+  },
+  {
+   "id": "87fd91073c",
+   "series": "1cb6508098",
+   "title": "Inspire Tokyo",
+   "start": "2026-12-04",
+   "end": "2026-12-06",
+   "dates": "Dec 4–6",
+   "place": "Yoyogi",
+   "placeLines": "Yoyogi",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "This three-day festival promises music, food, art, and fashion.",
+   "url": "https://tokyocheapo.com/events/inspire-tokyo/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/inspire-tokyo-2026-winter-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Yoyogi",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-04",
+    "end": "2026-12-07",
+    "notes": "This three-day festival promises music, food, art, and fashion.\n\nhttps://tokyocheapo.com/events/inspire-tokyo/"
+   },
+   "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
    "id": "984c413911",
@@ -2109,7 +2105,7 @@
    "free": false,
    "summary": "Enjoy mini concerts, Christmas workshops, games, and festive food and goods sales.",
    "url": "https://www.city.suginami.tokyo.jp/s020/event/28883.html",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/11/lindt-tokyo-christmas-market-362x193.jpg",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/tokyo-christmas-market-shin-toyosu-huts-pyramid-362x193.jpg",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
     "Suginami City events",
@@ -2916,8 +2912,7 @@
    "category": "SEASONAL",
    "cost": "Free",
    "free": true,
-   "summary": "This popular illumination creates an immersive \"blue cave\" experience by covering a street near Yoyogi Park with hundreds of thousands of dazzling blue LED...",
-   "description": "This popular illumination creates an immersive \"blue cave\" experience by covering a street near Yoyogi Park with hundreds of thousands of dazzling blue LED lights.",
+   "summary": "This popular illumination creates an immersive \"blue cave\" experience by covering a street near Yoyogi Park with hundreds of thousands of dazzling blu",
    "url": "https://www.tokyoweekender.com/event/shibuya-blue-cave-illumination/",
    "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/11/illuminations-2025-blue-cave.jpg",
    "imageCredit": "Tokyo Weekender",
@@ -2930,11 +2925,11 @@
     "allDay": true,
     "start": "2026-12-11",
     "end": "2026-12-28",
-    "notes": "Hours: 5–10 PM\n\nThis popular illumination creates an immersive \"blue cave\" experience by covering a street near Yoyogi Park with hundreds of thousands of dazzling blue LED...\n\nhttps://www.tokyoweekender.com/event/shibuya-blue-cave-illumination/"
+    "notes": "Hours: 5–10 PM\n\nThis popular illumination creates an immersive \"blue cave\" experience by covering a street near Yoyogi Park with hundreds of thousands of dazzling blu\n\nhttps://www.tokyoweekender.com/event/shibuya-blue-cave-illumination/"
    },
    "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-07T16:55:27Z"
+   "revision": 2,
+   "changed": "2026-12-02T09:09:02Z"
   },
   {
    "id": "2607590d43",
@@ -3326,7 +3321,7 @@
    "free": true,
    "summary": "Ethical gifts, organic food, and workshops at a free Christmas market in Meguro.",
    "url": "https://tokyocheapo.com/events/responsible-marche-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/09/cf685e7475a5-2025_xmas_marche_banner-362x193.png",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/upload-362x193.png",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
     "Tokyo Cheapo"
@@ -4897,6 +4892,36 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "5e3cd04b5f",
+   "series": "7e4ba8ae94",
+   "title": "Countdown Japan 26/27",
+   "start": "2026-12-26",
+   "end": "2026-12-31",
+   "dates": "Dec 26–31",
+   "place": "Makuhari Messe",
+   "placeLines": "Makuhari Messe",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "starting at ¥15000",
+   "free": false,
+   "summary": "Countdown Japan 26/27 is Japan's largest New Year's music festival with top performers like Candy Tune, Le Sserafim, Monaki and Enhypen.",
+   "description": "Countdown Japan 26/27 is Japan's largest New Year's music festival with top performers like Candy Tune, Le Sserafim, Monaki and Enhypen. On December 26, 27, 29 and 30: Doors open 9:30 a.m., Show ends 8:40 p.m. | On December 31: Doors open 12:30 p.m., Show ends 5:00 a.m. the following day | No...",
+   "url": "https://www.tokyoweekender.com/event/countdown-japan-2627/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/12/ogp.png",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Makuhari Messe, Tokyo",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-26",
+    "end": "2027-01-01",
+    "notes": "Countdown Japan 26/27 is Japan's largest New Year's music festival with top performers like Candy Tune, Le Sserafim, Monaki and Enhypen.\n\nhttps://www.tokyoweekender.com/event/countdown-japan-2627/"
+   },
+   "firstSeen": "2026-12-02T09:09:02Z"
+  },
+  {
    "id": "9c36dbca1f",
    "series": "8b533afa96",
    "title": "World Christmas Festival",
@@ -5492,6 +5517,38 @@
     "notes": "Greet 2027 from Shibuya's open-air roof, with a shrine blessing just after sunrise.\n\nhttps://tokyocheapo.com/events/shibuya-sky-first-sunrise/"
    },
    "firstSeen": "2026-11-25T20:32:05Z"
+  },
+  {
+   "id": "3225e53fcf",
+   "series": "c0c470fa8f",
+   "title": "Tokyo Skytree First Sunrise Special Opening",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "startMinute": 330,
+   "endMinute": 450,
+   "dates": "Fri, Jan 1",
+   "time": "5:30–7:30 AM",
+   "place": "Oshiage",
+   "placeLines": "Oshiage",
+   "region": "SUMIDA",
+   "category": "COMMUNITY",
+   "cost": "¥11,000 (advance sales)",
+   "free": false,
+   "summary": "Watch the first sunrise of the year from 450 meters up, if the lottery picks you.",
+   "url": "https://tokyocheapo.com/events/tokyo-skytree-first-sunrise/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/tokyo-skytree-first-sunrise-tembo-deck-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Oshiage",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-31T20:30:00Z",
+    "end": "2026-12-31T22:30:00Z",
+    "notes": "Watch the first sunrise of the year from 450 meters up, if the lottery picks you.\n\nhttps://tokyocheapo.com/events/tokyo-skytree-first-sunrise/"
+   },
+   "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
    "id": "061ade4ab2",
@@ -6268,6 +6325,33 @@
     "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270124/"
    },
    "firstSeen": "2026-11-25T20:32:05Z"
+  },
+  {
+   "id": "a9a0698777",
+   "series": "6484570f64",
+   "title": "Usokae Shinji",
+   "start": "2027-01-25",
+   "end": "2027-01-25",
+   "dates": "Mon, Jan 25",
+   "place": "Gojo Tenjinsha Shrine, Taito",
+   "placeLines": "Gojo Tenjinsha Shrine, Taito\nUeno Park, Taito",
+   "region": "TAITO",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Visitors exchange wooden bullfinch carvings to pray for peace and good fortune for the coming year.",
+   "url": "https://www.city.taito.lg.jp/event/kanko/usokaenosinzi.html",
+   "sources": [
+    "Taito City events"
+   ],
+   "map": "Gojo Tenjinsha Shrine, Ueno Park, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-25",
+    "end": "2027-01-26",
+    "notes": "Visitors exchange wooden bullfinch carvings to pray for peace and good fortune for the coming year.\n\nhttps://www.city.taito.lg.jp/event/kanko/usokaenosinzi.html"
+   },
+   "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
    "id": "d4982f8316",

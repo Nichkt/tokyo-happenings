@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3225e53fcf-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261202T090902Z
+SEQUENCE:0
+DTSTART:20261231T203000Z
+DTEND:20261231T223000Z
+SUMMARY:Tokyo Skytree First Sunrise Special Opening
+LOCATION:Oshiage
+DESCRIPTION:Watch the first sunrise of the year from 450 meters up\, if the
+  lottery picks you.\n\nhttps://tokyocheapo.com/events/tokyo-skytree-first-
+ sunrise/
+URL:https://tokyocheapo.com/events/tokyo-skytree-first-sunrise/
+END:VEVENT
+END:VCALENDAR

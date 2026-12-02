@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2c1fd45f5d-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261107T165527Z
-SEQUENCE:1
-LAST-MODIFIED:20261107T165527Z
+DTSTAMP:20261202T090902Z
+SEQUENCE:2
+LAST-MODIFIED:20261202T090902Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -15,8 +15,8 @@ SUMMARY:Shibuya Blue Cave Illumination
 LOCATION:Shibuya Koen Dori
 DESCRIPTION:Hours: 5–10 PM\n\nThis popular illumination creates an immers
  ive "blue cave" experience by covering a street near Yoyogi Park with hund
- reds of thousands of dazzling blue LED...\n\nhttps://www.tokyoweekender.co
- m/event/shibuya-blue-cave-illumination/
+ reds of thousands of dazzling blu\n\nhttps://www.tokyoweekender.com/event/
+ shibuya-blue-cave-illumination/
 URL:https://www.tokyoweekender.com/event/shibuya-blue-cave-illumination/
 END:VEVENT
 END:VCALENDAR

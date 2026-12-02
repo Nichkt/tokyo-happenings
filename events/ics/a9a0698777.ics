@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a9a0698777-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261202T090902Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:Usokae Shinji
+LOCATION:Gojo Tenjinsha Shrine\, Ueno Park\, Taito
+DESCRIPTION:Visitors exchange wooden bullfinch carvings to pray for peace a
+ nd good fortune for the coming year.\n\nhttps://www.city.taito.lg.jp/event
+ /kanko/usokaenosinzi.html
+URL:https://www.city.taito.lg.jp/event/kanko/usokaenosinzi.html
+END:VEVENT
+END:VCALENDAR
