@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0b6207784f-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261203T133554Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Hanayashiki Christmas
+LOCATION:Asakusa
+DESCRIPTION:Hours: 1 PM\n\nDance along to Christmas songs at the retro Asak
+ usa amusement park.\n\nhttps://tokyocheapo.com/events/hanayashiki-christma
+ s/
+URL:https://tokyocheapo.com/events/hanayashiki-christmas/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7bedd6c56b-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261203T133554Z
+SEQUENCE:0
+DTSTART:20270203T023000Z
+DTEND:20270203T033000Z
+SUMMARY:Setsubun Mamemaki (Bean Throwing) Festival
+LOCATION:Shiba
+DESCRIPTION:Visit the Setsubun Mamemaki (soybean-throwing) Festival at Zojo
+ ji Temple for good fortune.\n\nhttps://tokyocheapo.com/events/setsubun-mam
+ emaki-bean-throwing-festival/
+URL:https://tokyocheapo.com/events/setsubun-mamemaki-bean-throwing-festival
+ /
+END:VEVENT
+END:VCALENDAR

@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-02T09:09:02Z",
+ "generatedAt": "2026-12-03T13:35:54Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-02",
- "until": "2027-02-24",
+ "from": "2026-12-03",
+ "until": "2027-02-25",
  "regions": [
   {
    "id": "ADACHI",
@@ -230,8 +230,12 @@
    "events": 3
   },
   {
+   "name": "Nakano City events",
+   "events": 1
+  },
+  {
    "name": "Nerima City sightseeing events",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Setagaya City events",
@@ -255,7 +259,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 129
+   "events": 132
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -263,7 +267,7 @@
   },
   {
    "name": "Tokyo Weekender",
-   "events": 20
+   "events": 21
   },
   {
    "name": "Toshima City events",
@@ -1402,36 +1406,6 @@
    "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
-   "id": "081ed2542c",
-   "series": "219fa7b4c1",
-   "title": "Oedo Line Extension Marche",
-   "start": "2026-12-01",
-   "end": "2026-12-02",
-   "startMinute": 600,
-   "endMinute": 840,
-   "dates": "Dec 1–2",
-   "time": "10 AM–2 PM",
-   "place": "Nerima City Hall Main Building Atrium",
-   "placeLines": "Nerima City Hall Main Building Atrium\n6-12-1 Toyotamakita, Nerima",
-   "region": "NERIMA",
-   "category": "FARMERS",
-   "cost": "Free",
-   "free": true,
-   "summary": "Local vendors sell fresh vegetables, flowers, sweets, bread, bento boxes, and wine from the extension area.",
-   "url": "https://www.city.nerima.tokyo.jp/kusei/machi/kunai_tetsudo/ooedoenshin.html",
-   "sources": [
-    "Nerima City sightseeing events"
-   ],
-   "map": "Nerima City Hall Main Building Atrium, 6-12-1 Toyotamakita, Nerima",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-01",
-    "end": "2026-12-03",
-    "notes": "Hours: 10 AM–2 PM\n\nLocal vendors sell fresh vegetables, flowers, sweets, bread, bento boxes, and wine from the extension area.\n\nhttps://www.city.nerima.tokyo.jp/kusei/machi/kunai_tetsudo/ooedoenshin.html"
-   },
-   "firstSeen": "2026-11-19T19:31:37Z"
-  },
-  {
    "id": "1ab72edb6c",
    "series": "3e83c76df0",
    "title": "Omotesando Illumination",
@@ -2181,6 +2155,37 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
+   "id": "0b6207784f",
+   "series": "dc9064c630",
+   "title": "Hanayashiki Christmas",
+   "start": "2026-12-05",
+   "end": "2026-12-27",
+   "startMinute": 780,
+   "dates": "Dec 5–27",
+   "time": "1 PM",
+   "place": "Asakusa",
+   "placeLines": "Asakusa",
+   "region": "TAITO",
+   "category": "SEASONAL",
+   "cost": "¥1,600 (at the door)",
+   "free": false,
+   "summary": "Dance along to Christmas songs at the retro Asakusa amusement park.",
+   "url": "https://tokyocheapo.com/events/hanayashiki-christmas/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/GettyImages-1175684792-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Asakusa",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-05",
+    "end": "2026-12-28",
+    "notes": "Hours: 1 PM\n\nDance along to Christmas songs at the retro Asakusa amusement park.\n\nhttps://tokyocheapo.com/events/hanayashiki-christmas/"
+   },
+   "firstSeen": "2026-12-03T13:35:54Z"
+  },
+  {
    "id": "f4f72446d8",
    "series": "94d6133a35",
    "title": "MOTTAINAI Flea Market at Kichijoji Parco Rooftop",
@@ -2629,7 +2634,7 @@
    "free": true,
    "summary": "Enjoy food stalls, hands-on health checks, stage performances, and prize draws at this community welfare event.",
    "url": "https://www.city.toshima.lg.jp/171/event/2609101122.html",
-   "image": "https://www.city.toshima.lg.jp/images/57838/20261112153344.jpg",
+   "image": "https://www.city.toshima.lg.jp/images/57838/20261203093220.png",
    "imageCredit": "Toshima City events",
    "sources": [
     "Toshima City events"
@@ -4791,6 +4796,36 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
+   "id": "1f68954cd5",
+   "series": "44eae663c8",
+   "title": "Numabukuro and Minakami Market",
+   "start": "2026-12-22",
+   "end": "2026-12-23",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Dec 22–23",
+   "time": "10 AM–4 PM",
+   "place": "Numabukuro Shinkokai Shotenkai Office, Nakano",
+   "placeLines": "Numabukuro Shinkokai Shotenkai Office, Nakano\n2-29-9 Numabukuro, Nakano",
+   "region": "NAKANO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Local specialty products and fresh vegetables from Minakami town are on sale.",
+   "url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_numabukurominakami.html",
+   "sources": [
+    "Nakano City events"
+   ],
+   "map": "Numabukuro Shinkokai Shotenkai Office, 2-29-9 Numabukuro, Nakano",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-22",
+    "end": "2026-12-24",
+    "notes": "Hours: 10 AM–4 PM\n\nLocal specialty products and fresh vegetables from Minakami town are on sale.\n\nhttps://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_numabukurominakami.html"
+   },
+   "firstSeen": "2026-12-03T13:35:54Z"
+  },
+  {
    "id": "f38af44618",
    "series": "9f17e37e1f",
    "title": "Safety and Security Spot Festival",
@@ -5372,6 +5407,38 @@
     "notes": "Join a good bash this New Year's Eve at Liquidroom, a well-known, popular live music venue in Shibuya.\n\nhttps://tokyocheapo.com/events/liquidroom-new-year/"
    },
    "firstSeen": "2026-11-18T19:27:00Z"
+  },
+  {
+   "id": "44111988a5",
+   "series": "0941815382",
+   "title": "Or Countdown to 2027",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "startMinute": 1260,
+   "dates": "Thu, Dec 31",
+   "time": "9 PM",
+   "place": "Or Miyashita Park",
+   "placeLines": "Or Miyashita Park",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "starting at ¥3000",
+   "free": false,
+   "summary": "The Or nightclub New Year's celebration will have an energetic lineup of both domestic and international performers to ring in the new year.",
+   "description": "The Or nightclub New Year's celebration will have an energetic lineup of both domestic and international performers to ring in the new year. advance tickets: ¥3000 | regular admission: ¥3500 | admission until 11:00 p.m.: ¥3000",
+   "url": "https://www.tokyoweekender.com/event/or-presents-new-years-countdown/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/12/20261231_OR3F.jpg",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Or Miyashita Park, Tokyo",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-31T12:00:00Z",
+    "end": "2026-12-31T13:00:00Z",
+    "notes": "The Or nightclub New Year's celebration will have an energetic lineup of both domestic and international performers to ring in the new year.\n\nhttps://www.tokyoweekender.com/event/or-presents-new-years-countdown/"
+   },
+   "firstSeen": "2026-12-03T13:35:54Z"
   },
   {
    "id": "cd009d085e",
@@ -6703,6 +6770,37 @@
    "firstSeen": "2026-11-10T18:43:58Z"
   },
   {
+   "id": "7bedd6c56b",
+   "series": "8a13e8abed",
+   "title": "Setsubun Mamemaki (Bean Throwing) Festival",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "startMinute": 690,
+   "dates": "Wed, Feb 3",
+   "time": "11:30 AM",
+   "place": "Shiba",
+   "placeLines": "Shiba",
+   "region": "MINATO",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Visit the Setsubun Mamemaki (soybean-throwing) Festival at Zojoji Temple for good fortune.",
+   "url": "https://tokyocheapo.com/events/setsubun-mamemaki-bean-throwing-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2014/12/gate-shiba-park_gdl-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shiba",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-03T02:30:00Z",
+    "end": "2027-02-03T03:30:00Z",
+    "notes": "Visit the Setsubun Mamemaki (soybean-throwing) Festival at Zojoji Temple for good fortune.\n\nhttps://tokyocheapo.com/events/setsubun-mamemaki-bean-throwing-festival/"
+   },
+   "firstSeen": "2026-12-03T13:35:54Z"
+  },
+  {
    "id": "7fb9894bb8",
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
@@ -7009,6 +7107,38 @@
    "firstSeen": "2026-11-27T20:03:50Z",
    "revision": 1,
    "changed": "2026-11-28T19:00:05Z"
+  },
+  {
+   "id": "44f0aa0587",
+   "series": "316d832c15",
+   "title": "Kite Market",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "startMinute": 600,
+   "endMinute": 1080,
+   "dates": "Thu, Feb 25",
+   "time": "10 AM–6 PM",
+   "place": "Oji",
+   "placeLines": "Oji",
+   "region": "KITA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "The Kite Market at Oji Inari Shrine celebrates kites, which are considered lucky charms that ward off fires.",
+   "url": "https://tokyocheapo.com/events/kite-market/20270225/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2016/02/japanese-kite-market-GettyImages-665872292-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Oji",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-25T01:00:00Z",
+    "end": "2027-02-25T09:00:00Z",
+    "notes": "The Kite Market at Oji Inari Shrine celebrates kites, which are considered lucky charms that ward off fires.\n\nhttps://tokyocheapo.com/events/kite-market/20270225/"
+   },
+   "firstSeen": "2026-12-03T13:35:54Z"
   },
   {
    "id": "120883b190",

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44f0aa0587-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261203T133554Z
+SEQUENCE:0
+DTSTART:20270225T010000Z
+DTEND:20270225T090000Z
+SUMMARY:Kite Market
+LOCATION:Oji
+DESCRIPTION:The Kite Market at Oji Inari Shrine celebrates kites\, which ar
+ e considered lucky charms that ward off fires.\n\nhttps://tokyocheapo.com/
+ events/kite-market/20270225/
+URL:https://tokyocheapo.com/events/kite-market/20270225/
+END:VEVENT
+END:VCALENDAR

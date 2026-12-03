@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1f68954cd5-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261203T133554Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Numabukuro and Minakami Market
+LOCATION:Numabukuro Shinkokai Shotenkai Office\, 2-29-9 Numabukuro\, Nakano
+DESCRIPTION:Hours: 10 AM–4 PM\n\nLocal specialty products and fresh veget
+ ables from Minakami town are on sale.\n\nhttps://www.city.tokyo-nakano.lg.
+ jp/kanko/machirenkei/shotengai_numabukurominakami.html
+URL:https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_numabuk
+ urominakami.html
+END:VEVENT
+END:VCALENDAR

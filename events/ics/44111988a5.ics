@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44111988a5-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261203T133554Z
+SEQUENCE:0
+DTSTART:20261231T120000Z
+DTEND:20261231T130000Z
+SUMMARY:Or Countdown to 2027
+LOCATION:Or Miyashita Park\, Tokyo
+DESCRIPTION:The Or nightclub New Year's celebration will have an energetic 
+ lineup of both domestic and international performers to ring in the new ye
+ ar.\n\nhttps://www.tokyoweekender.com/event/or-presents-new-years-countdow
+ n/
+URL:https://www.tokyoweekender.com/event/or-presents-new-years-countdown/
+END:VEVENT
+END:VCALENDAR
