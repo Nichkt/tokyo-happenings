@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-03T13:35:54Z",
+ "generatedAt": "2026-12-04T19:48:17Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-03",
- "until": "2027-02-25",
+ "from": "2026-12-05",
+ "until": "2027-02-27",
  "regions": [
   {
    "id": "ADACHI",
@@ -239,7 +239,7 @@
   },
   {
    "name": "Setagaya City events",
-   "events": 2
+   "events": 3
   },
   {
    "name": "Suginami City events",
@@ -263,11 +263,11 @@
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 21
+   "events": 22
   },
   {
    "name": "Tokyo Weekender",
-   "events": 21
+   "events": 22
   },
   {
    "name": "Toshima City events",
@@ -1441,38 +1441,6 @@
    "changed": "2026-11-16T21:06:45Z"
   },
   {
-   "id": "047a8a8cd1",
-   "series": "50bddacf3c",
-   "title": "Chichibu Night Festival",
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "startMinute": 1020,
-   "endMinute": 1320,
-   "dates": "Dec 2–3",
-   "time": "5–10 PM",
-   "place": "Chichibu",
-   "placeLines": "Chichibu",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Head out to Chichibu for one of Japan's biggest float festivals.",
-   "url": "https://tokyocheapo.com/events/chichibu-yomatsuri/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2013/11/Chichibu-Yomatsuri-iStock-xxxx-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Chichibu",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-02",
-    "end": "2026-12-04",
-    "notes": "Hours: 5–10 PM\n\nHead out to Chichibu for one of Japan's biggest float festivals.\n\nhttps://tokyocheapo.com/events/chichibu-yomatsuri/"
-   },
-   "firstSeen": "2026-11-28T19:00:05Z"
-  },
-  {
    "id": "4ce21f3fdf",
    "series": "d1108343a5",
    "title": "Shimokitazawa Flea Market",
@@ -1803,42 +1771,6 @@
     "notes": "Hours: 5:30–11 AM\n\nA stranger's giant face, floating over the park.\n\nhttps://tokyocheapo.com/events/giant-face-yoyogi-park/"
    },
    "firstSeen": "2026-11-24T21:23:02Z"
-  },
-  {
-   "id": "d25aabd9a9",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startMinute": 525,
-   "endMinute": 855,
-   "dates": "Dec 5–6",
-   "time": "8:45 AM–2:15 PM",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Hours: 8:45 AM–2:15 PM\n\nOne of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "ba46e34bdd",
@@ -2210,6 +2142,39 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "d25aabd9a9",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "dates": "Sun, Dec 6",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
+   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
+   "url": "https://trx.jp/en/schejule",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Recycle Movement flea markets",
+    "Tokyo Cheapo"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-06",
+    "end": "2026-12-07",
+    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-11-04T21:05:06Z",
+   "revision": 3,
+   "changed": "2026-12-04T19:48:17Z"
   },
   {
    "id": "3ff7e9fbc4",
@@ -5288,31 +5253,6 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "c67e623468",
-   "series": "12fcad5023",
-   "title": "Oji Fox Parade (Kitsune no Gyoretsu)",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "dates": "Dec 31–Jan 1",
-   "region": "KITA",
-   "category": "COMMUNITY",
-   "url": "https://www.gotokyo.org/en/spot/ev107/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev107/images/ev041_gd10153_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-31",
-    "end": "2027-01-02",
-    "notes": "https://www.gotokyo.org/en/spot/ev107/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "d3e10e780d",
    "series": "a9539d9b11",
    "title": "Yokosuka Countdown",
@@ -5474,38 +5414,41 @@
    "firstSeen": "2026-11-26T20:17:43Z"
   },
   {
-   "id": "238f193483",
-   "series": "9c44a09cef",
-   "title": "Oji Inari-jinja Shrine Fox Parade",
+   "id": "c67e623468",
+   "series": "12fcad5023",
+   "title": "Oji Fox Parade (Kitsune no Gyoretsu)",
    "start": "2026-12-31",
-   "end": "2026-12-31",
+   "end": "2027-01-01",
    "startMinute": 1380,
    "endMinute": 90,
-   "dates": "Thu, Dec 31",
+   "dates": "Dec 31–Jan 1",
    "time": "11 PM–1:30 AM",
-   "place": "Oji",
-   "placeLines": "Oji",
+   "place": "Oji Inari Shrine",
+   "placeLines": "Oji Inari Shrine",
    "region": "KITA",
    "category": "COMMUNITY",
    "cost": "Free",
    "free": true,
-   "summary": "Gather with the foxes for the first shrine visit of the year at Oji Inari-jinja Shrine.",
-   "url": "https://tokyocheapo.com/events/oji-inari-jinja-shrine-fox-parade/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/12/oji-inari-fox-parade-iStock-Joshua-Hawley-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
+   "summary": "The Oji Fox Parade, a new year tradition, has over 300 participants in traditional costumes and fox masks, walking to Oji Inari Shrine.",
+   "description": "The Oji Fox Parade, a new year tradition, has over 300 participants in traditional costumes and fox masks, walking to Oji Inari Shrine. Participation requires prior registration and has a fee",
+   "url": "https://www.gotokyo.org/en/spot/ev107/index.html",
+   "image": "https://www.gotokyo.org/en/spot/ev107/images/ev041_gd10153_main_450.webp",
+   "imageCredit": "GO TOKYO",
    "sources": [
+    "GO TOKYO",
+    "Tokyo Weekender",
     "Tokyo Cheapo"
    ],
-   "map": "Oji",
+   "map": "Oji Inari Shrine",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T14:00:00Z",
-    "end": "2026-12-31T16:30:00Z",
-    "notes": "Gather with the foxes for the first shrine visit of the year at Oji Inari-jinja Shrine.\n\nhttps://tokyocheapo.com/events/oji-inari-jinja-shrine-fox-parade/"
+    "allDay": true,
+    "start": "2026-12-31",
+    "end": "2027-01-02",
+    "notes": "Hours: 11 PM–1:30 AM\n\nThe Oji Fox Parade, a new year tradition, has over 300 participants in traditional costumes and fox masks, walking to Oji Inari Shrine.\n\nhttps://www.gotokyo.org/en/spot/ev107/index.html"
    },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T00:36:06Z"
+   "firstSeen": "2026-11-04T21:05:06Z",
+   "revision": 2,
+   "changed": "2026-12-04T19:48:17Z"
   },
   {
    "id": "bf0f3e0a2e",
@@ -5616,6 +5559,35 @@
     "notes": "Watch the first sunrise of the year from 450 meters up, if the lottery picks you.\n\nhttps://tokyocheapo.com/events/tokyo-skytree-first-sunrise/"
    },
    "firstSeen": "2026-12-02T09:09:02Z"
+  },
+  {
+   "id": "d21aabdf64",
+   "series": "5a2cf46f27",
+   "title": "Roppongi Hills New Year",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "dates": "Jan 2–3",
+   "place": "Roppongi",
+   "placeLines": "Roppongi",
+   "region": "MINATO",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Taiko, lion dances, mochi and lucky bags to start the year at Roppongi Hills.",
+   "url": "https://tokyocheapo.com/events/roppongi-hills-new-year/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/12/roppongi-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Roppongi",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-02",
+    "end": "2027-01-04",
+    "notes": "Taiko, lion dances, mochi and lucky bags to start the year at Roppongi Hills.\n\nhttps://tokyocheapo.com/events/roppongi-hills-new-year/"
+   },
+   "firstSeen": "2026-12-04T19:48:17Z"
   },
   {
    "id": "061ade4ab2",
@@ -6152,6 +6124,38 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "191bceb965",
+   "series": "ed821c3a6e",
+   "title": "Okusawa New Year District Festival",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "startMinute": 540,
+   "endMinute": 780,
+   "dates": "Sun, Jan 17",
+   "time": "9 AM–1 PM",
+   "place": "Higashi-Tamagawa Elementary School, Setagaya",
+   "placeLines": "Higashi-Tamagawa Elementary School, Setagaya\n1-1-1 Okusawa, Setagaya",
+   "region": "SETAGAYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy a community festival featuring fun activities and smiling faces for all ages.",
+   "url": "https://www.city.setagaya.lg.jp/01019/28152.html",
+   "image": "https://www.city.setagaya.lg.jp/images/28152/seremoni.jpg",
+   "imageCredit": "Setagaya City events",
+   "sources": [
+    "Setagaya City events"
+   ],
+   "map": "Higashi-Tamagawa Elementary School, 1-1-1 Okusawa, Setagaya",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-17T00:00:00Z",
+    "end": "2027-01-17T04:00:00Z",
+    "notes": "Enjoy a community festival featuring fun activities and smiling faces for all ages.\n\nhttps://www.city.setagaya.lg.jp/01019/28152.html"
+   },
+   "firstSeen": "2026-12-04T19:48:17Z"
   },
   {
    "id": "ff0fc68fd5",
@@ -7139,6 +7143,30 @@
     "notes": "The Kite Market at Oji Inari Shrine celebrates kites, which are considered lucky charms that ward off fires.\n\nhttps://tokyocheapo.com/events/kite-market/20270225/"
    },
    "firstSeen": "2026-12-03T13:35:54Z"
+  },
+  {
+   "id": "ba3457c3ad",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "dates": "Sat, Feb 27",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-27",
+    "end": "2027-02-28",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-04T19:48:17Z"
   },
   {
    "id": "120883b190",

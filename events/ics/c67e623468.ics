@@ -5,14 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c67e623468-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261105T013153Z
-SEQUENCE:1
-LAST-MODIFIED:20261105T013153Z
+DTSTAMP:20261204T194817Z
+SEQUENCE:2
+LAST-MODIFIED:20261204T194817Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
 SUMMARY:Oji Fox Parade (Kitsune no Gyoretsu)
-DESCRIPTION:https://www.gotokyo.org/en/spot/ev107/index.html
+LOCATION:Oji Inari Shrine
+DESCRIPTION:Hours: 11 PM–1:30 AM\n\nThe Oji Fox Parade\, a new year tradi
+ tion\, has over 300 participants in traditional costumes and fox masks\, w
+ alking to Oji Inari Shrine.\n\nhttps://www.gotokyo.org/en/spot/ev107/index
+ .html
 URL:https://www.gotokyo.org/en/spot/ev107/index.html
 END:VEVENT
 END:VCALENDAR

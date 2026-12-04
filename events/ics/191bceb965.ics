@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:191bceb965-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261204T194817Z
+SEQUENCE:0
+DTSTART:20270117T000000Z
+DTEND:20270117T040000Z
+SUMMARY:Okusawa New Year District Festival
+LOCATION:Higashi-Tamagawa Elementary School\, 1-1-1 Okusawa\, Setagaya
+DESCRIPTION:Enjoy a community festival featuring fun activities and smiling
+  faces for all ages.\n\nhttps://www.city.setagaya.lg.jp/01019/28152.html
+URL:https://www.city.setagaya.lg.jp/01019/28152.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d21aabdf64-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261204T194817Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Roppongi Hills New Year
+LOCATION:Roppongi
+DESCRIPTION:Taiko\, lion dances\, mochi and lucky bags to start the year at
+  Roppongi Hills.\n\nhttps://tokyocheapo.com/events/roppongi-hills-new-year
+ /
+URL:https://tokyocheapo.com/events/roppongi-hills-new-year/
+END:VEVENT
+END:VCALENDAR
