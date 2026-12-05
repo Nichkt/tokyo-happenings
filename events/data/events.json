@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-04T19:48:17Z",
+ "generatedAt": "2026-12-05T19:24:33Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-05",
- "until": "2027-02-27",
+ "from": "2026-12-06",
+ "until": "2027-02-28",
  "regions": [
   {
    "id": "ADACHI",
@@ -203,7 +203,7 @@
   },
   {
    "name": "Edogawa City events",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Fuchu City events",
@@ -223,18 +223,14 @@
   },
   {
    "name": "Meguro City events",
-   "events": 3
+   "events": 2
   },
   {
    "name": "Minato City events",
-   "events": 3
+   "events": 2
   },
   {
    "name": "Nakano City events",
-   "events": 1
-  },
-  {
-   "name": "Nerima City sightseeing events",
    "events": 1
   },
   {
@@ -243,7 +239,7 @@
   },
   {
    "name": "Suginami City events",
-   "events": 6
+   "events": 4
   },
   {
    "name": "Sumida City events",
@@ -259,7 +255,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 132
+   "events": 131
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -850,9 +846,9 @@
    "placeLines": "Tokyo Tower, Shibakoen",
    "region": "MINATO",
    "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "A European Christmas market lands in Japan at the foot of Tokyo Tower.",
+   "cost": "¥1,000 – ¥2,000",
+   "free": false,
+   "summary": "Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.",
    "url": "https://www.gotokyo.org/en/spot/ev135/index.html",
    "image": "https://www.gotokyo.org/en/spot/ev135/images/ev135_main_450_gd10142_01.webp",
    "imageCredit": "GO TOKYO",
@@ -866,11 +862,11 @@
     "allDay": true,
     "start": "2026-11-13",
     "end": "2026-12-26",
-    "notes": "Hours: 12–10 PM\n\nA European Christmas market lands in Japan at the foot of Tokyo Tower.\n\nhttps://www.gotokyo.org/en/spot/ev135/index.html"
+    "notes": "Hours: 12–10 PM\n\nWander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.\n\nhttps://www.gotokyo.org/en/spot/ev135/index.html"
    },
    "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-18T19:27:00Z"
+   "revision": 3,
+   "changed": "2026-12-05T19:24:33Z"
   },
   {
    "id": "f0dacf729b",
@@ -1441,40 +1437,6 @@
    "changed": "2026-11-16T21:06:45Z"
   },
   {
-   "id": "4ce21f3fdf",
-   "series": "d1108343a5",
-   "title": "Shimokitazawa Flea Market",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "startMinute": 720,
-   "endMinute": 1020,
-   "dates": "Dec 3–6",
-   "time": "12–5 PM",
-   "place": "Shimokitazawa",
-   "placeLines": "Shimokitazawa",
-   "region": "SETAGAYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Find your next dream flea market treasure at this trendy market in Shimokitazawa.",
-   "url": "https://tokyocheapo.com/events/shimokitazawa-flea-market/20261203/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/01/GettyImages-485039700-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shimokitazawa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-03",
-    "end": "2026-12-07",
-    "notes": "Hours: 12–5 PM\n\nFind your next dream flea market treasure at this trendy market in Shimokitazawa.\n\nhttps://tokyocheapo.com/events/shimokitazawa-flea-market/20261203/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 3,
-   "changed": "2026-11-28T19:00:05Z"
-  },
-  {
    "id": "15b2993eb3",
    "series": "d347d4e7bc",
    "title": "Czech Festival 2026",
@@ -1681,33 +1643,6 @@
    "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
-   "id": "f40037d2ec",
-   "series": "73ccdc52ad",
-   "title": "Minato Manufacturing, Commerce, and Tourism Fair",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "dates": "Sat, Dec 5",
-   "place": "Futsunotsuji Square, Minato",
-   "placeLines": "Futsunotsuji Square, Minato",
-   "region": "MINATO",
-   "category": "COMMUNITY",
-   "summary": "Local manufacturing, commerce, and tourism are showcased with various exhibits and booths.",
-   "url": "https://www.city.minato.tokyo.jp/kouhou/event/261205-monodukuri.html",
-   "image": "https://www.city.minato.tokyo.jp/images/182074/20261029105037.png",
-   "imageCredit": "Minato City events",
-   "sources": [
-    "Minato City events"
-   ],
-   "map": "Futsunotsuji Square, Minato",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "notes": "Local manufacturing, commerce, and tourism are showcased with various exhibits and booths.\n\nhttps://www.city.minato.tokyo.jp/kouhou/event/261205-monodukuri.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
    "id": "5324a14c28",
    "series": "798a2c305f",
    "title": "Odaiba Rainbow Fireworks 2026",
@@ -1773,128 +1708,6 @@
    "firstSeen": "2026-11-24T21:23:02Z"
   },
   {
-   "id": "ba46e34bdd",
-   "series": "81d2a29d3b",
-   "title": "Fallen Leaves Thanksgiving Festival",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 540,
-   "endMinute": 900,
-   "dates": "Sat, Dec 5",
-   "time": "9 AM–3 PM",
-   "place": "Various Parks in Suginami",
-   "placeLines": "Various Parks in Suginami",
-   "region": "SUGINAMI",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "People gather at local parks to rake fallen leaves and enjoy fun outdoor activities.",
-   "url": "https://www.city.suginami.tokyo.jp/s100/event/23008.html",
-   "sources": [
-    "Suginami City events"
-   ],
-   "map": "Various Parks in Suginami",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T00:00:00Z",
-    "end": "2026-12-05T06:00:00Z",
-    "notes": "People gather at local parks to rake fallen leaves and enjoy fun outdoor activities.\n\nhttps://www.city.suginami.tokyo.jp/s100/event/23008.html"
-   },
-   "firstSeen": "2026-11-14T17:13:09Z"
-  },
-  {
-   "id": "0aae37701c",
-   "series": "242bebb563",
-   "title": "Disabilities Welfare Festival",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Sat, Dec 5",
-   "time": "10 AM–3 PM",
-   "place": "Hikarigaoka Kumin Center and Hikarigaoka Park Fureai-no-Michi, Nerima",
-   "placeLines": "Hikarigaoka Kumin Center and Hikarigaoka Park Fureai-no-Michi, Nerima\n2-9-6 Hikarigaoka, Nerima",
-   "region": "NERIMA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy food stalls, craft sales, and displays presented by welfare organizations and facilities.",
-   "url": "https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/koryu/syogai_festival.html",
-   "sources": [
-    "Nerima City sightseeing events"
-   ],
-   "map": "Hikarigaoka Kumin Center and Hikarigaoka Park Fureai-no-Michi, 2-9-6 Hikarigaoka, Nerima",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T01:00:00Z",
-    "end": "2026-12-05T06:00:00Z",
-    "notes": "Enjoy food stalls, craft sales, and displays presented by welfare organizations and facilities.\n\nhttps://www.city.nerima.tokyo.jp/hokenfukushi/shogai/koryu/syogai_festival.html"
-   },
-   "firstSeen": "2026-11-05T00:25:32Z"
-  },
-  {
-   "id": "75984221da",
-   "series": "b905b0147c",
-   "title": "Edogawa Volunteer Festival",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Sat, Dec 5",
-   "time": "10 AM–3 PM",
-   "place": "Tower Hall Funabori, Edogawa",
-   "placeLines": "Tower Hall Funabori, Edogawa\n4-1-1 Funabori, Edogawa",
-   "region": "EDOGAWA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Volunteer groups showcase their activities with stage performances and a flea market.",
-   "url": "https://www.city.edogawa.tokyo.jp/event/261205volunteer.html",
-   "image": "https://www.city.edogawa.tokyo.jp/shared_images/masturi.gif",
-   "imageCredit": "Edogawa City events",
-   "sources": [
-    "Edogawa City events"
-   ],
-   "map": "Tower Hall Funabori, 4-1-1 Funabori, Edogawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T01:00:00Z",
-    "end": "2026-12-05T06:00:00Z",
-    "notes": "Volunteer groups showcase their activities with stage performances and a flea market.\n\nhttps://www.city.edogawa.tokyo.jp/event/261205volunteer.html"
-   },
-   "firstSeen": "2026-11-14T17:13:09Z"
-  },
-  {
-   "id": "b613d35acd",
-   "series": "eb39a33723",
-   "title": "Giants Hometown Fes",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sat, Dec 5",
-   "time": "10 AM–4 PM",
-   "place": "Giants Town Stadium, Inagi",
-   "placeLines": "Giants Town Stadium, Inagi\nNanayama 95-1, Yanokuchi, Inagi",
-   "region": "TAMA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Baseball fans can enjoy professional player experiences on the field, talk shows, and job experience programs.",
-   "url": "https://www.city.chofu.lg.jp/040070/p026456.html",
-   "sources": [
-    "Chofu City events"
-   ],
-   "map": "Giants Town Stadium, Nanayama 95-1, Yanokuchi, Inagi",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T01:00:00Z",
-    "end": "2026-12-05T07:00:00Z",
-    "notes": "Baseball fans can enjoy professional player experiences on the field, talk shows, and job experience programs.\n\nhttps://www.city.chofu.lg.jp/040070/p026456.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
    "id": "ba1109a902",
    "series": "081dbd7188",
    "title": "Heiwajima Antiques Fair",
@@ -1925,39 +1738,6 @@
     "notes": "Hours: 10 AM–5 PM\n\nHeiwajima Antiques Festival is the place for serious antique lovers.\n\nhttps://tokyocheapo.com/events/heiwajima-antiques-fair/"
    },
    "firstSeen": "2026-11-24T21:23:02Z"
-  },
-  {
-   "id": "f835c8e0f8",
-   "series": "d35d7c0e8d",
-   "title": "RE:3 Market: Book and Coffee Festival in Koenji",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sat, Dec 5",
-   "time": "10 AM–4 PM",
-   "place": "Koenji",
-   "placeLines": "Koenji",
-   "region": "SUGINAMI",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Coffee, books and a street flea market take over the grounds of Myoho-ji Temple in Suginami for a day each December.",
-   "description": "Coffee, books and a street flea market take over the grounds of Myoho-ji Temple in Suginami for a day each December. What to expect Eight coffee shops and bookstores from around Tokyo set up ...",
-   "url": "https://tokyocheapo.com/events/re3-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/myohoji-temple-soshido-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Koenji",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T01:00:00Z",
-    "end": "2026-12-05T07:00:00Z",
-    "notes": "Coffee, books and a street flea market take over the grounds of Myoho-ji Temple in Suginami for a day each December.\n\nhttps://tokyocheapo.com/events/re3-market/"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "9a1f1f8ee2",
@@ -1994,39 +1774,6 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "ef283e5eea",
-   "series": "6e6309ea49",
-   "title": "Christmas Market for All Ages",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 630,
-   "endMinute": 870,
-   "dates": "Sat, Dec 5",
-   "time": "10:30 AM–2:30 PM",
-   "place": "Community Flat Higashihara, Suginami",
-   "placeLines": "Community Flat Higashihara, Suginami\n1-23-23 Shimoigusa, Suginami",
-   "region": "SUGINAMI",
-   "category": "SEASONAL",
-   "cost": "¥1,000 – ¥2,000",
-   "free": false,
-   "summary": "Enjoy mini concerts, Christmas workshops, games, and festive food and goods sales.",
-   "url": "https://www.city.suginami.tokyo.jp/s020/event/28883.html",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/tokyo-christmas-market-shin-toyosu-huts-pyramid-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Suginami City events",
-    "Tokyo Cheapo"
-   ],
-   "map": "Community Flat Higashihara, 1-23-23 Shimoigusa, Suginami",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T01:30:00Z",
-    "end": "2026-12-05T05:30:00Z",
-    "notes": "Enjoy mini concerts, Christmas workshops, games, and festive food and goods sales.\n\nhttps://www.city.suginami.tokyo.jp/s020/event/28883.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
    "id": "29355575ec",
    "series": "a54cb12da2",
    "title": "Marche de Chofu",
@@ -2057,34 +1804,38 @@
    "firstSeen": "2026-11-11T17:49:00Z"
   },
   {
-   "id": "fca9154190",
-   "series": "0c19714872",
-   "title": "Meguro Fureai Festival",
+   "id": "4ce21f3fdf",
+   "series": "d1108343a5",
+   "title": "Shimokitazawa Flea Market",
    "start": "2026-12-05",
-   "end": "2026-12-05",
-   "startMinute": 630,
-   "endMinute": 960,
-   "dates": "Sat, Dec 5",
-   "time": "10:30 AM–4 PM",
-   "place": "Nakameguro GT",
-   "placeLines": "Nakameguro GT\n2-1-3 Kami-meguro, Meguro",
-   "region": "MEGURO",
-   "category": "COMMUNITY",
+   "end": "2026-12-06",
+   "startMinute": 720,
+   "endMinute": 1020,
+   "dates": "Dec 5–6",
+   "time": "12–5 PM",
+   "place": "Shimokitazawa",
+   "placeLines": "Shimokitazawa",
+   "region": "SETAGAYA",
+   "category": "NIGHT_MARKET",
    "cost": "Free",
    "free": true,
-   "summary": "A community festival featuring arts, student musical performances, and goods made by welfare facilities.",
-   "url": "https://www.city.meguro.tokyo.jp/shougaishisaku/event/kinennjigyou.html",
+   "summary": "Find your next dream flea market treasure at this trendy market in Shimokitazawa.",
+   "url": "https://tokyocheapo.com/events/shimokitazawa-flea-market/20261205/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/01/GettyImages-485039700-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
    "sources": [
-    "Meguro City events"
+    "Tokyo Cheapo"
    ],
-   "map": "Nakameguro GT, 2-1-3 Kami-meguro, Meguro",
+   "map": "Shimokitazawa",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T01:30:00Z",
-    "end": "2026-12-05T07:00:00Z",
-    "notes": "A community festival featuring arts, student musical performances, and goods made by welfare facilities.\n\nhttps://www.city.meguro.tokyo.jp/shougaishisaku/event/kinennjigyou.html"
+    "allDay": true,
+    "start": "2026-12-05",
+    "end": "2026-12-07",
+    "notes": "Hours: 12–5 PM\n\nFind your next dream flea market treasure at this trendy market in Shimokitazawa.\n\nhttps://tokyocheapo.com/events/shimokitazawa-flea-market/20261205/"
    },
-   "firstSeen": "2026-11-04T21:05:06Z"
+   "firstSeen": "2026-11-05T00:00:30Z",
+   "revision": 4,
+   "changed": "2026-12-05T19:24:33Z"
   },
   {
    "id": "0b6207784f",
@@ -7149,8 +6900,8 @@
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
    "start": "2027-02-27",
-   "end": "2027-02-27",
-   "dates": "Sat, Feb 27",
+   "end": "2027-02-28",
+   "dates": "Feb 27–28",
    "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "region": "SHINAGAWA",
@@ -7163,10 +6914,74 @@
    "calendar": {
     "allDay": true,
     "start": "2027-02-27",
-    "end": "2027-02-28",
+    "end": "2027-03-01",
     "notes": "https://trx.jp/en/schejule"
    },
-   "firstSeen": "2026-12-04T19:48:17Z"
+   "firstSeen": "2026-12-04T19:48:17Z",
+   "revision": 1,
+   "changed": "2026-12-05T19:24:33Z"
+  },
+  {
+   "id": "ad0fb84b86",
+   "series": "38c19ae6ab",
+   "title": "Chofu Citizens Exchange Festa",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "startMinute": 600,
+   "endMinute": 1020,
+   "dates": "Sun, Feb 28",
+   "time": "10 AM–5 PM",
+   "place": "Chofu Station North Square Event Plaza",
+   "placeLines": "Chofu Station North Square Event Plaza",
+   "region": "TAMA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Local citizens and groups gather for performances, volunteer promotion, and community collaboration activities.",
+   "url": "https://www.city.chofu.lg.jp/040020/p021174.html",
+   "sources": [
+    "Chofu City events"
+   ],
+   "map": "Chofu Station North Square Event Plaza",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-28T01:00:00Z",
+    "end": "2027-02-28T08:00:00Z",
+    "notes": "Local citizens and groups gather for performances, volunteer promotion, and community collaboration activities.\n\nhttps://www.city.chofu.lg.jp/040020/p021174.html"
+   },
+   "firstSeen": "2026-12-05T19:24:33Z"
+  },
+  {
+   "id": "3fac4cd652",
+   "series": "d3b0472641",
+   "title": "Tokyo Romantic Flea Market",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Sun, Feb 28",
+   "time": "10 AM–4 PM",
+   "place": "Ariake",
+   "placeLines": "Ariake",
+   "region": "KOTO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy a sweet stroll around this antique Tokyo Flea Market.",
+   "url": "https://tokyocheapo.com/events/tokyo-romantic-flea-market/20270228/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Flea-market-Japan-iStock-530003716-akiyoko-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Ariake",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-28T01:00:00Z",
+    "end": "2027-02-28T07:00:00Z",
+    "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270228/"
+   },
+   "firstSeen": "2026-12-05T19:24:33Z"
   },
   {
    "id": "120883b190",

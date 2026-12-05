@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad0fb84b86-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261205T192433Z
+SEQUENCE:0
+DTSTART:20270228T010000Z
+DTEND:20270228T080000Z
+SUMMARY:Chofu Citizens Exchange Festa
+LOCATION:Chofu Station North Square Event Plaza
+DESCRIPTION:Local citizens and groups gather for performances\, volunteer p
+ romotion\, and community collaboration activities.\n\nhttps://www.city.cho
+ fu.lg.jp/040020/p021174.html
+URL:https://www.city.chofu.lg.jp/040020/p021174.html
+END:VEVENT
+END:VCALENDAR
