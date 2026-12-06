@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a18c78e83c-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261206T192405Z
+SEQUENCE:0
+DTSTART:20270110T010000Z
+DTEND:20270110T060000Z
+SUMMARY:New Year Festival and New Year Children's Festival
+LOCATION:Setagaya City Office Surrounding Area\, 4-21-27 Setagaya\, Setagay
+ a
+DESCRIPTION:Children can enjoy snow play\, ice slides\, food stalls\, stamp
+  rallies\, and stage performances.\n\nhttps://www.city.setagaya.lg.jp/0200
+ 6/36337.html
+URL:https://www.city.setagaya.lg.jp/02006/36337.html
+END:VEVENT
+END:VCALENDAR

@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-05T19:24:33Z",
+ "generatedAt": "2026-12-06T19:24:05Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-06",
- "until": "2027-02-28",
+ "from": "2026-12-07",
+ "until": "2027-03-01",
  "regions": [
   {
    "id": "ADACHI",
@@ -199,19 +199,15 @@
   },
   {
    "name": "Chofu City events",
-   "events": 2
-  },
-  {
-   "name": "Edogawa City events",
    "events": 1
   },
   {
    "name": "Fuchu City events",
-   "events": 2
+   "events": 1
   },
   {
    "name": "GO TOKYO",
-   "events": 18
+   "events": 16
   },
   {
    "name": "Kita City events",
@@ -219,7 +215,7 @@
   },
   {
    "name": "Machida City sightseeing events",
-   "events": 5
+   "events": 4
   },
   {
    "name": "Meguro City events",
@@ -235,19 +231,11 @@
   },
   {
    "name": "Setagaya City events",
-   "events": 3
-  },
-  {
-   "name": "Suginami City events",
    "events": 4
   },
   {
-   "name": "Sumida City events",
-   "events": 1
-  },
-  {
-   "name": "Tachikawa City events",
-   "events": 1
+   "name": "Suginami City events",
+   "events": 3
   },
   {
    "name": "Taito City events",
@@ -255,11 +243,11 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 131
+   "events": 110
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 22
+   "events": 20
   },
   {
    "name": "Tokyo Weekender",
@@ -267,11 +255,11 @@
   },
   {
    "name": "Toshima City events",
-   "events": 6
+   "events": 5
   },
   {
    "name": "Ueno Park events",
-   "events": 7
+   "events": 5
   },
   {
    "name": "Yoyogi Park Events & Festivals",
@@ -343,36 +331,6 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "52fbbb855b",
-   "series": "8c6390bb43",
-   "title": "Refugee Film Festival",
-   "start": "2026-11-05",
-   "end": "2026-12-06",
-   "dates": "Nov 5–Dec 6",
-   "place": "Hibiya",
-   "placeLines": "Hibiya",
-   "region": "CHIYODA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Hosted by Japan for UNHCR, this festival aims to foster empathy through film.",
-   "description": "Hosted by Japan for UNHCR, this festival aims to foster empathy through film. Eight films, online across Japan and in Tokyo theaters.",
-   "url": "https://tokyocheapo.com/events/refugee-film-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/refugee-film-festival-2026-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Hibiya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-05",
-    "end": "2026-12-07",
-    "notes": "Hosted by Japan for UNHCR, this festival aims to foster empathy through film.\n\nhttps://tokyocheapo.com/events/refugee-film-festival/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z"
   },
   {
    "id": "3663e54dd1",
@@ -902,38 +860,6 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
-   "id": "2d2fefdb0b",
-   "series": "c1d3d10615",
-   "title": "Tokyo Human Rights Awareness Festival",
-   "start": "2026-11-15",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 1020,
-   "dates": "Nov 15–Dec 6",
-   "time": "10 AM–5 PM",
-   "place": "Marunouchi",
-   "placeLines": "Marunouchi",
-   "region": "CHIYODA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "How about a game of wheelchair basketball?",
-   "url": "https://tokyocheapo.com/events/human-rights-awareness-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/10/main-7-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Marunouchi",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-15",
-    "end": "2026-12-07",
-    "notes": "Hours: 10 AM–5 PM\n\nHow about a game of wheelchair basketball?\n\nhttps://tokyocheapo.com/events/human-rights-awareness-festival/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z"
-  },
-  {
    "id": "bdf63a6d5c",
    "series": "8c3848ea8f",
    "title": "Takanawa Gateway City Christmas",
@@ -1095,37 +1021,6 @@
    "firstSeen": "2026-11-18T19:27:00Z"
   },
   {
-   "id": "04b6754c87",
-   "series": "5cfa6ac7b9",
-   "title": "Kamakura Hasedera Temple Autumn Illuminations",
-   "start": "2026-11-21",
-   "end": "2026-12-06",
-   "dates": "Nov 21–Dec 6",
-   "place": "Kamakura",
-   "placeLines": "Kamakura",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "¥400 (at the door)",
-   "free": false,
-   "summary": "See the beauty of autumn nights at Kamakura's Hasedera Temple Illuminations.",
-   "url": "https://tokyocheapo.com/events/kamakura-hasedera-temple-autumn-illuminations/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2017/04/Hasedera-Temple-Kamakura-iStock-946699828-benito_anu-1-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Kamakura",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-21",
-    "end": "2026-12-07",
-    "notes": "See the beauty of autumn nights at Kamakura's Hasedera Temple Illuminations.\n\nhttps://tokyocheapo.com/events/kamakura-hasedera-temple-autumn-illuminations/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "09a62b219e",
    "series": "3a1952c44c",
    "title": "Chiikawa Christmas Market",
@@ -1159,64 +1054,6 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T00:00:30Z"
-  },
-  {
-   "id": "a64f2cefe5",
-   "series": "e2ee7e9d4e",
-   "title": "Special Night Viewing of the Autumn Leaves at Rikugien Gardens",
-   "start": "2026-11-25",
-   "end": "2026-12-06",
-   "dates": "Nov 25–Dec 6",
-   "region": "BUNKYO",
-   "category": "SEASONAL",
-   "url": "https://www.gotokyo.org/en/spot/ev126/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev126/images/ev126_main_450_gd10147.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-25",
-    "end": "2026-12-07",
-    "notes": "https://www.gotokyo.org/en/spot/ev126/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "741c3e9a96",
-   "series": "a5daada6a1",
-   "title": "Autumn Evening Illumination at Rikugien Gardens",
-   "start": "2026-11-25",
-   "end": "2026-12-06",
-   "startMinute": 1080,
-   "endMinute": 1230,
-   "dates": "Nov 25–Dec 6",
-   "time": "6–8:30 PM",
-   "place": "Komagome",
-   "placeLines": "Komagome",
-   "region": "TOSHIMA",
-   "category": "SEASONAL",
-   "free": false,
-   "summary": "A fall foliage viewing illumination event.",
-   "url": "https://tokyocheapo.com/events/autumn-evening-illumination-at-rikugien-gardens/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/11/rikugien-autumn-illumination-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Komagome",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-25",
-    "end": "2026-12-07",
-    "notes": "Hours: 6–8:30 PM\n\nA fall foliage viewing illumination event.\n\nhttps://tokyocheapo.com/events/autumn-evening-illumination-at-rikugien-gardens/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "d2c81e8f1f",
@@ -1253,35 +1090,6 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 2,
    "changed": "2026-11-17T19:56:05Z"
-  },
-  {
-   "id": "ac42fe8715",
-   "series": "72091a6632",
-   "title": "Otaguro Park Autumn Illumination",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "dates": "Nov 27–Dec 6",
-   "place": "Ogikubo",
-   "placeLines": "Ogikubo",
-   "region": "SUGINAMI",
-   "category": "SEASONAL",
-   "cost": "¥300 (at the door)",
-   "free": false,
-   "summary": "Take a walk and enjoy the changing colors of the autumn leaves even at night in Ogikubo.",
-   "url": "https://tokyocheapo.com/events/otaguro-park-autumn-illumination/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/11/otaguro-park-autumn-GettyImages-1248402022-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ogikubo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-27",
-    "end": "2026-12-07",
-    "notes": "Take a walk and enjoy the changing colors of the autumn leaves even at night in Ogikubo.\n\nhttps://tokyocheapo.com/events/otaguro-park-autumn-illumination/"
-   },
-   "firstSeen": "2026-11-10T18:43:58Z"
   },
   {
    "id": "268748a0f8",
@@ -1437,95 +1245,6 @@
    "changed": "2026-11-16T21:06:45Z"
   },
   {
-   "id": "15b2993eb3",
-   "series": "d347d4e7bc",
-   "title": "Czech Festival 2026",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "dates": "Dec 4–6",
-   "place": "Futakotamagawa",
-   "placeLines": "Futakotamagawa",
-   "region": "SETAGAYA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Dip your toes into a new culture at the Czech Festival.",
-   "description": "Dip your toes into a new culture at the Czech Festival. You can try everything from traditional Czech food and drinks, to cosmetics and toys - there's sure to be something for you!",
-   "url": "https://tokyocheapo.com/events/czech-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/09/Czech_Festival-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Futakotamagawa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-07",
-    "notes": "Dip your toes into a new culture at the Czech Festival.\n\nhttps://tokyocheapo.com/events/czech-festival/"
-   },
-   "firstSeen": "2026-11-24T21:23:02Z"
-  },
-  {
-   "id": "87fd91073c",
-   "series": "1cb6508098",
-   "title": "Inspire Tokyo",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "dates": "Dec 4–6",
-   "place": "Yoyogi",
-   "placeLines": "Yoyogi",
-   "region": "SHIBUYA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "This three-day festival promises music, food, art, and fashion.",
-   "url": "https://tokyocheapo.com/events/inspire-tokyo/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/inspire-tokyo-2026-winter-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Yoyogi",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-07",
-    "notes": "This three-day festival promises music, food, art, and fashion.\n\nhttps://tokyocheapo.com/events/inspire-tokyo/"
-   },
-   "firstSeen": "2026-12-02T09:09:02Z"
-  },
-  {
-   "id": "984c413911",
-   "series": "ee0fe8f744",
-   "title": "Japan Fisherman’s Festival",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "dates": "Dec 4–6",
-   "place": "Hibiya",
-   "placeLines": "Hibiya",
-   "region": "CHIYODA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Come prepared with an empty stomach to the Japan Fisherman's Festival.",
-   "description": "Come prepared with an empty stomach to the Japan Fisherman's Festival. Will you go for the international seafood menu with Japanese twists or stick to the traditional menu options?",
-   "url": "https://tokyocheapo.com/events/japan-fishermans-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/07/ayu-sweetfish-iStock-1211411134-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Hibiya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-07",
-    "notes": "Come prepared with an empty stomach to the Japan Fisherman's Festival.\n\nhttps://tokyocheapo.com/events/japan-fishermans-festival/"
-   },
-   "firstSeen": "2026-11-24T21:23:02Z"
-  },
-  {
    "id": "af86afdf50",
    "series": "fcbc5a5ee4",
    "title": "Meet Your Art Festival Annex",
@@ -1618,31 +1337,6 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "894f7e3c75",
-   "series": "6c72a4b824",
-   "title": "Kanto-Koshin Regional Nishikigoi Show",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "dates": "Dec 5–6",
-   "place": "Ueno Park, Taito",
-   "placeLines": "Ueno Park, Taito",
-   "region": "TAITO",
-   "category": "CULTURAL",
-   "summary": "Prize-winning colored carp from across the region are displayed for visitors to admire.",
-   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
-   "sources": [
-    "Ueno Park events"
-   ],
-   "map": "Ueno Park, Taito",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Prize-winning colored carp from across the region are displayed for visitors to admire.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
    "id": "5324a14c28",
    "series": "798a2c305f",
    "title": "Odaiba Rainbow Fireworks 2026",
@@ -1675,169 +1369,6 @@
    "changed": "2026-11-17T19:56:05Z"
   },
   {
-   "id": "2dac12047f",
-   "series": "38bd167bf6",
-   "title": "Masayume: The Giant Face Returns to the Sky Over Yoyogi Park",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startMinute": 330,
-   "endMinute": 660,
-   "dates": "Dec 5–6",
-   "time": "5:30–11 AM",
-   "place": "Harajuku",
-   "placeLines": "Harajuku",
-   "region": "SHIBUYA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "A stranger's giant face, floating over the park.",
-   "description": "A stranger's giant face, floating over the park. Free, no booking.",
-   "url": "https://tokyocheapo.com/events/giant-face-yoyogi-park/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/masayume-me-2021-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Harajuku",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Hours: 5:30–11 AM\n\nA stranger's giant face, floating over the park.\n\nhttps://tokyocheapo.com/events/giant-face-yoyogi-park/"
-   },
-   "firstSeen": "2026-11-24T21:23:02Z"
-  },
-  {
-   "id": "ba1109a902",
-   "series": "081dbd7188",
-   "title": "Heiwajima Antiques Fair",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 1020,
-   "dates": "Dec 5–6",
-   "time": "10 AM–5 PM",
-   "place": "Heiwajima",
-   "placeLines": "Heiwajima",
-   "region": "OTA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Heiwajima Antiques Festival is the place for serious antique lovers.",
-   "url": "https://tokyocheapo.com/events/heiwajima-antiques-fair/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/07/GettyImages-1210525231-1-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Heiwajima",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Hours: 10 AM–5 PM\n\nHeiwajima Antiques Festival is the place for serious antique lovers.\n\nhttps://tokyocheapo.com/events/heiwajima-antiques-fair/"
-   },
-   "firstSeen": "2026-11-24T21:23:02Z"
-  },
-  {
-   "id": "9a1f1f8ee2",
-   "series": "ffd84e0dd2",
-   "title": "UNU Farmers Market",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Dec 5–6",
-   "time": "10 AM–4 PM",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "FARMERS",
-   "cost": "Free",
-   "free": true,
-   "summary": "Pick up fresh veg and much, much more.",
-   "url": "https://tokyocheapo.com/events/unu-farmers-market/20261205/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub6-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Hours: 10 AM–4 PM\n\nPick up fresh veg and much, much more.\n\nhttps://tokyocheapo.com/events/unu-farmers-market/20261205/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "29355575ec",
-   "series": "a54cb12da2",
-   "title": "Marche de Chofu",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startMinute": 630,
-   "endMinute": 960,
-   "dates": "Dec 5–6",
-   "time": "10:30 AM–4 PM",
-   "place": "Chofu Station Square",
-   "placeLines": "Chofu Station Square",
-   "region": "TAMA",
-   "category": "FOOD",
-   "cost": "Free",
-   "free": true,
-   "summary": "Browse fresh local vegetables, food trucks, crafts, and enjoy street live music performances.",
-   "url": "https://www.city.chofu.lg.jp/040060/p025065.html",
-   "sources": [
-    "Chofu City events"
-   ],
-   "map": "Chofu Station Square",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Hours: 10:30 AM–4 PM\n\nBrowse fresh local vegetables, food trucks, crafts, and enjoy street live music performances.\n\nhttps://www.city.chofu.lg.jp/040060/p025065.html"
-   },
-   "firstSeen": "2026-11-11T17:49:00Z"
-  },
-  {
-   "id": "4ce21f3fdf",
-   "series": "d1108343a5",
-   "title": "Shimokitazawa Flea Market",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "startMinute": 720,
-   "endMinute": 1020,
-   "dates": "Dec 5–6",
-   "time": "12–5 PM",
-   "place": "Shimokitazawa",
-   "placeLines": "Shimokitazawa",
-   "region": "SETAGAYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Find your next dream flea market treasure at this trendy market in Shimokitazawa.",
-   "url": "https://tokyocheapo.com/events/shimokitazawa-flea-market/20261205/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/01/GettyImages-485039700-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shimokitazawa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-07",
-    "notes": "Hours: 12–5 PM\n\nFind your next dream flea market treasure at this trendy market in Shimokitazawa.\n\nhttps://tokyocheapo.com/events/shimokitazawa-flea-market/20261205/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 4,
-   "changed": "2026-12-05T19:24:33Z"
-  },
-  {
    "id": "0b6207784f",
    "series": "dc9064c630",
    "title": "Hanayashiki Christmas",
@@ -1867,598 +1398,6 @@
     "notes": "Hours: 1 PM\n\nDance along to Christmas songs at the retro Asakusa amusement park.\n\nhttps://tokyocheapo.com/events/hanayashiki-christmas/"
    },
    "firstSeen": "2026-12-03T13:35:54Z"
-  },
-  {
-   "id": "f4f72446d8",
-   "series": "94d6133a35",
-   "title": "MOTTAINAI Flea Market at Kichijoji Parco Rooftop",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "dates": "Sun, Dec 6",
-   "place": "Kichijoji Parco Rooftop, Musashino City",
-   "placeLines": "Kichijoji Parco Rooftop, Musashino City",
-   "region": "TAMA",
-   "category": "NIGHT_MARKET",
-   "url": "https://trx.jp/en/schejule",
-   "sources": [
-    "Tokyo Recycle Movement flea markets"
-   ],
-   "map": "Kichijoji Parco Rooftop, Musashino City",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-06",
-    "end": "2026-12-07",
-    "notes": "https://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "d25aabd9a9",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "dates": "Sun, Dec 6",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-06",
-    "end": "2026-12-07",
-    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 3,
-   "changed": "2026-12-04T19:48:17Z"
-  },
-  {
-   "id": "3ff7e9fbc4",
-   "series": "c003f87c31",
-   "title": "Oji Bamboo Rake Fair (Kumade-ichi)",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "dates": "Sun, Dec 6",
-   "region": "KITA",
-   "category": "COMMUNITY",
-   "url": "https://www.gotokyo.org/en/spot/ev127/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev127/images/ev127_gd10148_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-06",
-    "end": "2026-12-07",
-    "notes": "https://www.gotokyo.org/en/spot/ev127/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "5f7b311dbe",
-   "series": "cc1865c51d",
-   "title": "Ueno Antique Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "dates": "Sun, Dec 6",
-   "place": "Ueno Park, Taito",
-   "placeLines": "Ueno Park, Taito",
-   "region": "TAITO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Browse and purchase vintage items, antiques, and unique collectibles at the park.",
-   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
-   "sources": [
-    "Ueno Park events"
-   ],
-   "map": "Ueno Park, Taito",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-06",
-    "end": "2026-12-07",
-    "notes": "Browse and purchase vintage items, antiques, and unique collectibles at the park.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "8b0ee598f3",
-   "series": "7fc16f0119",
-   "title": "Araiyakushi Antique Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 360,
-   "endMinute": 900,
-   "dates": "Sun, Dec 6",
-   "time": "6 AM–3 PM",
-   "place": "Nakano",
-   "placeLines": "Nakano",
-   "region": "NAKANO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds.",
-   "description": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds. What happens? The Araiyakushi Antique Market spreads out across the grounds of Arai Yakushi Baishoin ...",
-   "url": "https://tokyocheapo.com/events/araiyakushi-antique-market/20261206/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/10/nogi-shrine-antique-market_gdl-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Nakano",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T21:00:00Z",
-    "end": "2026-12-06T06:00:00Z",
-    "notes": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds.\n\nhttps://tokyocheapo.com/events/araiyakushi-antique-market/20261206/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "53fbc765a0",
-   "series": "08f85f3e39",
-   "title": "Hanazono Shrine Antique Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 420,
-   "endMinute": 960,
-   "dates": "Sun, Dec 6",
-   "time": "7 AM–4 PM",
-   "place": "Shinjuku",
-   "placeLines": "Shinjuku",
-   "region": "SHINJUKU",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Blue skies are the perfect time to visit this small antique fair.",
-   "description": "Blue skies are the perfect time to visit this small antique fair. Enjoy some casual browsing without the pressure and noise of the larger markets.",
-   "url": "https://tokyocheapo.com/events/hanazono-antique-market/20261206/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Tokyo-flea-market-iStock-844908670-gyro-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shinjuku",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T22:00:00Z",
-    "end": "2026-12-06T07:00:00Z",
-    "notes": "Blue skies are the perfect time to visit this small antique fair.\n\nhttps://tokyocheapo.com/events/hanazono-antique-market/20261206/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "3ed2c80d61",
-   "series": "70a2aa9ee3",
-   "title": "Machida Sunday Morning Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 450,
-   "endMinute": 490,
-   "dates": "Sun, Dec 6",
-   "time": "7:30–8:10 AM",
-   "place": "Welcia Machida Sakai-gawa Store Parking Lot",
-   "placeLines": "Welcia Machida Sakai-gawa Store Parking Lot\n2-10-1 Kiso-higashi, Machida",
-   "region": "TAMA",
-   "category": "FARMERS",
-   "cost": "Free",
-   "free": true,
-   "summary": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.",
-   "url": "https://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html",
-   "sources": [
-    "Machida City sightseeing events"
-   ],
-   "map": "Welcia Machida Sakai-gawa Store Parking Lot, 2-10-1 Kiso-higashi, Machida",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T22:30:00Z",
-    "end": "2026-12-05T23:10:00Z",
-    "notes": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "1110575431",
-   "series": "440efdd753",
-   "title": "Tomioka Hachimangu Shrine Antique Fair & Flea Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 480,
-   "endMinute": 900,
-   "dates": "Sun, Dec 6",
-   "time": "8 AM–3 PM",
-   "place": "Fukagawa",
-   "placeLines": "Fukagawa",
-   "region": "KOTO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "The antique fair leans toward curated, higher-value items, while the flea market is more eclectic.",
-   "url": "https://tokyocheapo.com/events/tomioka-hachimangu-markets/20261206/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2017/07/tomioka-hachimangu-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Fukagawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-05T23:00:00Z",
-    "end": "2026-12-06T06:00:00Z",
-    "notes": "The antique fair leans toward curated, higher-value items, while the flea market is more eclectic.\n\nhttps://tokyocheapo.com/events/tomioka-hachimangu-markets/20261206/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "dee2295262",
-   "series": "c550aa1383",
-   "title": "Komazawa Olympic Park Flea Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 540,
-   "endMinute": 900,
-   "dates": "Sun, Dec 6",
-   "time": "9 AM–3 PM",
-   "place": "Komazawa",
-   "placeLines": "Komazawa",
-   "region": "SETAGAYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "This flea market features 300 stalls selling secondhand goods.",
-   "url": "https://tokyocheapo.com/events/komazawa-olympic-park-flea-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/01/GettyImages-485039700-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Komazawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T00:00:00Z",
-    "end": "2026-12-06T06:00:00Z",
-    "notes": "This flea market features 300 stalls selling secondhand goods.\n\nhttps://tokyocheapo.com/events/komazawa-olympic-park-flea-market/"
-   },
-   "firstSeen": "2026-11-28T19:00:05Z"
-  },
-  {
-   "id": "db8898fd18",
-   "series": "5125f3de0f",
-   "title": "Dream Gakuen Yume Matsuri",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 1020,
-   "dates": "Sun, Dec 6",
-   "time": "10 AM–5 PM",
-   "place": "Tachikawa Child Rearing Support and Health Center Hagukururin",
-   "placeLines": "Tachikawa Child Rearing Support and Health Center Hagukururin\n3-3-6 Kotobuki-cho, Tachikawa",
-   "region": "TAMA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "Children can explore play exhibits and activities showcasing developmental support programs.",
-   "url": "https://www.city.tachikawa.lg.jp/event/e-kenko/1008507.html",
-   "sources": [
-    "Tachikawa City events"
-   ],
-   "map": "Tachikawa Child Rearing Support and Health Center Hagukururin, 3-3-6 Kotobuki-cho, Tachikawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:00:00Z",
-    "end": "2026-12-06T08:00:00Z",
-    "notes": "Children can explore play exhibits and activities showcasing developmental support programs.\n\nhttps://www.city.tachikawa.lg.jp/event/e-kenko/1008507.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "3c4cb7a2f1",
-   "series": "69d04b992e",
-   "title": "Fureai Festa",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Sun, Dec 6",
-   "time": "10 AM–3 PM",
-   "place": "Sesion Suginami",
-   "placeLines": "Sesion Suginami",
-   "region": "SUGINAMI",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "An accessible community festival featuring musical performances, sports trials, art exhibitions, and workshops.",
-   "url": "https://www.city.suginami.tokyo.jp/s036/event/23030.html",
-   "sources": [
-    "Suginami City events"
-   ],
-   "map": "Sesion Suginami",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:00:00Z",
-    "end": "2026-12-06T06:00:00Z",
-    "notes": "An accessible community festival featuring musical performances, sports trials, art exhibitions, and workshops.\n\nhttps://www.city.suginami.tokyo.jp/s036/event/23030.html"
-   },
-   "firstSeen": "2026-11-14T17:13:09Z"
-  },
-  {
-   "id": "f07ff277ac",
-   "series": "8ed91f7c84",
-   "title": "Mottainai Flea Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sun, Dec 6",
-   "time": "10 AM–4 PM",
-   "place": "Gotanda",
-   "placeLines": "Gotanda",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "This is the flea market to shop-til-you-drop — find second hand clothes, DVDs, books, anything you can think of.",
-   "url": "https://tokyocheapo.com/events/mottainai-flea-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/mottainai-shimokitazawa-ctk-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Gotanda",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:00:00Z",
-    "end": "2026-12-06T07:00:00Z",
-    "notes": "This is the flea market to shop-til-you-drop — find second hand clothes, DVDs, books, anything you can think of.\n\nhttps://tokyocheapo.com/events/mottainai-flea-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "572d654a5b",
-   "series": "cc153f4f17",
-   "title": "Oji Tori-no-Ichi Fair",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 1260,
-   "dates": "Sun, Dec 6",
-   "time": "10 AM–9 PM",
-   "place": "Oji",
-   "placeLines": "Oji",
-   "region": "KITA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Explore one of Tokyo's best kept secrets at this historic festival for fortune and prosperity.",
-   "url": "https://tokyocheapo.com/events/oji-tori-no-ichi-fair/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2017/10/GettyImages-809465230-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Oji",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:00:00Z",
-    "end": "2026-12-06T12:00:00Z",
-    "notes": "Explore one of Tokyo's best kept secrets at this historic festival for fortune and prosperity.\n\nhttps://tokyocheapo.com/events/oji-tori-no-ichi-fair/"
-   },
-   "firstSeen": "2026-11-24T21:23:02Z",
-   "revision": 1,
-   "changed": "2026-11-26T20:17:43Z"
-  },
-  {
-   "id": "d4b699a0a6",
-   "series": "504ca72c02",
-   "title": "Shinkawa Midori and Gochiso Market",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Sun, Dec 6",
-   "time": "10 AM–3 PM",
-   "place": "Shinkawa Sakura-kan, Edogawa",
-   "placeLines": "Shinkawa Sakura-kan, Edogawa\n7-15-12 Funabori, Edogawa",
-   "region": "EDOGAWA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "This event features local flower and vegetable sales along with a small petting zoo.",
-   "url": "https://www.city.edogawa.tokyo.jp/event/2612_gochiso.html",
-   "image": "https://www.city.edogawa.tokyo.jp/images/75173/market_zoo1.jpg",
-   "imageCredit": "Edogawa City events",
-   "sources": [
-    "Edogawa City events"
-   ],
-   "map": "Shinkawa Sakura-kan, 7-15-12 Funabori, Edogawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:00:00Z",
-    "end": "2026-12-06T06:00:00Z",
-    "notes": "This event features local flower and vegetable sales along with a small petting zoo.\n\nhttps://www.city.edogawa.tokyo.jp/event/2612_gochiso.html"
-   },
-   "firstSeen": "2026-11-12T18:59:59Z"
-  },
-  {
-   "id": "e29506711b",
-   "series": "eac42d2e62",
-   "title": "Tamagawa Basin Local Performing Arts Festival and Products Fair",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 1020,
-   "dates": "Sun, Dec 6",
-   "time": "10 AM–5 PM",
-   "place": "Ecorma Hall and Komae Station Hokomichi Area",
-   "placeLines": "Ecorma Hall and Komae Station Hokomichi Area\n1-2-1 Motoizumi, Komae",
-   "region": "TAMA",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy traditional regional performing arts and regional product stalls from municipalities along the Tamagawa River.",
-   "url": "https://www.city.fuchu.tokyo.jp/event/bunka/22kyoudofes.html",
-   "sources": [
-    "Fuchu City events"
-   ],
-   "map": "Ecorma Hall and Komae Station Hokomichi Area, 1-2-1 Motoizumi, Komae",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:00:00Z",
-    "end": "2026-12-06T08:00:00Z",
-    "notes": "Enjoy traditional regional performing arts and regional product stalls from municipalities along the Tamagawa River.\n\nhttps://www.city.fuchu.tokyo.jp/event/bunka/22kyoudofes.html"
-   },
-   "firstSeen": "2026-11-09T21:29:49Z"
-  },
-  {
-   "id": "bc0e086632",
-   "series": "ed8fea00f9",
-   "title": "Welfare and Health Festival",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Sun, Dec 6",
-   "time": "10 AM–3 PM",
-   "place": "Toshima Civic Center, Naka-Ikebukuro Park, and Park Plaza",
-   "placeLines": "Toshima Civic Center, Naka-Ikebukuro Park, and Park Plaza\n1-20-10 Higashi-Ikebukuro, Toshima",
-   "region": "TOSHIMA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy food stalls, hands-on health checks, stage performances, and prize draws at this community welfare event.",
-   "url": "https://www.city.toshima.lg.jp/171/event/2609101122.html",
-   "image": "https://www.city.toshima.lg.jp/images/57838/20261203093220.png",
-   "imageCredit": "Toshima City events",
-   "sources": [
-    "Toshima City events"
-   ],
-   "map": "Toshima Civic Center, Naka-Ikebukuro Park, and Park Plaza, 1-20-10 Higashi-Ikebukuro, Toshima",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:00:00Z",
-    "end": "2026-12-06T06:00:00Z",
-    "notes": "Enjoy food stalls, hands-on health checks, stage performances, and prize draws at this community welfare event.\n\nhttps://www.city.toshima.lg.jp/171/event/2609101122.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "c5d1ababbd",
-   "series": "4e5a778fef",
-   "title": "Winter Wanpaku Festival",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 630,
-   "endMinute": 930,
-   "dates": "Sun, Dec 6",
-   "time": "10:30 AM–3:30 PM",
-   "place": "Wanpaku Tengoku, Sumida",
-   "placeLines": "Wanpaku Tengoku, Sumida\n1-47-8 Oshiage, Sumida",
-   "region": "SUMIDA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "Children can enjoy DIY crafts, making kiritanpo, vegetable tasting, and play equipment.",
-   "url": "https://www.city.sumida.lg.jp/eventcalendar/kodomo_kosodate/251011akiwanpakufes.html",
-   "sources": [
-    "Sumida City events"
-   ],
-   "map": "Wanpaku Tengoku, 1-47-8 Oshiage, Sumida",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T01:30:00Z",
-    "end": "2026-12-06T06:30:00Z",
-    "notes": "Children can enjoy DIY crafts, making kiritanpo, vegetable tasting, and play equipment.\n\nhttps://www.city.sumida.lg.jp/eventcalendar/kodomo_kosodate/251011akiwanpakufes.html"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "a368cea44d",
-   "series": "fa11344b9b",
-   "title": "Tokyo Nakano Show",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 660,
-   "endMinute": 1020,
-   "dates": "Sun, Dec 6",
-   "time": "11 AM–5 PM",
-   "place": "Nakano",
-   "placeLines": "Nakano",
-   "region": "NAKANO",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food...",
-   "description": "Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food stalls all around the station. What ...",
-   "url": "https://tokyocheapo.com/events/tokyo-nakano-show/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/nakano-station-west-gate-building-render-south-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Nakano",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T02:00:00Z",
-    "end": "2026-12-06T08:00:00Z",
-    "notes": "Nakano Station is getting a new west gate (and finally an elevator), and the neighborhood is celebrating with a street festival: stages, workshops, and food...\n\nhttps://tokyocheapo.com/events/tokyo-nakano-show/"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "2b3173bfb2",
-   "series": "ea702a0146",
-   "title": "Akibasan Fire Festival",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "startMinute": 900,
-   "endMinute": 1200,
-   "dates": "Sun, Dec 6",
-   "time": "3–8 PM",
-   "place": "Odawara",
-   "placeLines": "Odawara",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "This aptly named festival focuses on protection from fire.",
-   "url": "https://tokyocheapo.com/events/akibasan-fire-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2014/11/fire-festival-iStock-y-studio-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Odawara",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-06T06:00:00Z",
-    "end": "2026-12-06T11:00:00Z",
-    "notes": "This aptly named festival focuses on protection from fire.\n\nhttps://tokyocheapo.com/events/akibasan-fire-festival/"
-   },
-   "firstSeen": "2026-11-28T19:00:05Z"
   },
   {
    "id": "417d6d7ecc",
@@ -5671,6 +4610,38 @@
     "notes": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html"
    },
    "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "a18c78e83c",
+   "series": "81871496db",
+   "title": "New Year Festival and New Year Children's Festival",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sun, Jan 10",
+   "time": "10 AM–3 PM",
+   "place": "Setagaya City Office Surrounding Area",
+   "placeLines": "Setagaya City Office Surrounding Area\n4-21-27 Setagaya, Setagaya",
+   "region": "SETAGAYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "kids": true,
+   "political": true,
+   "summary": "Children can enjoy snow play, ice slides, food stalls, stamp rallies, and stage performances.",
+   "url": "https://www.city.setagaya.lg.jp/02006/36337.html",
+   "sources": [
+    "Setagaya City events"
+   ],
+   "map": "Setagaya City Office Surrounding Area, 4-21-27 Setagaya, Setagaya",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-10T01:00:00Z",
+    "end": "2027-01-10T06:00:00Z",
+    "notes": "Children can enjoy snow play, ice slides, food stalls, stamp rallies, and stage performances.\n\nhttps://www.city.setagaya.lg.jp/02006/36337.html"
+   },
+   "firstSeen": "2026-12-06T19:24:05Z"
   },
   {
    "id": "45ca0d99e9",
