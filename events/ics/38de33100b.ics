@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38de33100b-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Winter Solstice Festival
+LOCATION:Waseda
+DESCRIPTION:Protect yourself from the cold of winter at the Winter Solstice
+  Festival.\n\nhttps://tokyocheapo.com/events/winter-solstice-festival/
+URL:https://tokyocheapo.com/events/winter-solstice-festival/
+END:VEVENT
+END:VCALENDAR

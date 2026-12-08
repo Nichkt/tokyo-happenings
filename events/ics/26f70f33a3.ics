@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26f70f33a3-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Tenku no Hatsumisora: New Year at Tokyo City View
+LOCATION:Roppongi
+DESCRIPTION:Hours: 10 AM–10 PM\n\nA giant sheep in calligraphy\, New Year
+  drinks and a first-sunrise viewing 250 meters above Roppongi.\n\nhttps://
+ tokyocheapo.com/events/tokyo-city-view-new-year/
+URL:https://tokyocheapo.com/events/tokyo-city-view-new-year/
+END:VEVENT
+END:VCALENDAR

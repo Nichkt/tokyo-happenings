@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2306f25576-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART:20261226T043000Z
+DTEND:20261226T063000Z
+SUMMARY:Petit Play Park
+LOCATION:Takahashi Korekiyo Memorial Park\, 7-3-39 Akasaka\, Minato
+DESCRIPTION:Children can enjoy tree climbing\, hammocks\, rope games\, and 
+ picture books brought by the local library.\n\nhttps://www.city.minato.tok
+ yo.jp/akasakadobokutan/reiwa8/1226korekiyo.html
+URL:https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1226korekiyo.h
+ tml
+END:VEVENT
+END:VCALENDAR

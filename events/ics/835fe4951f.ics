@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:835fe4951f-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Nakano\, Suginami\, and Toshima Digital Stamp Rally
+LOCATION:Various spots in Nakano\, Suginami\, and Toshima
+DESCRIPTION:Explore anime and manga culture spots across three wards while 
+ collecting digital stamps for prizes.\n\nhttps://www.city.toshima.lg.jp/42
+ 4/2026110120260111stamp.html
+URL:https://www.city.toshima.lg.jp/424/2026110120260111stamp.html
+END:VEVENT
+END:VCALENDAR

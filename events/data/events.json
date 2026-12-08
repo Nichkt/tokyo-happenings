@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-06T19:24:05Z",
+ "generatedAt": "2026-12-08T00:36:54Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-07",
- "until": "2027-03-01",
+ "from": "2026-12-08",
+ "until": "2027-03-02",
  "regions": [
   {
    "id": "ADACHI",
@@ -191,7 +191,7 @@
   },
   {
    "name": "Arakawa City events",
-   "events": 5
+   "events": 6
   },
   {
    "name": "asakusajinja.jp",
@@ -223,7 +223,7 @@
   },
   {
    "name": "Minato City events",
-   "events": 2
+   "events": 3
   },
   {
    "name": "Nakano City events",
@@ -243,7 +243,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 110
+   "events": 116
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -251,11 +251,11 @@
   },
   {
    "name": "Tokyo Weekender",
-   "events": 22
+   "events": 24
   },
   {
    "name": "Toshima City events",
-   "events": 5
+   "events": 6
   },
   {
    "name": "Ueno Park events",
@@ -804,9 +804,9 @@
    "placeLines": "Tokyo Tower, Shibakoen",
    "region": "MINATO",
    "category": "NIGHT_MARKET",
-   "cost": "¥1,000 – ¥2,000",
-   "free": false,
-   "summary": "Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.",
+   "cost": "Free",
+   "free": true,
+   "summary": "A European Christmas market lands in Japan at the foot of Tokyo Tower.",
    "url": "https://www.gotokyo.org/en/spot/ev135/index.html",
    "image": "https://www.gotokyo.org/en/spot/ev135/images/ev135_main_450_gd10142_01.webp",
    "imageCredit": "GO TOKYO",
@@ -820,11 +820,11 @@
     "allDay": true,
     "start": "2026-11-13",
     "end": "2026-12-26",
-    "notes": "Hours: 12–10 PM\n\nWander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.\n\nhttps://www.gotokyo.org/en/spot/ev135/index.html"
+    "notes": "Hours: 12–10 PM\n\nA European Christmas market lands in Japan at the foot of Tokyo Tower.\n\nhttps://www.gotokyo.org/en/spot/ev135/index.html"
    },
    "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 3,
-   "changed": "2026-12-05T19:24:33Z"
+   "revision": 4,
+   "changed": "2026-12-08T00:36:54Z"
   },
   {
    "id": "f0dacf729b",
@@ -1400,6 +1400,36 @@
    "firstSeen": "2026-12-03T13:35:54Z"
   },
   {
+   "id": "835fe4951f",
+   "series": "e6deb48bc2",
+   "title": "Nakano, Suginami, and Toshima Digital Stamp Rally",
+   "start": "2026-12-06",
+   "end": "2027-01-11",
+   "dates": "Dec 6–Jan 11",
+   "place": "Various spots in Nakano, Suginami, and Toshima",
+   "placeLines": "Various spots in Nakano, Suginami, and Toshima",
+   "region": "TOSHIMA",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "political": true,
+   "summary": "Explore anime and manga culture spots across three wards while collecting digital stamps for prizes.",
+   "url": "https://www.city.toshima.lg.jp/424/2026110120260111stamp.html",
+   "image": "https://www.city.toshima.lg.jp/images/58446/20261118094933.png",
+   "imageCredit": "Toshima City events",
+   "sources": [
+    "Toshima City events"
+   ],
+   "map": "Various spots in Nakano, Suginami, and Toshima",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-06",
+    "end": "2027-01-12",
+    "notes": "Explore anime and manga culture spots across three wards while collecting digital stamps for prizes.\n\nhttps://www.city.toshima.lg.jp/424/2026110120260111stamp.html"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
+  },
+  {
    "id": "417d6d7ecc",
    "series": "0b21f60f0f",
    "title": "Omiya Toka-ichi Fair",
@@ -1615,6 +1645,36 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "c79149fe69",
+   "series": "356b375b40",
+   "title": "Arakawa Yuen Christmas Market",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "dates": "Dec 12–13",
+   "place": "Arakawa Yuen",
+   "placeLines": "Arakawa Yuen\n6-35-11 Nishi-ogu, Arakawa",
+   "region": "ARAKAWA",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy Christmas goods, food trucks, stage performances, and free admission for Arakawa residents.",
+   "url": "https://www.city.arakawa.tokyo.jp/a038/yuuen/xmas2026.html",
+   "image": "https://www.city.arakawa.tokyo.jp/images/47390/poster.jpg",
+   "imageCredit": "Arakawa City events",
+   "sources": [
+    "Arakawa City events",
+    "Tokyo Cheapo"
+   ],
+   "map": "Arakawa Yuen, 6-35-11 Nishi-ogu, Arakawa",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-12",
+    "end": "2026-12-14",
+    "notes": "Enjoy Christmas goods, food trucks, stage performances, and free admission for Arakawa residents.\n\nhttps://www.city.arakawa.tokyo.jp/a038/yuuen/xmas2026.html"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "0157a27f80",
@@ -2028,6 +2088,39 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "6ad38589ea",
+   "series": "8aea19abab",
+   "title": "Starlight Illumination at Shinrin Koen",
+   "start": "2026-12-12",
+   "end": "2026-12-27",
+   "startMinute": 960,
+   "endMinute": 1230,
+   "dates": "Dec 12–27",
+   "time": "4–8:30 PM",
+   "place": "Kumagaya",
+   "placeLines": "Kumagaya",
+   "region": "FARTHER",
+   "category": "SEASONAL",
+   "cost": "¥450 (at the door)",
+   "free": false,
+   "summary": "550,000 bulbs strung through the trees of Saitama’s huge national park.",
+   "description": "550,000 bulbs strung through the trees of Saitama’s huge national park. What to expect Light and Forest Story runs in three chapters at Musashi Kyuryo National Government Park, starting ...",
+   "url": "https://tokyocheapo.com/events/shinrin-koen-starlight-illumination/20261212/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/shinrin-koen-starlight-illumination-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Kumagaya",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-12",
+    "end": "2026-12-28",
+    "notes": "Hours: 4–8:30 PM\n\n550,000 bulbs strung through the trees of Saitama’s huge national park.\n\nhttps://tokyocheapo.com/events/shinrin-koen-starlight-illumination/20261212/"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "baee8b4534",
@@ -2621,6 +2714,38 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 2,
    "changed": "2026-11-24T21:23:02Z"
+  },
+  {
+   "id": "f2085eecef",
+   "series": "f59d80760f",
+   "title": "Omohara Christmas Illuminations",
+   "start": "2026-12-16",
+   "end": "2026-12-25",
+   "startMinute": 1050,
+   "endMinute": 1350,
+   "dates": "Dec 16–25",
+   "time": "5:30–10:30 PM",
+   "place": "Harajuku",
+   "placeLines": "Harajuku",
+   "region": "SHIBUYA",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Tokyu Plaza Omotesando's rooftop forest goes green for Christmas.",
+   "url": "https://tokyocheapo.com/events/omohara-christmas-illuminations/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/omohara-green-xmas-2026-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Harajuku",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-16",
+    "end": "2026-12-26",
+    "notes": "Hours: 5:30–10:30 PM\n\nTokyu Plaza Omotesando's rooftop forest goes green for Christmas.\n\nhttps://tokyocheapo.com/events/omohara-christmas-illuminations/"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "f80142404b",
@@ -3451,6 +3576,35 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
+   "id": "38de33100b",
+   "series": "b716e12024",
+   "title": "Winter Solstice Festival",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "dates": "Tue, Dec 22",
+   "place": "Waseda",
+   "placeLines": "Waseda",
+   "region": "SHINJUKU",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Protect yourself from the cold of winter at the Winter Solstice Festival.",
+   "url": "https://tokyocheapo.com/events/winter-solstice-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2016/10/GettyImages-576722974-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Waseda",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-22",
+    "end": "2026-12-23",
+    "notes": "Protect yourself from the cold of winter at the Winter Solstice Festival.\n\nhttps://tokyocheapo.com/events/winter-solstice-festival/"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
+  },
+  {
    "id": "1f68954cd5",
    "series": "44eae663c8",
    "title": "Numabukuro and Minakami Market",
@@ -3675,6 +3829,37 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "26f70f33a3",
+   "series": "389c98421f",
+   "title": "Tenku no Hatsumisora: New Year at Tokyo City View",
+   "start": "2026-12-26",
+   "end": "2027-01-11",
+   "startMinute": 600,
+   "endMinute": 1320,
+   "dates": "Dec 26–Jan 11",
+   "time": "10 AM–10 PM",
+   "place": "Roppongi",
+   "placeLines": "Roppongi",
+   "region": "MINATO",
+   "category": "COMMUNITY",
+   "free": false,
+   "summary": "A giant sheep in calligraphy, New Year drinks and a first-sunrise viewing 250 meters above Roppongi.",
+   "url": "https://tokyocheapo.com/events/tokyo-city-view-new-year/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/tokyo-city-view-first-sunrise-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Roppongi",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-26",
+    "end": "2027-01-12",
+    "notes": "Hours: 10 AM–10 PM\n\nA giant sheep in calligraphy, New Year drinks and a first-sunrise viewing 250 meters above Roppongi.\n\nhttps://tokyocheapo.com/events/tokyo-city-view-new-year/"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
+  },
+  {
    "id": "a8833bc1be",
    "series": "ffd84e0dd2",
    "title": "UNU Farmers Market",
@@ -3741,6 +3926,39 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "2306f25576",
+   "series": "06a710f38b",
+   "title": "Petit Play Park",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "startMinute": 810,
+   "endMinute": 930,
+   "dates": "Sat, Dec 26",
+   "time": "1:30–3:30 PM",
+   "place": "Takahashi Korekiyo Memorial Park, Minato",
+   "placeLines": "Takahashi Korekiyo Memorial Park, Minato\n7-3-39 Akasaka, Minato",
+   "region": "MINATO",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "kids": true,
+   "summary": "Children can enjoy tree climbing, hammocks, rope games, and picture books brought by the local library.",
+   "url": "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1226korekiyo.html",
+   "image": "https://www.city.minato.tokyo.jp/images/183586/20261204144115.jpg",
+   "imageCredit": "Minato City events",
+   "sources": [
+    "Minato City events"
+   ],
+   "map": "Takahashi Korekiyo Memorial Park, 7-3-39 Akasaka, Minato",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-26T04:30:00Z",
+    "end": "2026-12-26T06:30:00Z",
+    "notes": "Children can enjoy tree climbing, hammocks, rope games, and picture books brought by the local library.\n\nhttps://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1226korekiyo.html"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "df0a076965",
@@ -3973,6 +4191,38 @@
     "notes": "Hours: 6 PM–1 AM\n\nWatch 2025 drift away on the waves, and 2026 light up the skies in Yokosuka.\n\nhttps://tokyocheapo.com/events/yokosuka-countdown/"
    },
    "firstSeen": "2026-11-18T19:27:00Z"
+  },
+  {
+   "id": "2b13413459",
+   "series": "e34275fe1e",
+   "title": "Party the Playwright New Year Countdown",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "startMinute": 1130,
+   "dates": "Thu, Dec 31",
+   "time": "6:50 PM",
+   "place": "Blue Note Place",
+   "placeLines": "Blue Note Place",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "¥7000",
+   "free": false,
+   "summary": "The \"Playwright\" label, a sensation in Japanese jazz/instrumental music, is holding a showcase event at Blue Note Place for New Year's.",
+   "description": "The \"Playwright\" label, a sensation in Japanese jazz/instrumental music, is holding a showcase event at Blue Note Place for New Year's. Price is per person; A minimum of one order per person is required Doors open at 6:00 p.m. | Event ends at 2:00 a.m. the following day",
+   "url": "https://www.tokyoweekender.com/event/party-the-playwright-new-year-countdown/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/251231_02.jpg",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Blue Note Place, Tokyo",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-31T09:50:00Z",
+    "end": "2026-12-31T10:50:00Z",
+    "notes": "The \"Playwright\" label, a sensation in Japanese jazz/instrumental music, is holding a showcase event at Blue Note Place for New Year's.\n\nhttps://www.tokyoweekender.com/event/party-the-playwright-new-year-countdown/"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "221abe37fc",
@@ -4249,6 +4499,36 @@
     "notes": "Watch the first sunrise of the year from 450 meters up, if the lottery picks you.\n\nhttps://tokyocheapo.com/events/tokyo-skytree-first-sunrise/"
    },
    "firstSeen": "2026-12-02T09:09:02Z"
+  },
+  {
+   "id": "96816007d1",
+   "series": "b3273b30d1",
+   "title": "Minyo Crusaders New Year at Cotton Club",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "dates": "Jan 2–3",
+   "place": "Cotton Club",
+   "placeLines": "Cotton Club",
+   "region": "MEGURO",
+   "category": "COMMUNITY",
+   "cost": "starting at ¥8000",
+   "free": false,
+   "summary": "Minyo Crusaders, a group that fuses Japanese folk songs and global rhythms, will once again adorn Cotton Club's New Year celebrations.",
+   "description": "Minyo Crusaders, a group that fuses Japanese folk songs and global rhythms, will once again adorn Cotton Club's New Year celebrations. 1st show: open 3:30 p.m., start 4:30 p.m. | 2nd show: open 6:30 p.m., start 7:30 p.m.",
+   "url": "https://www.tokyoweekender.com/event/minyo-crusaders-new-year-at-cotton-club/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/special_MINYO2.jpg",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Cotton Club, Tokyo",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-02",
+    "end": "2027-01-04",
+    "notes": "Minyo Crusaders, a group that fuses Japanese folk songs and global rhythms, will once again adorn Cotton Club's New Year celebrations.\n\nhttps://www.tokyoweekender.com/event/minyo-crusaders-new-year-at-cotton-club/"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "d21aabdf64",
@@ -4674,6 +4954,37 @@
     "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270110/"
    },
    "firstSeen": "2026-11-25T20:32:05Z"
+  },
+  {
+   "id": "175eb37898",
+   "series": "b9b8908e5d",
+   "title": "Winter Ice Bathing at Teppozu Inari Shrine",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "startMinute": 660,
+   "dates": "Sun, Jan 10",
+   "time": "11 AM",
+   "place": "Hatchobori",
+   "placeLines": "Hatchobori",
+   "region": "CHUO",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy a chilly New Year's Japanese tradition.",
+   "url": "https://tokyocheapo.com/events/winter-bathing-teppozu-inari-shrine/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/12/ice-bath-GettyImages-1394940158-362x193.jpeg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Hatchobori",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-10T02:00:00Z",
+    "end": "2027-01-10T03:00:00Z",
+    "notes": "Enjoy a chilly New Year's Japanese tradition.\n\nhttps://tokyocheapo.com/events/winter-bathing-teppozu-inari-shrine/"
+   },
+   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "3969bc9f46",

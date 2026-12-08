@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b13413459-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART:20261231T095000Z
+DTEND:20261231T105000Z
+SUMMARY:Party the Playwright New Year Countdown
+LOCATION:Blue Note Place\, Tokyo
+DESCRIPTION:The "Playwright" label\, a sensation in Japanese jazz/instrumen
+ tal music\, is holding a showcase event at Blue Note Place for New Year's.
+ \n\nhttps://www.tokyoweekender.com/event/party-the-playwright-new-year-cou
+ ntdown/
+URL:https://www.tokyoweekender.com/event/party-the-playwright-new-year-coun
+ tdown/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:96816007d1-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Minyo Crusaders New Year at Cotton Club
+LOCATION:Cotton Club\, Tokyo
+DESCRIPTION:Minyo Crusaders\, a group that fuses Japanese folk songs and gl
+ obal rhythms\, will once again adorn Cotton Club's New Year celebrations.\
+ n\nhttps://www.tokyoweekender.com/event/minyo-crusaders-new-year-at-cotton
+ -club/
+URL:https://www.tokyoweekender.com/event/minyo-crusaders-new-year-at-cotton
+ -club/
+END:VEVENT
+END:VCALENDAR

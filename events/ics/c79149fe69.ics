@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c79149fe69-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Arakawa Yuen Christmas Market
+LOCATION:Arakawa Yuen\, 6-35-11 Nishi-ogu\, Arakawa
+DESCRIPTION:Enjoy Christmas goods\, food trucks\, stage performances\, and 
+ free admission for Arakawa residents.\n\nhttps://www.city.arakawa.tokyo.jp
+ /a038/yuuen/xmas2026.html
+URL:https://www.city.arakawa.tokyo.jp/a038/yuuen/xmas2026.html
+END:VEVENT
+END:VCALENDAR

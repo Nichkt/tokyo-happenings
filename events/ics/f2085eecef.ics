@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f2085eecef-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Omohara Christmas Illuminations
+LOCATION:Harajuku
+DESCRIPTION:Hours: 5:30–10:30 PM\n\nTokyu Plaza Omotesando's rooftop fore
+ st goes green for Christmas.\n\nhttps://tokyocheapo.com/events/omohara-chr
+ istmas-illuminations/
+URL:https://tokyocheapo.com/events/omohara-christmas-illuminations/
+END:VEVENT
+END:VCALENDAR

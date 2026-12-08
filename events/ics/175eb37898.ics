@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:175eb37898-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART:20270110T020000Z
+DTEND:20270110T030000Z
+SUMMARY:Winter Ice Bathing at Teppozu Inari Shrine
+LOCATION:Hatchobori
+DESCRIPTION:Enjoy a chilly New Year's Japanese tradition.\n\nhttps://tokyoc
+ heapo.com/events/winter-bathing-teppozu-inari-shrine/
+URL:https://tokyocheapo.com/events/winter-bathing-teppozu-inari-shrine/
+END:VEVENT
+END:VCALENDAR

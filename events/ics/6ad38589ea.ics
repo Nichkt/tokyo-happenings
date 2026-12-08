@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ad38589ea-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T003654Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Starlight Illumination at Shinrin Koen
+LOCATION:Kumagaya
+DESCRIPTION:Hours: 4–8:30 PM\n\n550\,000 bulbs strung through the trees o
+ f Saitama’s huge national park.\n\nhttps://tokyocheapo.com/events/shinri
+ n-koen-starlight-illumination/20261212/
+URL:https://tokyocheapo.com/events/shinrin-koen-starlight-illumination/2026
+ 1212/
+END:VEVENT
+END:VCALENDAR
