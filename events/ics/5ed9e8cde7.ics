@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5ed9e8cde7-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T222907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270305
+TRANSP:TRANSPARENT
+SUMMARY:Jindaiji Temple Daruma Doll Fair
+LOCATION:Chofu
+DESCRIPTION:Hours: 10 AM–4 PM\n\nAs one of Japan's three biggest daruma m
+ arkets\, this festival has around 300 street stalls selling these bright r
+ ed traditional dolls.\n\nhttps://tokyocheapo.com/events/jindaiji-temple-da
+ ruma-doll-fair/
+URL:https://tokyocheapo.com/events/jindaiji-temple-daruma-doll-fair/
+END:VEVENT
+END:VCALENDAR

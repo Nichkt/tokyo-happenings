@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-08T00:36:54Z",
+ "generatedAt": "2026-12-08T22:29:07Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-08",
- "until": "2027-03-02",
+ "from": "2026-12-09",
+ "until": "2027-03-03",
  "regions": [
   {
    "id": "ADACHI",
@@ -243,7 +243,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 116
+   "events": 119
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -1974,7 +1974,7 @@
    "cost": "Free",
    "free": true,
    "summary": "Pick up fresh veg and much, much more.",
-   "url": "https://tokyocheapo.com/events/unu-farmers-market/20261212/",
+   "url": "https://tokyocheapo.com/events/unu-farmers-market/",
    "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub6-362x193.jpg",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
@@ -1985,11 +1985,11 @@
     "allDay": true,
     "start": "2026-12-12",
     "end": "2026-12-14",
-    "notes": "Hours: 10 AM–4 PM\n\nPick up fresh veg and much, much more.\n\nhttps://tokyocheapo.com/events/unu-farmers-market/20261212/"
+    "notes": "Hours: 10 AM–4 PM\n\nPick up fresh veg and much, much more.\n\nhttps://tokyocheapo.com/events/unu-farmers-market/"
    },
    "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
+   "revision": 2,
+   "changed": "2026-12-08T22:29:07Z"
   },
   {
    "id": "c9197a3671",
@@ -4560,6 +4560,38 @@
    "firstSeen": "2026-12-04T19:48:17Z"
   },
   {
+   "id": "00b1d8d710",
+   "series": "bc3a09a092",
+   "title": "New Year at Tokyo’s Gardens",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "startMinute": 540,
+   "endMinute": 1020,
+   "dates": "Jan 2–3",
+   "time": "9 AM–5 PM",
+   "place": "Shiodome",
+   "placeLines": "Shiodome",
+   "region": "MINATO",
+   "category": "COMMUNITY",
+   "cost": "¥150 – ¥400",
+   "free": false,
+   "summary": "Falconry, lion dances and old-style New Year games in eight Tokyo gardens.",
+   "url": "https://tokyocheapo.com/events/new-year-tokyo-gardens/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/12/GettyImages-1585989085-1-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shiodome",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-02",
+    "end": "2027-01-04",
+    "notes": "Hours: 9 AM–5 PM\n\nFalconry, lion dances and old-style New Year games in eight Tokyo gardens.\n\nhttps://tokyocheapo.com/events/new-year-tokyo-gardens/"
+   },
+   "firstSeen": "2026-12-08T22:29:07Z"
+  },
+  {
    "id": "061ade4ab2",
    "series": "604b0fbe70",
    "title": "MOTTAINAI Flea Market at Gotanda TOC",
@@ -5157,6 +5189,35 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "3a4d8cd720",
+   "series": "a29a825315",
+   "title": "Yokohama Nabe Festival",
+   "start": "2027-01-16",
+   "end": "2027-01-31",
+   "dates": "Jan 16–31",
+   "place": "Yokohama",
+   "placeLines": "Yokohama",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Eighteen regional hotpots and over 100 sakes by the Yokohama waterfront.",
+   "url": "https://tokyocheapo.com/events/yokohama-nabe-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2017/04/chanko-nabe-GettyImages-1299229210-362x193.jpeg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Yokohama",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-16",
+    "end": "2027-02-01",
+    "notes": "Eighteen regional hotpots and over 100 sakes by the Yokohama waterfront.\n\nhttps://tokyocheapo.com/events/yokohama-nabe-festival/"
+   },
+   "firstSeen": "2026-12-08T22:29:07Z"
   },
   {
    "id": "191bceb965",
@@ -5888,35 +5949,6 @@
    "firstSeen": "2026-11-16T21:06:45Z"
   },
   {
-   "id": "4fc199d865",
-   "series": "b28ec8f6e6",
-   "title": "Dig Shibuya Art and Tech Festival",
-   "start": "2027-02-11",
-   "end": "2027-02-14",
-   "dates": "Feb 11–14",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Art and tech take over Shibuya's streets and screens for four days, mostly for free.",
-   "url": "https://tokyocheapo.com/events/dig-shibuya/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/12/54fce263912c-DIG_SHIBUYA_CROSSING-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": true,
-    "start": "2027-02-11",
-    "end": "2027-02-15",
-    "notes": "Art and tech take over Shibuya's streets and screens for four days, mostly for free.\n\nhttps://tokyocheapo.com/events/dig-shibuya/"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
    "id": "6f78763fdd",
    "series": "2874187612",
    "title": "MOTTAINAI Flea Market at Nakano Central Park",
@@ -5963,6 +5995,37 @@
     "notes": "https://trx.jp/en/schejule"
    },
    "firstSeen": "2026-11-18T19:27:00Z"
+  },
+  {
+   "id": "4fc199d865",
+   "series": "b28ec8f6e6",
+   "title": "Dig Shibuya Art and Tech Festival",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "dates": "Feb 12–14",
+   "place": "Shibuya",
+   "placeLines": "Shibuya",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Art and tech take over Shibuya's streets and screens for three days, mostly for free.",
+   "url": "https://tokyocheapo.com/events/dig-shibuya/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/12/54fce263912c-DIG_SHIBUYA_CROSSING-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibuya",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-12",
+    "end": "2027-02-15",
+    "notes": "Art and tech take over Shibuya's streets and screens for three days, mostly for free.\n\nhttps://tokyocheapo.com/events/dig-shibuya/"
+   },
+   "firstSeen": "2026-12-01T00:09:57Z",
+   "revision": 1,
+   "changed": "2026-12-08T22:29:07Z"
   },
   {
    "id": "eaf4503353",
@@ -6264,6 +6327,38 @@
     "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270228/"
    },
    "firstSeen": "2026-12-05T19:24:33Z"
+  },
+  {
+   "id": "5ed9e8cde7",
+   "series": "1287c4ad5b",
+   "title": "Jindaiji Temple Daruma Doll Fair",
+   "start": "2027-03-03",
+   "end": "2027-03-04",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Mar 3–4",
+   "time": "10 AM–4 PM",
+   "place": "Chofu",
+   "placeLines": "Chofu",
+   "region": "TAMA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "As one of Japan's three biggest daruma markets, this festival has around 300 street stalls selling these bright red traditional dolls.",
+   "url": "https://tokyocheapo.com/events/jindaiji-temple-daruma-doll-fair/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2021/01/daruma-dolls-iStock-673308854-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Chofu",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-03",
+    "end": "2027-03-05",
+    "notes": "Hours: 10 AM–4 PM\n\nAs one of Japan's three biggest daruma markets, this festival has around 300 street stalls selling these bright red traditional dolls.\n\nhttps://tokyocheapo.com/events/jindaiji-temple-daruma-doll-fair/"
+   },
+   "firstSeen": "2026-12-08T22:29:07Z"
   },
   {
    "id": "120883b190",

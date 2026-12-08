@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a4d8cd720-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T222907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Yokohama Nabe Festival
+LOCATION:Yokohama
+DESCRIPTION:Eighteen regional hotpots and over 100 sakes by the Yokohama wa
+ terfront.\n\nhttps://tokyocheapo.com/events/yokohama-nabe-festival/
+URL:https://tokyocheapo.com/events/yokohama-nabe-festival/
+END:VEVENT
+END:VCALENDAR

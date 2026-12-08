@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00b1d8d710-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261208T222907Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:New Year at Tokyo’s Gardens
+LOCATION:Shiodome
+DESCRIPTION:Hours: 9 AM–5 PM\n\nFalconry\, lion dances and old-style New 
+ Year games in eight Tokyo gardens.\n\nhttps://tokyocheapo.com/events/new-y
+ ear-tokyo-gardens/
+URL:https://tokyocheapo.com/events/new-year-tokyo-gardens/
+END:VEVENT
+END:VCALENDAR
