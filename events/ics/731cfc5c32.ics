@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:731cfc5c32-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261210T013539Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:70th Tokyo Traditional Crafts Fair
+LOCATION:Shinjuku
+DESCRIPTION:Tokyo's own artisans at work\, with free entry and English-guid
+ ed booth tours.\n\nhttps://tokyocheapo.com/events/tokyo-traditional-crafts
+ -fair/
+URL:https://tokyocheapo.com/events/tokyo-traditional-crafts-fair/
+END:VEVENT
+END:VCALENDAR

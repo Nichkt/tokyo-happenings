@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff4a25d2ea-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261210T013539Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Garlic Christmas at Okubo Park
+LOCATION:Okubo
+DESCRIPTION:Hours: 11 AM–9 PM\n\nIt’s objectively true that everyone lo
+ ves garlic and everyone loves Christmas.\n\nhttps://tokyocheapo.com/events
+ /garlic-christmas/
+URL:https://tokyocheapo.com/events/garlic-christmas/
+END:VEVENT
+END:VCALENDAR

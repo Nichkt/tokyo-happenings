@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3f46499dc-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261210T013539Z
+SEQUENCE:0
+DTSTART:20270110T000000Z
+DTEND:20270110T060000Z
+SUMMARY:Flea Market
+LOCATION:Akabane Park\, 1-14-17 Akabaneminami\, Kita
+DESCRIPTION:Visitors can browse and buy secondhand goods and household item
+ s at the park.\n\nhttps://www.city.kita.lg.jp/living/bins/1002093/1027164.
+ html
+URL:https://www.city.kita.lg.jp/living/bins/1002093/1027164.html
+END:VEVENT
+END:VCALENDAR

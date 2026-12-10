@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-08T22:29:07Z",
+ "generatedAt": "2026-12-10T01:35:39Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-09",
- "until": "2027-03-03",
+ "from": "2026-12-10",
+ "until": "2027-03-04",
  "regions": [
   {
    "id": "ADACHI",
@@ -211,7 +211,7 @@
   },
   {
    "name": "Kita City events",
-   "events": 2
+   "events": 3
   },
   {
    "name": "Machida City sightseeing events",
@@ -243,11 +243,11 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 119
+   "events": 121
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 20
+   "events": 21
   },
   {
    "name": "Tokyo Weekender",
@@ -255,7 +255,7 @@
   },
   {
    "name": "Toshima City events",
-   "events": 6
+   "events": 5
   },
   {
    "name": "Ueno Park events",
@@ -1245,6 +1245,39 @@
    "changed": "2026-11-16T21:06:45Z"
   },
   {
+   "id": "ff4a25d2ea",
+   "series": "bf97755423",
+   "title": "Garlic Christmas at Okubo Park",
+   "start": "2026-12-02",
+   "end": "2026-12-25",
+   "startMinute": 660,
+   "endMinute": 1260,
+   "dates": "Dec 2–25",
+   "time": "11 AM–9 PM",
+   "place": "Okubo",
+   "placeLines": "Okubo",
+   "region": "SHINJUKU",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "It’s objectively true that everyone loves garlic and everyone loves Christmas.",
+   "description": "It’s objectively true that everyone loves garlic and everyone loves Christmas. So when you put the two together, it’s going to be delicious. What to expect It’s not huge, but ...",
+   "url": "https://tokyocheapo.com/events/garlic-christmas/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2020/04/Festival-Stall-Food-iStock-887018848-Hiromi-Kudo-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Okubo",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-02",
+    "end": "2026-12-26",
+    "notes": "Hours: 11 AM–9 PM\n\nIt’s objectively true that everyone loves garlic and everyone loves Christmas.\n\nhttps://tokyocheapo.com/events/garlic-christmas/"
+   },
+   "firstSeen": "2026-12-10T01:35:39Z"
+  },
+  {
    "id": "af86afdf50",
    "series": "fcbc5a5ee4",
    "title": "Meet Your Art Festival Annex",
@@ -1398,36 +1431,6 @@
     "notes": "Hours: 1 PM\n\nDance along to Christmas songs at the retro Asakusa amusement park.\n\nhttps://tokyocheapo.com/events/hanayashiki-christmas/"
    },
    "firstSeen": "2026-12-03T13:35:54Z"
-  },
-  {
-   "id": "835fe4951f",
-   "series": "e6deb48bc2",
-   "title": "Nakano, Suginami, and Toshima Digital Stamp Rally",
-   "start": "2026-12-06",
-   "end": "2027-01-11",
-   "dates": "Dec 6–Jan 11",
-   "place": "Various spots in Nakano, Suginami, and Toshima",
-   "placeLines": "Various spots in Nakano, Suginami, and Toshima",
-   "region": "TOSHIMA",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "political": true,
-   "summary": "Explore anime and manga culture spots across three wards while collecting digital stamps for prizes.",
-   "url": "https://www.city.toshima.lg.jp/424/2026110120260111stamp.html",
-   "image": "https://www.city.toshima.lg.jp/images/58446/20261118094933.png",
-   "imageCredit": "Toshima City events",
-   "sources": [
-    "Toshima City events"
-   ],
-   "map": "Various spots in Nakano, Suginami, and Toshima",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-06",
-    "end": "2027-01-12",
-    "notes": "Explore anime and manga culture spots across three wards while collecting digital stamps for prizes.\n\nhttps://www.city.toshima.lg.jp/424/2026110120260111stamp.html"
-   },
-   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "417d6d7ecc",
@@ -2107,7 +2110,7 @@
    "free": false,
    "summary": "550,000 bulbs strung through the trees of Saitama’s huge national park.",
    "description": "550,000 bulbs strung through the trees of Saitama’s huge national park. What to expect Light and Forest Story runs in three chapters at Musashi Kyuryo National Government Park, starting ...",
-   "url": "https://tokyocheapo.com/events/shinrin-koen-starlight-illumination/20261212/",
+   "url": "https://tokyocheapo.com/events/shinrin-koen-starlight-illumination/",
    "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/shinrin-koen-starlight-illumination-362x193.jpg",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
@@ -2118,9 +2121,11 @@
     "allDay": true,
     "start": "2026-12-12",
     "end": "2026-12-28",
-    "notes": "Hours: 4–8:30 PM\n\n550,000 bulbs strung through the trees of Saitama’s huge national park.\n\nhttps://tokyocheapo.com/events/shinrin-koen-starlight-illumination/20261212/"
+    "notes": "Hours: 4–8:30 PM\n\n550,000 bulbs strung through the trees of Saitama’s huge national park.\n\nhttps://tokyocheapo.com/events/shinrin-koen-starlight-illumination/"
    },
-   "firstSeen": "2026-12-08T00:36:54Z"
+   "firstSeen": "2026-12-08T00:36:54Z",
+   "revision": 1,
+   "changed": "2026-12-10T01:35:39Z"
   },
   {
    "id": "baee8b4534",
@@ -4652,6 +4657,35 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "731cfc5c32",
+   "series": "a1eb2fb715",
+   "title": "70th Tokyo Traditional Crafts Fair",
+   "start": "2027-01-07",
+   "end": "2027-01-11",
+   "dates": "Jan 7–11",
+   "place": "Shinjuku",
+   "placeLines": "Shinjuku",
+   "region": "SHINJUKU",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Tokyo's own artisans at work, with free entry and English-guided booth tours.",
+   "url": "https://tokyocheapo.com/events/tokyo-traditional-crafts-fair/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2017/08/IMG_6462-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shinjuku",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-07",
+    "end": "2027-01-12",
+    "notes": "Tokyo's own artisans at work, with free entry and English-guided booth tours.\n\nhttps://tokyocheapo.com/events/tokyo-traditional-crafts-fair/"
+   },
+   "firstSeen": "2026-12-10T01:35:39Z"
+  },
+  {
    "id": "a85c434a48",
    "series": "d9a6b7125d",
    "title": "Daikon Matsuri",
@@ -4922,6 +4956,36 @@
     "notes": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html"
    },
    "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "b3f46499dc",
+   "series": "72740711ad",
+   "title": "Flea Market",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "startMinute": 540,
+   "endMinute": 900,
+   "dates": "Sun, Jan 10",
+   "time": "9 AM–3 PM",
+   "place": "Akabane Park, Kita",
+   "placeLines": "Akabane Park, Kita\n1-14-17 Akabaneminami, Kita",
+   "region": "KITA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Visitors can browse and buy secondhand goods and household items at the park.",
+   "url": "https://www.city.kita.lg.jp/living/bins/1002093/1027164.html",
+   "sources": [
+    "Kita City events"
+   ],
+   "map": "Akabane Park, 1-14-17 Akabaneminami, Kita",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-10T00:00:00Z",
+    "end": "2027-01-10T06:00:00Z",
+    "notes": "Visitors can browse and buy secondhand goods and household items at the park.\n\nhttps://www.city.kita.lg.jp/living/bins/1002093/1027164.html"
+   },
+   "firstSeen": "2026-12-10T01:35:39Z"
   },
   {
    "id": "a18c78e83c",
@@ -6181,6 +6245,30 @@
     "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270214/"
    },
    "firstSeen": "2026-11-25T20:32:05Z"
+  },
+  {
+   "id": "fde612ce28",
+   "series": "333f41268b",
+   "title": "MOTTAINAI Flea Market at Shinjuku Central Park",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "dates": "Sat, Feb 20",
+   "place": "Shinjuku Central Park, Shinjuku Ward",
+   "placeLines": "Shinjuku Central Park, Shinjuku Ward",
+   "region": "SHINJUKU",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Shinjuku Central Park, Shinjuku Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-20",
+    "end": "2027-02-21",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-10T01:35:39Z"
   },
   {
    "id": "6b9c9f3746",
