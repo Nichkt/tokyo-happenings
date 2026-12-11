@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebf1db414e-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261211T043049Z
+SEQUENCE:0
+DTSTART:20270304T013000Z
+DTEND:20270304T090000Z
+SUMMARY:Nakaikebukuro Park Flea Market
+LOCATION:Nakaikebukuro Park\, 1-16-1 Higashiikebukuro\, Toshima
+DESCRIPTION:Visitors can browse various flea market stalls\, handmade goods
+ \, and workshops at the park.\n\nhttps://www.city.toshima.lg.jp/150/261207
+ 0932.html
+URL:https://www.city.toshima.lg.jp/150/2612070932.html
+END:VEVENT
+END:VCALENDAR

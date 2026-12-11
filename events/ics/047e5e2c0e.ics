@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:047e5e2c0e-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261211T043049Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Hibiya Park Furusato Nabe Grand Prix 2027
+LOCATION:Hibiya
+DESCRIPTION:A free-entry hot pot crawl in Hibiya Park\, where your vote hel
+ ps pick the winning nabe.\n\nhttps://tokyocheapo.com/events/furusato-nabe-
+ grand-prix/
+URL:https://tokyocheapo.com/events/furusato-nabe-grand-prix/
+END:VEVENT
+END:VCALENDAR

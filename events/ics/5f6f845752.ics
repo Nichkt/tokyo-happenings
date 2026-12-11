@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5f6f845752-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261211T043049Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:Yokohama Bread Festival
+LOCATION:Yokohama
+DESCRIPTION:Hours: 11 AM–5 PM\n\nA festival full to the brim with bread a
+ nd cakes from Japan's best bakers.\n\nhttps://tokyocheapo.com/events/yokoh
+ ama-bread-festival/
+URL:https://tokyocheapo.com/events/yokohama-bread-festival/
+END:VEVENT
+END:VCALENDAR

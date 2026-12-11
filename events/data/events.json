@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-10T01:35:39Z",
+ "generatedAt": "2026-12-11T04:30:49Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-10",
- "until": "2027-03-04",
+ "from": "2026-12-11",
+ "until": "2027-03-05",
  "regions": [
   {
    "id": "ADACHI",
@@ -243,7 +243,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 121
+   "events": 123
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -255,7 +255,7 @@
   },
   {
    "name": "Toshima City events",
-   "events": 5
+   "events": 7
   },
   {
    "name": "Ueno Park events",
@@ -1263,7 +1263,7 @@
    "summary": "It’s objectively true that everyone loves garlic and everyone loves Christmas.",
    "description": "It’s objectively true that everyone loves garlic and everyone loves Christmas. So when you put the two together, it’s going to be delicious. What to expect It’s not huge, but ...",
    "url": "https://tokyocheapo.com/events/garlic-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2020/04/Festival-Stall-Food-iStock-887018848-Hiromi-Kudo-362x193.jpg",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/garlic-christmas-okubo-park-christmas-tree-362x193.jpg",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
     "Tokyo Cheapo"
@@ -1431,35 +1431,6 @@
     "notes": "Hours: 1 PM\n\nDance along to Christmas songs at the retro Asakusa amusement park.\n\nhttps://tokyocheapo.com/events/hanayashiki-christmas/"
    },
    "firstSeen": "2026-12-03T13:35:54Z"
-  },
-  {
-   "id": "417d6d7ecc",
-   "series": "0b21f60f0f",
-   "title": "Omiya Toka-ichi Fair",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "dates": "Thu, Dec 10",
-   "place": "Omiya",
-   "placeLines": "Omiya",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Saitama's big December kumade fair: around 350 stalls at Hikawa Shrine, free to browse, every December 10.",
-   "url": "https://tokyocheapo.com/events/omiya-toka-ichi-fair/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/05/iStock-1284674643-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Omiya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-10",
-    "end": "2026-12-11",
-    "notes": "Saitama's big December kumade fair: around 350 stalls at Hikawa Shrine, free to browse, every December 10.\n\nhttps://tokyocheapo.com/events/omiya-toka-ichi-fair/"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "dcc1113d01",
@@ -2872,6 +2843,35 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "f17048a0b0",
+   "series": "54061f62cd",
+   "title": "Christmas at Miyashita Park 2026: Merry Kawaii X’mas and Care Bears",
+   "start": "2026-12-18",
+   "end": "2026-12-25",
+   "dates": "Dec 18–25",
+   "place": "Shibuya",
+   "placeLines": "Shibuya",
+   "region": "SHIBUYA",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Kawaii Lab's free forest of Christmas trees on the Miyashita Park rooftop in Shibuya, December 18 to 25, plus Care Bears decorations and menus around the mall.",
+   "url": "https://tokyocheapo.com/events/miyashita-christmas-park/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/merry-kawaii-xmas-miyashita-park-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibuya",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-18",
+    "end": "2026-12-26",
+    "notes": "Kawaii Lab's free forest of Christmas trees on the Miyashita Park rooftop in Shibuya, December 18 to 25, plus Care Bears decorations and menus around the mall.\n\nhttps://tokyocheapo.com/events/miyashita-christmas-park/"
+   },
+   "firstSeen": "2026-12-11T04:30:49Z"
   },
   {
    "id": "ad67ec5fec",
@@ -5640,6 +5640,35 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "047e5e2c0e",
+   "series": "58af745572",
+   "title": "Hibiya Park Furusato Nabe Grand Prix 2027",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "dates": "Jan 29–31",
+   "place": "Hibiya",
+   "placeLines": "Hibiya",
+   "region": "CHIYODA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "A free-entry hot pot crawl in Hibiya Park, where your vote helps pick the winning nabe.",
+   "url": "https://tokyocheapo.com/events/furusato-nabe-grand-prix/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/furusato-nabe-grand-prix-crab-hot-pot-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Hibiya",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-29",
+    "end": "2027-02-01",
+    "notes": "A free-entry hot pot crawl in Hibiya Park, where your vote helps pick the winning nabe.\n\nhttps://tokyocheapo.com/events/furusato-nabe-grand-prix/"
+   },
+   "firstSeen": "2026-12-11T04:30:49Z"
+  },
+  {
    "id": "6e75cf5040",
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
@@ -6247,6 +6276,38 @@
    "firstSeen": "2026-11-25T20:32:05Z"
   },
   {
+   "id": "63e950a181",
+   "series": "9c3cc05445",
+   "title": "Nakaikebukuro Park Flea Market",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "startMinute": 630,
+   "endMinute": 1080,
+   "dates": "Wed, Feb 17",
+   "time": "10:30 AM–6 PM",
+   "place": "Nakaikebukuro Park, Toshima",
+   "placeLines": "Nakaikebukuro Park, Toshima\n1-16-1 Higashiikebukuro, Toshima",
+   "region": "TOSHIMA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Visitors can browse various flea market stalls, handmade goods, and workshops at the park.",
+   "url": "https://www.city.toshima.lg.jp/150/2612091215.html",
+   "image": "https://www.city.toshima.lg.jp/shared_images/thumbnail.png",
+   "imageCredit": "Toshima City events",
+   "sources": [
+    "Toshima City events"
+   ],
+   "map": "Nakaikebukuro Park, 1-16-1 Higashiikebukuro, Toshima",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-17T01:30:00Z",
+    "end": "2027-02-17T09:00:00Z",
+    "notes": "Visitors can browse various flea market stalls, handmade goods, and workshops at the park.\n\nhttps://www.city.toshima.lg.jp/150/2612091215.html"
+   },
+   "firstSeen": "2026-12-11T04:30:49Z"
+  },
+  {
    "id": "fde612ce28",
    "series": "333f41268b",
    "title": "MOTTAINAI Flea Market at Shinjuku Central Park",
@@ -6447,6 +6508,70 @@
     "notes": "Hours: 10 AM–4 PM\n\nAs one of Japan's three biggest daruma markets, this festival has around 300 street stalls selling these bright red traditional dolls.\n\nhttps://tokyocheapo.com/events/jindaiji-temple-daruma-doll-fair/"
    },
    "firstSeen": "2026-12-08T22:29:07Z"
+  },
+  {
+   "id": "ebf1db414e",
+   "series": "9c3cc05445",
+   "title": "Nakaikebukuro Park Flea Market",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "startMinute": 630,
+   "endMinute": 1080,
+   "dates": "Thu, Mar 4",
+   "time": "10:30 AM–6 PM",
+   "place": "Nakaikebukuro Park, Toshima",
+   "placeLines": "Nakaikebukuro Park, Toshima\n1-16-1 Higashiikebukuro, Toshima",
+   "region": "TOSHIMA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Visitors can browse various flea market stalls, handmade goods, and workshops at the park.",
+   "url": "https://www.city.toshima.lg.jp/150/2612070932.html",
+   "image": "https://www.city.toshima.lg.jp/shared_images/thumbnail.png",
+   "imageCredit": "Toshima City events",
+   "sources": [
+    "Toshima City events"
+   ],
+   "map": "Nakaikebukuro Park, 1-16-1 Higashiikebukuro, Toshima",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-03-04T01:30:00Z",
+    "end": "2027-03-04T09:00:00Z",
+    "notes": "Visitors can browse various flea market stalls, handmade goods, and workshops at the park.\n\nhttps://www.city.toshima.lg.jp/150/2612070932.html"
+   },
+   "firstSeen": "2026-12-11T04:30:49Z"
+  },
+  {
+   "id": "5f6f845752",
+   "series": "a26f9c5740",
+   "title": "Yokohama Bread Festival",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "startMinute": 660,
+   "endMinute": 1020,
+   "dates": "Mar 5–7",
+   "time": "11 AM–5 PM",
+   "place": "Yokohama",
+   "placeLines": "Yokohama",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "A festival full to the brim with bread and cakes from Japan's best bakers.",
+   "url": "https://tokyocheapo.com/events/yokohama-bread-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/02/sub2-362x193.png",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Yokohama",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-05",
+    "end": "2027-03-08",
+    "notes": "Hours: 11 AM–5 PM\n\nA festival full to the brim with bread and cakes from Japan's best bakers.\n\nhttps://tokyocheapo.com/events/yokohama-bread-festival/"
+   },
+   "firstSeen": "2026-12-11T04:30:49Z"
   },
   {
    "id": "120883b190",

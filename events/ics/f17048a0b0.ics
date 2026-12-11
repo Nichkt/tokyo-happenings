@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f17048a0b0-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261211T043049Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Christmas at Miyashita Park 2026: Merry Kawaii X’mas and Care Bea
+ rs
+LOCATION:Shibuya
+DESCRIPTION:Kawaii Lab's free forest of Christmas trees on the Miyashita Pa
+ rk rooftop in Shibuya\, December 18 to 25\, plus Care Bears decorations an
+ d menus around the mall.\n\nhttps://tokyocheapo.com/events/miyashita-chris
+ tmas-park/
+URL:https://tokyocheapo.com/events/miyashita-christmas-park/
+END:VEVENT
+END:VCALENDAR
