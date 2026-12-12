@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e279cc471-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261212T042031Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:Ohi Racecourse Tokyo City Flea Market
+LOCATION:Ohi Racecourse Tokyo City Flea Market\, Shinagawa Ward
+DESCRIPTION:https://trx.jp/en/schejule
+URL:https://trx.jp/en/schejule
+END:VEVENT
+END:VCALENDAR

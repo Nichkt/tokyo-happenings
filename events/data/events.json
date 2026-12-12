@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-11T04:30:49Z",
+ "generatedAt": "2026-12-12T04:20:31Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-11",
- "until": "2027-03-05",
+ "from": "2026-12-12",
+ "until": "2027-03-06",
  "regions": [
   {
    "id": "ADACHI",
@@ -247,7 +247,7 @@
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 21
+   "events": 22
   },
   {
    "name": "Tokyo Weekender",
@@ -1793,42 +1793,6 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "ce6ba0e04e",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "startMinute": 525,
-   "endMinute": 855,
-   "dates": "Dec 12–13",
-   "time": "8:45 AM–2:15 PM",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Hours: 8:45 AM–2:15 PM\n\nOne of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "3c019fb0b3",
    "series": "bd7461649c",
    "title": "The Oedo Antique Market",
@@ -2128,6 +2092,39 @@
     "notes": "An evening of dark English carols, folk tales and storytelling by The Field at Foyer Ekoda on December 12.\n\nhttps://tokyocheapo.com/events/ghost-stories-for-christmas-the-field/"
    },
    "firstSeen": "2026-11-25T20:32:05Z"
+  },
+  {
+   "id": "ce6ba0e04e",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "dates": "Sun, Dec 13",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
+   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
+   "url": "https://trx.jp/en/schejule",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Recycle Movement flea markets",
+    "Tokyo Cheapo"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-13",
+    "end": "2026-12-14",
+    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-11-04T21:05:06Z",
+   "revision": 3,
+   "changed": "2026-12-12T04:20:31Z"
   },
   {
    "id": "5ae2e48bc4",
@@ -6572,6 +6569,30 @@
     "notes": "Hours: 11 AM–5 PM\n\nA festival full to the brim with bread and cakes from Japan's best bakers.\n\nhttps://tokyocheapo.com/events/yokohama-bread-festival/"
    },
    "firstSeen": "2026-12-11T04:30:49Z"
+  },
+  {
+   "id": "3e279cc471",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "dates": "Sat, Mar 6",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-06",
+    "end": "2027-03-07",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-12T04:20:31Z"
   },
   {
    "id": "120883b190",
