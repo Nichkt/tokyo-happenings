@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-12T04:20:31Z",
+ "generatedAt": "2026-12-13T03:02:34Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-12",
- "until": "2027-03-06",
+ "from": "2026-12-13",
+ "until": "2027-03-07",
  "regions": [
   {
    "id": "ADACHI",
@@ -186,10 +186,6 @@
  ],
  "sources": [
   {
-   "name": "antique-market.jp",
-   "events": 1
-  },
-  {
    "name": "Arakawa City events",
    "events": 6
   },
@@ -223,7 +219,7 @@
   },
   {
    "name": "Minato City events",
-   "events": 3
+   "events": 2
   },
   {
    "name": "Nakano City events",
@@ -243,7 +239,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 123
+   "events": 120
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -255,7 +251,7 @@
   },
   {
    "name": "Toshima City events",
-   "events": 7
+   "events": 6
   },
   {
    "name": "Ueno Park events",
@@ -1707,35 +1703,6 @@
    "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
-   "id": "18866bf569",
-   "series": "65e7d6240e",
-   "title": "Plaza Shinmei Festival",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "dates": "Sat, Dec 12",
-   "place": "Plaza Shinmei, Minato",
-   "placeLines": "Plaza Shinmei, Minato",
-   "region": "MINATO",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "A community festival featuring various exhibits, hands-on activity corners, and stage performances.",
-   "url": "https://www.city.minato.tokyo.jp/kouhou/event/261212-purazashinmei.html",
-   "image": "https://www.city.minato.tokyo.jp/images/182271/20261113115101.png",
-   "imageCredit": "Minato City events",
-   "sources": [
-    "Minato City events"
-   ],
-   "map": "Plaza Shinmei, Minato",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "notes": "A community festival featuring various exhibits, hands-on activity corners, and stage performances.\n\nhttps://www.city.minato.tokyo.jp/kouhou/event/261212-purazashinmei.html"
-   },
-   "firstSeen": "2026-11-14T17:13:09Z"
-  },
-  {
    "id": "07a69e69d1",
    "series": "e8831fec96",
    "title": "Thai National Festival",
@@ -1791,75 +1758,6 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 2,
    "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "3c019fb0b3",
-   "series": "bd7461649c",
-   "title": "The Oedo Antique Market",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 540,
-   "endMinute": 960,
-   "dates": "Sat, Dec 12",
-   "time": "9 AM–4 PM",
-   "place": "Yurakucho",
-   "placeLines": "Yurakucho",
-   "region": "CHIYODA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "watch": true,
-   "summary": "One of Japan's largest outdoor antique markets — around 250 stalls, and free to wander.",
-   "url": "https://tokyocheapo.com/events/oedo-antique-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2014/12/Oedo-Antique-Market-CF-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo",
-    "antique-market.jp"
-   ],
-   "map": "Yurakucho",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T00:00:00Z",
-    "end": "2026-12-12T07:00:00Z",
-    "notes": "One of Japan's largest outdoor antique markets — around 250 stalls, and free to wander.\n\nhttps://tokyocheapo.com/events/oedo-antique-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "1050ed605e",
-   "series": "548a1e416b",
-   "title": "Ikebukuro Transportation Festival",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sat, Dec 12",
-   "time": "10 AM–4 PM",
-   "place": "Ikebukuro Nishi-guchi Park Global Ring, Toshima",
-   "placeLines": "Ikebukuro Nishi-guchi Park Global Ring, Toshima\n1-8-26 Nishi-ikebukuro, Toshima",
-   "region": "TOSHIMA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "political": true,
-   "summary": "Enjoy bus displays, quiz contests, stamp rallies, and children's driver uniform photo sessions.",
-   "url": "https://www.city.toshima.lg.jp/333/machizukuri/kotsu/bus/2610060942.html",
-   "image": "https://www.city.toshima.lg.jp/images/58091/ikebus.jpg",
-   "imageCredit": "Toshima City events",
-   "sources": [
-    "Toshima City events"
-   ],
-   "map": "Ikebukuro Nishi-guchi Park Global Ring, 1-8-26 Nishi-ikebukuro, Toshima",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T01:00:00Z",
-    "end": "2026-12-12T07:00:00Z",
-    "notes": "Enjoy bus displays, quiz contests, stamp rallies, and children's driver uniform photo sessions.\n\nhttps://www.city.toshima.lg.jp/333/machizukuri/kotsu/bus/2610060942.html"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "fc290f6cf1",
@@ -1962,38 +1860,6 @@
    "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
-   "id": "b5d48050cd",
-   "series": "b0335f577b",
-   "title": "Responsible Marché: Xmas Edition",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 660,
-   "endMinute": 1080,
-   "dates": "Sat, Dec 12",
-   "time": "11 AM–6 PM",
-   "place": "Meguro",
-   "placeLines": "Meguro",
-   "region": "MEGURO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Ethical gifts, organic food, and workshops at a free Christmas market in Meguro.",
-   "url": "https://tokyocheapo.com/events/responsible-marche-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/upload-362x193.png",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Meguro",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T02:00:00Z",
-    "end": "2026-12-12T09:00:00Z",
-    "notes": "Ethical gifts, organic food, and workshops at a free Christmas market in Meguro.\n\nhttps://tokyocheapo.com/events/responsible-marche-christmas/"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
    "id": "7a2805d648",
    "series": "f51f604a3a",
    "title": "Shibuya Vintage & Artisan Market",
@@ -2063,45 +1929,14 @@
    "changed": "2026-12-10T01:35:39Z"
   },
   {
-   "id": "baee8b4534",
-   "series": "7ab3976b7a",
-   "title": "Ghost Stories for Christmas: The Field",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "startMinute": 1110,
-   "dates": "Sat, Dec 12",
-   "time": "6:30 PM",
-   "place": "Ekoda",
-   "placeLines": "Ekoda",
-   "region": "NERIMA",
-   "category": "SEASONAL",
-   "cost": "¥3,500 (advance sales)",
-   "free": false,
-   "summary": "An evening of dark English carols, folk tales and storytelling by The Field at Foyer Ekoda on December 12.",
-   "url": "https://tokyocheapo.com/events/ghost-stories-for-christmas-the-field/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/the-field-gideon-juckes-asaka-igarashi-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ekoda",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T09:30:00Z",
-    "end": "2026-12-12T10:30:00Z",
-    "notes": "An evening of dark English carols, folk tales and storytelling by The Field at Foyer Ekoda on December 12.\n\nhttps://tokyocheapo.com/events/ghost-stories-for-christmas-the-field/"
-   },
-   "firstSeen": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "ce6ba0e04e",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "id": "a46fac7d00",
+   "series": "929fda09e1",
+   "title": "[OPEN] Ohi Racecourse Tokyo City Flea Market",
    "start": "2026-12-13",
    "end": "2026-12-13",
    "dates": "Sun, Dec 13",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "place": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "region": "SHINAGAWA",
    "category": "NIGHT_MARKET",
    "cost": "Free",
@@ -2115,16 +1950,14 @@
     "Tokyo Recycle Movement flea markets",
     "Tokyo Cheapo"
    ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "map": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "calendar": {
     "allDay": true,
     "start": "2026-12-13",
     "end": "2026-12-14",
     "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
    },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 3,
-   "changed": "2026-12-12T04:20:31Z"
+   "firstSeen": "2026-12-13T03:02:34Z"
   },
   {
    "id": "5ae2e48bc4",
@@ -2228,17 +2061,17 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "69e17682d3",
-   "series": "6cf59202df",
-   "title": "Flea Market at Ike Sun Park",
+   "id": "302078a888",
+   "series": "22f56d21f0",
+   "title": "Flea Market at [OPEN] Ike Sun Park",
    "start": "2026-12-13",
    "end": "2026-12-13",
    "startMinute": 540,
    "endMinute": 900,
    "dates": "Sun, Dec 13",
    "time": "9 AM–3 PM",
-   "place": "Ike Sun Park, Toshima Ward",
-   "placeLines": "Ike Sun Park, Toshima Ward",
+   "place": "[OPEN] Ike Sun Park, Toshima Ward",
+   "placeLines": "[OPEN] Ike Sun Park, Toshima Ward",
    "region": "TOSHIMA",
    "category": "NIGHT_MARKET",
    "cost": "Free",
@@ -2251,16 +2084,14 @@
     "Tokyo Recycle Movement flea markets",
     "Tokyo Cheapo"
    ],
-   "map": "Ike Sun Park, Toshima Ward",
+   "map": "[OPEN] Ike Sun Park, Toshima Ward",
    "calendar": {
     "allDay": false,
     "start": "2026-12-13T00:00:00Z",
     "end": "2026-12-13T06:00:00Z",
     "notes": "This flea market in Ikebukuro is worth checking out.\n\nhttps://trx.jp/en/schejule"
    },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
+   "firstSeen": "2026-12-13T03:02:34Z"
   },
   {
    "id": "04fd5eb8fb",
@@ -6575,8 +6406,8 @@
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
    "start": "2027-03-06",
-   "end": "2027-03-06",
-   "dates": "Sat, Mar 6",
+   "end": "2027-03-07",
+   "dates": "Mar 6–7",
    "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "region": "SHINAGAWA",
@@ -6589,10 +6420,12 @@
    "calendar": {
     "allDay": true,
     "start": "2027-03-06",
-    "end": "2027-03-07",
+    "end": "2027-03-08",
     "notes": "https://trx.jp/en/schejule"
    },
-   "firstSeen": "2026-12-12T04:20:31Z"
+   "firstSeen": "2026-12-12T04:20:31Z",
+   "revision": 1,
+   "changed": "2026-12-13T03:02:34Z"
   },
   {
    "id": "120883b190",
