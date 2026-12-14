@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ec8c08eeb-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261214T023315Z
+SEQUENCE:0
+DTSTART:20270109T210000Z
+DTEND:20270110T060000Z
+SUMMARY:Araiyakushi Antique Market
+LOCATION:Nakano
+DESCRIPTION:Once a month\, the grounds of a Nakano temple fill up with anti
+ que dealers and rare finds.\n\nhttps://tokyocheapo.com/events/araiyakushi-
+ antique-market/20270110/
+URL:https://tokyocheapo.com/events/araiyakushi-antique-market/20270110/
+END:VEVENT
+END:VCALENDAR

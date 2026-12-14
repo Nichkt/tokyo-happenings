@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-13T03:02:34Z",
+ "generatedAt": "2026-12-14T02:33:15Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-13",
- "until": "2027-03-07",
+ "from": "2026-12-14",
+ "until": "2027-03-08",
  "regions": [
   {
    "id": "ADACHI",
@@ -187,7 +187,7 @@
  "sources": [
   {
    "name": "Arakawa City events",
-   "events": 6
+   "events": 5
   },
   {
    "name": "asakusajinja.jp",
@@ -198,12 +198,8 @@
    "events": 1
   },
   {
-   "name": "Fuchu City events",
-   "events": 1
-  },
-  {
    "name": "GO TOKYO",
-   "events": 16
+   "events": 15
   },
   {
    "name": "Kita City events",
@@ -215,11 +211,11 @@
   },
   {
    "name": "Meguro City events",
-   "events": 2
+   "events": 3
   },
   {
    "name": "Minato City events",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Nakano City events",
@@ -231,7 +227,7 @@
   },
   {
    "name": "Suginami City events",
-   "events": 3
+   "events": 1
   },
   {
    "name": "Taito City events",
@@ -239,11 +235,11 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 120
+   "events": 104
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 22
+   "events": 20
   },
   {
    "name": "Tokyo Weekender",
@@ -255,7 +251,7 @@
   },
   {
    "name": "Ueno Park events",
-   "events": 5
+   "events": 3
   },
   {
    "name": "Yoyogi Park Events & Festivals",
@@ -263,41 +259,6 @@
   }
  ],
  "events": [
-  {
-   "id": "a94aca5f34",
-   "series": "b04a095b2f",
-   "title": "Mount Takao Autumn Leaves Festival",
-   "start": "2026-10-24",
-   "end": "2026-12-13",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Oct 24–Dec 13",
-   "time": "10 AM–4 PM",
-   "place": "Hachioji",
-   "placeLines": "Hachioji",
-   "region": "TAMA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Japan's autumn leaves are a sight to rival even the famous cherry blossom blooms, and Mt Takao is one of the choicest spots to see them.",
-   "url": "https://www.gotokyo.org/en/spot/ev074/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev074/images/ev074_gd10132_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO",
-    "Tokyo Cheapo"
-   ],
-   "map": "Hachioji",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-10-24",
-    "end": "2026-12-14",
-    "notes": "Hours: 10 AM–4 PM\n\nJapan's autumn leaves are a sight to rival even the famous cherry blossom blooms, and Mt Takao is one of the choicest spots to see them.\n\nhttps://www.gotokyo.org/en/spot/ev074/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 3,
-   "changed": "2026-11-05T01:31:53Z"
-  },
   {
    "id": "7126f2813f",
    "series": "d8d1d52c92",
@@ -800,9 +761,9 @@
    "placeLines": "Tokyo Tower, Shibakoen",
    "region": "MINATO",
    "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "A European Christmas market lands in Japan at the foot of Tokyo Tower.",
+   "cost": "¥1,000 – ¥2,000",
+   "free": false,
+   "summary": "Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.",
    "url": "https://www.gotokyo.org/en/spot/ev135/index.html",
    "image": "https://www.gotokyo.org/en/spot/ev135/images/ev135_main_450_gd10142_01.webp",
    "imageCredit": "GO TOKYO",
@@ -816,11 +777,11 @@
     "allDay": true,
     "start": "2026-11-13",
     "end": "2026-12-26",
-    "notes": "Hours: 12–10 PM\n\nA European Christmas market lands in Japan at the foot of Tokyo Tower.\n\nhttps://www.gotokyo.org/en/spot/ev135/index.html"
+    "notes": "Hours: 12–10 PM\n\nWander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.\n\nhttps://www.gotokyo.org/en/spot/ev135/index.html"
    },
    "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 4,
-   "changed": "2026-12-08T00:36:54Z"
+   "revision": 5,
+   "changed": "2026-12-14T02:33:15Z"
   },
   {
    "id": "f0dacf729b",
@@ -1146,37 +1107,6 @@
    "firstSeen": "2026-11-12T18:59:59Z"
   },
   {
-   "id": "915ce8ced9",
-   "series": "e095cb9e2d",
-   "title": "Hagiyama Park Autumn Leaves Light-Up",
-   "start": "2026-11-28",
-   "end": "2026-12-13",
-   "startMinute": 1050,
-   "endMinute": 1230,
-   "dates": "Nov 28–Dec 13",
-   "time": "5:30–8:30 PM",
-   "place": "Suburban West Tokyo",
-   "placeLines": "Suburban West Tokyo",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Free: more than 100 Japanese maples lit up in a dark Kodaira park, a few minutes from the station.",
-   "url": "https://tokyocheapo.com/events/hagiyama-park-autumn-light-up/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/hagiyama-park-light-up-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Suburban West Tokyo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-28",
-    "end": "2026-12-14",
-    "notes": "Hours: 5:30–8:30 PM\n\nFree: more than 100 Japanese maples lit up in a dark Kodaira park, a few minutes from the station.\n\nhttps://tokyocheapo.com/events/hagiyama-park-autumn-light-up/"
-   },
-   "firstSeen": "2026-11-09T21:29:49Z"
-  },
-  {
    "id": "211572de44",
    "series": "69746b1515",
    "title": "The Holiday Scene Christmas Market in Shinjuku",
@@ -1429,40 +1359,6 @@
    "firstSeen": "2026-12-03T13:35:54Z"
   },
   {
-   "id": "dcc1113d01",
-   "series": "d1108343a5",
-   "title": "Shimokitazawa Flea Market",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "startMinute": 720,
-   "endMinute": 1020,
-   "dates": "Dec 10–13",
-   "time": "12–5 PM",
-   "place": "Shimokitazawa",
-   "placeLines": "Shimokitazawa",
-   "region": "SETAGAYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Find your next dream flea market treasure at this trendy market in Shimokitazawa.",
-   "url": "https://tokyocheapo.com/events/shimokitazawa-flea-market/20261210/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/01/GettyImages-485039700-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shimokitazawa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-10",
-    "end": "2026-12-14",
-    "notes": "Hours: 12–5 PM\n\nFind your next dream flea market treasure at this trendy market in Shimokitazawa.\n\nhttps://tokyocheapo.com/events/shimokitazawa-flea-market/20261210/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "59ae33f602",
    "series": "82f1829c5d",
    "title": "Furusato Tokyo Ouen Festival (Christmas Market)",
@@ -1490,37 +1386,6 @@
     "notes": "A winter market promoting Japan's hometown tax program.\n\nhttps://tokyocheapo.com/events/furusato-tokyo-ouen-festival-christmas-market/"
    },
    "firstSeen": "2026-11-11T17:49:00Z"
-  },
-  {
-   "id": "e526e079e2",
-   "series": "851759ca4d",
-   "title": "Sumida Attaka Gourmet Fes 2026",
-   "start": "2026-12-11",
-   "end": "2026-12-13",
-   "dates": "Dec 11–13",
-   "place": "Asakusa",
-   "placeLines": "Asakusa",
-   "region": "TAITO",
-   "category": "FOOD",
-   "cost": "Free",
-   "free": true,
-   "summary": "Free-entry winter food festival with 44 stalls at Sumida Park.",
-   "url": "https://tokyocheapo.com/events/sumida-attaka-gourmet-fes-2026/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2020/04/Festival-Food-Okonomiyaki-iStock-1150729927-JianGang-Wang-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Asakusa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-11",
-    "end": "2026-12-14",
-    "notes": "Free-entry winter food festival with 44 stalls at Sumida Park.\n\nhttps://tokyocheapo.com/events/sumida-attaka-gourmet-fes-2026/"
-   },
-   "firstSeen": "2026-11-17T19:56:05Z",
-   "revision": 1,
-   "changed": "2026-11-18T19:27:00Z"
   },
   {
    "id": "7822df85c1",
@@ -1617,119 +1482,6 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "c79149fe69",
-   "series": "356b375b40",
-   "title": "Arakawa Yuen Christmas Market",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "dates": "Dec 12–13",
-   "place": "Arakawa Yuen",
-   "placeLines": "Arakawa Yuen\n6-35-11 Nishi-ogu, Arakawa",
-   "region": "ARAKAWA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy Christmas goods, food trucks, stage performances, and free admission for Arakawa residents.",
-   "url": "https://www.city.arakawa.tokyo.jp/a038/yuuen/xmas2026.html",
-   "image": "https://www.city.arakawa.tokyo.jp/images/47390/poster.jpg",
-   "imageCredit": "Arakawa City events",
-   "sources": [
-    "Arakawa City events",
-    "Tokyo Cheapo"
-   ],
-   "map": "Arakawa Yuen, 6-35-11 Nishi-ogu, Arakawa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Enjoy Christmas goods, food trucks, stage performances, and free admission for Arakawa residents.\n\nhttps://www.city.arakawa.tokyo.jp/a038/yuuen/xmas2026.html"
-   },
-   "firstSeen": "2026-12-08T00:36:54Z"
-  },
-  {
-   "id": "0157a27f80",
-   "series": "360d04b1a5",
-   "title": "Latin America Festival",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "dates": "Dec 12–13",
-   "place": "Ueno Park, Taito",
-   "placeLines": "Ueno Park, Taito",
-   "region": "TAITO",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy Latin American food, music, and dance performances at the fountain plaza.",
-   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
-   "sources": [
-    "Ueno Park events"
-   ],
-   "map": "Ueno Park, Taito",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Enjoy Latin American food, music, and dance performances at the fountain plaza.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "4b661d8f8c",
-   "series": "1f31125668",
-   "title": "Minato Blossom Festa",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "dates": "Dec 12–13",
-   "place": "TBS Akasaka Sacas Plaza, Minato",
-   "placeLines": "TBS Akasaka Sacas Plaza, Minato\n5-3-6 Akasaka, Minato",
-   "region": "MINATO",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Experience global cultures and connections through booths and performances.",
-   "url": "https://www.city.minato.tokyo.jp/kouhou/event/20261212-blossomfesta.html",
-   "image": "https://www.city.minato.tokyo.jp/images/183453/minatoblossomfesta.jpg",
-   "imageCredit": "Minato City events",
-   "sources": [
-    "Minato City events"
-   ],
-   "map": "TBS Akasaka Sacas Plaza, 5-3-6 Akasaka, Minato",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Experience global cultures and connections through booths and performances.\n\nhttps://www.city.minato.tokyo.jp/kouhou/event/20261212-blossomfesta.html"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "07a69e69d1",
-   "series": "e8831fec96",
-   "title": "Thai National Festival",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "dates": "Dec 12–13",
-   "place": "Ueno Park, Taito",
-   "placeLines": "Ueno Park, Taito",
-   "region": "TAITO",
-   "category": "FOOD",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy authentic Thai cuisine, cultural performances, and traditional goods at this lively outdoor festival.",
-   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
-   "sources": [
-    "Ueno Park events"
-   ],
-   "map": "Ueno Park, Taito",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Enjoy authentic Thai cuisine, cultural performances, and traditional goods at this lively outdoor festival.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
    "id": "2ab4fa37a8",
    "series": "5001a83f74",
    "title": "The 47 Ronin Winter Festival",
@@ -1758,74 +1510,6 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 2,
    "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "fc290f6cf1",
-   "series": "c633b53530",
-   "title": "Sasazuka Flea Market",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Dec 12–13",
-   "time": "10 AM–3 PM",
-   "place": "Sasazuka",
-   "placeLines": "Sasazuka",
-   "region": "SHIBUYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "With around 30 stalls, this is a compact flea market close to Shinjuku.",
-   "url": "https://tokyocheapo.com/events/sasazuka-flea-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/01/PXL_20251216_044629781-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Sasazuka",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Hours: 10 AM–3 PM\n\nWith around 30 stalls, this is a compact flea market close to Shinjuku.\n\nhttps://tokyocheapo.com/events/sasazuka-flea-market/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "2ca5c5834d",
-   "series": "ffd84e0dd2",
-   "title": "UNU Farmers Market",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Dec 12–13",
-   "time": "10 AM–4 PM",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "FARMERS",
-   "cost": "Free",
-   "free": true,
-   "summary": "Pick up fresh veg and much, much more.",
-   "url": "https://tokyocheapo.com/events/unu-farmers-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub6-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Hours: 10 AM–4 PM\n\nPick up fresh veg and much, much more.\n\nhttps://tokyocheapo.com/events/unu-farmers-market/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-12-08T22:29:07Z"
   },
   {
    "id": "c9197a3671",
@@ -1858,40 +1542,6 @@
     "notes": "Hours: 11 AM–9 PM\n\nFree tastings of 50-plus wines at Tokyo Midtown Hibiya in the run-up to Christmas.\n\nhttps://tokyocheapo.com/events/world-wine-festival-winter/"
    },
    "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "7a2805d648",
-   "series": "f51f604a3a",
-   "title": "Shibuya Vintage & Artisan Market",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "startMinute": 720,
-   "endMinute": 1020,
-   "dates": "Dec 12–13",
-   "time": "12–5 PM",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Browse through racks of one-of-a-kind vintage fashion, discover handmade candles, accessories, and home decor, or dig through rare rock and movie posters.",
-   "url": "https://tokyocheapo.com/events/shibuya-vintage-artisan-market/20261212/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/03/2dc0a566d3f5-IMG_4673-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-14",
-    "notes": "Hours: 12–5 PM\n\nBrowse through racks of one-of-a-kind vintage fashion, discover handmade candles, accessories, and home decor, or dig through rare rock and movie posters.\n\nhttps://tokyocheapo.com/events/shibuya-vintage-artisan-market/20261212/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "6ad38589ea",
@@ -1929,104 +1579,6 @@
    "changed": "2026-12-10T01:35:39Z"
   },
   {
-   "id": "a46fac7d00",
-   "series": "929fda09e1",
-   "title": "[OPEN] Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "dates": "Sun, Dec 13",
-   "place": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "[OPEN] Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-13",
-    "end": "2026-12-14",
-    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-12-13T03:02:34Z"
-  },
-  {
-   "id": "5ae2e48bc4",
-   "series": "08f85f3e39",
-   "title": "Hanazono Shrine Antique Market",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 420,
-   "endMinute": 960,
-   "dates": "Sun, Dec 13",
-   "time": "7 AM–4 PM",
-   "place": "Shinjuku",
-   "placeLines": "Shinjuku",
-   "region": "SHINJUKU",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Blue skies are the perfect time to visit this small antique fair.",
-   "description": "Blue skies are the perfect time to visit this small antique fair. Enjoy some casual browsing without the pressure and noise of the larger markets.",
-   "url": "https://tokyocheapo.com/events/hanazono-antique-market/20261213/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Tokyo-flea-market-iStock-844908670-gyro-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shinjuku",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T22:00:00Z",
-    "end": "2026-12-13T07:00:00Z",
-    "notes": "Blue skies are the perfect time to visit this small antique fair.\n\nhttps://tokyocheapo.com/events/hanazono-antique-market/20261213/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "9b4a429940",
-   "series": "5860b2c968",
-   "title": "Shimo-Ochiai Flea Market",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 480,
-   "endMinute": 900,
-   "dates": "Sun, Dec 13",
-   "time": "8 AM–3 PM",
-   "place": "Ochiai",
-   "placeLines": "Ochiai",
-   "region": "SHINJUKU",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Go shopping for antiques and curios at a Shinjuku area shrine.",
-   "url": "https://tokyocheapo.com/events/shimo-ochiai-flea-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/09/GettyImages-2190620219-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ochiai",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-12T23:00:00Z",
-    "end": "2026-12-13T06:00:00Z",
-    "notes": "Go shopping for antiques and curios at a Shinjuku area shrine.\n\nhttps://tokyocheapo.com/events/shimo-ochiai-flea-market/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "faaee73823",
    "series": "440efdd753",
    "title": "Tomioka Hachimangu Shrine Antique Fair & Flea Market",
@@ -2059,329 +1611,6 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 2,
    "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "302078a888",
-   "series": "22f56d21f0",
-   "title": "Flea Market at [OPEN] Ike Sun Park",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 540,
-   "endMinute": 900,
-   "dates": "Sun, Dec 13",
-   "time": "9 AM–3 PM",
-   "place": "[OPEN] Ike Sun Park, Toshima Ward",
-   "placeLines": "[OPEN] Ike Sun Park, Toshima Ward",
-   "region": "TOSHIMA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "This flea market in Ikebukuro is worth checking out.",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/09/GettyImages-2190620219-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "[OPEN] Ike Sun Park, Toshima Ward",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T00:00:00Z",
-    "end": "2026-12-13T06:00:00Z",
-    "notes": "This flea market in Ikebukuro is worth checking out.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-12-13T03:02:34Z"
-  },
-  {
-   "id": "04fd5eb8fb",
-   "series": "9ce2a8992f",
-   "title": "Ajinomoto Stadium BIG Flea Market",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Sun, Dec 13",
-   "time": "10 AM–3 PM",
-   "place": "Chofu",
-   "placeLines": "Chofu",
-   "region": "TAMA",
-   "category": "NIGHT_MARKET",
-   "cost": "¥300 – ¥1,000",
-   "free": false,
-   "summary": "Spend a day hunting through the maze of stalls and sales in this enormous flea market and snag yourself some bargains!",
-   "url": "https://tokyocheapo.com/events/ajinomoto-stadium-big-flea-market-2/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/10/Ajinomoto-Flea-Market-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Chofu",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T01:00:00Z",
-    "end": "2026-12-13T06:00:00Z",
-    "notes": "Spend a day hunting through the maze of stalls and sales in this enormous flea market and snag yourself some bargains!\n\nhttps://tokyocheapo.com/events/ajinomoto-stadium-big-flea-market-2/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "a7293e5cf2",
-   "series": "2ee11901ad",
-   "title": "Comi-Fura Hon-Amanuma Noel Festival",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 600,
-   "endMinute": 840,
-   "dates": "Sun, Dec 13",
-   "time": "10 AM–2 PM",
-   "place": "Community Flat Hon-Amanuma, Suginami",
-   "placeLines": "Community Flat Hon-Amanuma, Suginami\n2-12-10 Honamanuma, Suginami",
-   "region": "SUGINAMI",
-   "category": "SEASONAL",
-   "free": false,
-   "summary": "Celebrate winter with Christmas music, craft workshops, festive food stalls, and games.",
-   "url": "https://www.city.suginami.tokyo.jp/s022/event/28941.html",
-   "sources": [
-    "Suginami City events"
-   ],
-   "map": "Community Flat Hon-Amanuma, 2-12-10 Honamanuma, Suginami",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T01:00:00Z",
-    "end": "2026-12-13T05:00:00Z",
-    "notes": "Celebrate winter with Christmas music, craft workshops, festive food stalls, and games.\n\nhttps://www.city.suginami.tokyo.jp/s022/event/28941.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "40f99122ea",
-   "series": "d3b0472641",
-   "title": "Tokyo Romantic Flea Market",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sun, Dec 13",
-   "time": "10 AM–4 PM",
-   "place": "Ariake",
-   "placeLines": "Ariake",
-   "region": "KOTO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy a sweet stroll around this antique Tokyo Flea Market.",
-   "url": "https://tokyocheapo.com/events/tokyo-romantic-flea-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Flea-market-Japan-iStock-530003716-akiyoko-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ariake",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T01:00:00Z",
-    "end": "2026-12-13T07:00:00Z",
-    "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "d3f1859b35",
-   "series": "fd866b695d",
-   "title": "WaiWai Festival",
-   "start": "2026-12-13",
-   "end": "2026-12-14",
-   "startMinute": 600,
-   "endMinute": 1020,
-   "dates": "Dec 13–14",
-   "time": "10 AM–5 PM",
-   "place": "Fuchu City Plaza, Foris, and Keyaki Namiki-dori",
-   "placeLines": "Fuchu City Plaza, Foris, and Keyaki Namiki-dori",
-   "region": "TAMA",
-   "category": "CULTURAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "This festival features art exhibitions, musical performances, handmade goods sales, and adaptive sports experiences.",
-   "url": "https://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html",
-   "sources": [
-    "Fuchu City events"
-   ],
-   "map": "Fuchu City Plaza, Foris, and Keyaki Namiki-dori",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-13",
-    "end": "2026-12-15",
-    "notes": "Hours: 10 AM–5 PM\n\nThis festival features art exhibitions, musical performances, handmade goods sales, and adaptive sports experiences.\n\nhttps://www.city.fuchu.tokyo.jp/event/kenko/waiwai18.html"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "96339fc330",
-   "series": "3001c57a01",
-   "title": "Akasaka Antique Market in Ark Hills",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 660,
-   "endMinute": 960,
-   "dates": "Sun, Dec 13",
-   "time": "11 AM–4 PM",
-   "place": "Akasaka",
-   "placeLines": "Akasaka",
-   "region": "MINATO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Akasaka Antique Market in Ark Hills is one of the classier flea markets in Tokyo.",
-   "url": "https://tokyocheapo.com/events/akasaka-antique-market-ark-hills/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/06/akasaka-ark-hills-market_gdl-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Akasaka",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T02:00:00Z",
-    "end": "2026-12-13T07:00:00Z",
-    "notes": "Akasaka Antique Market in Ark Hills is one of the classier flea markets in Tokyo.\n\nhttps://tokyocheapo.com/events/akasaka-antique-market-ark-hills/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 4,
-   "changed": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "1a19d13946",
-   "series": "c060685011",
-   "title": "Sesion Christmas Party",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 660,
-   "endMinute": 900,
-   "dates": "Sun, Dec 13",
-   "time": "11 AM–3 PM",
-   "place": "Sesion Suginami",
-   "placeLines": "Sesion Suginami",
-   "region": "SUGINAMI",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "Children can enjoy dance performances, gospel choir music, and puppet shows for the holidays.",
-   "url": "https://www.city.suginami.tokyo.jp/s024/event/29061.html",
-   "sources": [
-    "Suginami City events"
-   ],
-   "map": "Sesion Suginami",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T02:00:00Z",
-    "end": "2026-12-13T06:00:00Z",
-    "notes": "Children can enjoy dance performances, gospel choir music, and puppet shows for the holidays.\n\nhttps://www.city.suginami.tokyo.jp/s024/event/29061.html"
-   },
-   "firstSeen": "2026-11-14T17:13:09Z"
-  },
-  {
-   "id": "ae33bead21",
-   "series": "ed94924975",
-   "title": "Shinjuku Children’s Festival",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 660,
-   "endMinute": 900,
-   "dates": "Sun, Dec 13",
-   "time": "11 AM–3 PM",
-   "place": "Shinjuku",
-   "placeLines": "Shinjuku",
-   "region": "SHINJUKU",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "This family-friendly event is totally free.",
-   "url": "https://tokyocheapo.com/events/shinjuku-childrens-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/12/main-2-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shinjuku",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T02:00:00Z",
-    "end": "2026-12-13T06:00:00Z",
-    "notes": "This family-friendly event is totally free.\n\nhttps://tokyocheapo.com/events/shinjuku-childrens-festival/"
-   },
-   "firstSeen": "2026-11-26T20:17:43Z"
-  },
-  {
-   "id": "debd97bf66",
-   "series": "c45c4c3478",
-   "title": "Japan Cumbia Festival 2026",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 810,
-   "endMinute": 1320,
-   "dates": "Sun, Dec 13",
-   "time": "1:30–10 PM",
-   "place": "Kabukicho",
-   "placeLines": "Kabukicho",
-   "region": "SHINJUKU",
-   "category": "COMMUNITY",
-   "free": false,
-   "summary": "Tangle with South American cumbia music at this unique cultural music experience.",
-   "url": "https://tokyocheapo.com/events/japan-cumbia-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/11/jcf2025_pro-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Kabukicho",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T04:30:00Z",
-    "end": "2026-12-13T13:00:00Z",
-    "notes": "Tangle with South American cumbia music at this unique cultural music experience.\n\nhttps://tokyocheapo.com/events/japan-cumbia-festival/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "fc671a4cd3",
-   "series": "874fb3f6f0",
-   "title": "Vent: Zine, Vintage, and Art Market in Shinjuku",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "startMinute": 840,
-   "endMinute": 1200,
-   "dates": "Sun, Dec 13",
-   "time": "2–8 PM",
-   "place": "Shinjuku",
-   "placeLines": "Shinjuku",
-   "region": "SHINJUKU",
-   "category": "NIGHT_MARKET",
-   "cost": "¥1,500 (advance sales)",
-   "free": false,
-   "summary": "Zines, vintage, books, art, live music, and DJs come together at Vent, a one-day culture market at WPÜ Shinjuku on December 13, 2026.",
-   "url": "https://tokyocheapo.com/events/vent-zine-vintage-and-art-market-in-shinjuku/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/upload-2-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shinjuku",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-13T05:00:00Z",
-    "end": "2026-12-13T11:00:00Z",
-    "notes": "Zines, vintage, books, art, live music, and DJs come together at Vent, a one-day culture market at WPÜ Shinjuku on December 13, 2026.\n\nhttps://tokyocheapo.com/events/vent-zine-vintage-and-art-market-in-shinjuku/"
-   },
-   "firstSeen": "2026-11-25T20:32:05Z"
   },
   {
    "id": "a0eca885aa",
@@ -4756,6 +3985,39 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
+   "id": "1ec8c08eeb",
+   "series": "7fc16f0119",
+   "title": "Araiyakushi Antique Market",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "startMinute": 360,
+   "endMinute": 900,
+   "dates": "Sun, Jan 10",
+   "time": "6 AM–3 PM",
+   "place": "Nakano",
+   "placeLines": "Nakano",
+   "region": "NAKANO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds.",
+   "description": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds. What happens? The Araiyakushi Antique Market spreads out across the grounds of Arai Yakushi Baishoin ...",
+   "url": "https://tokyocheapo.com/events/araiyakushi-antique-market/20270110/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/araiyakushi-antique-market-bell-tower-stalls-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Nakano",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-09T21:00:00Z",
+    "end": "2027-01-10T06:00:00Z",
+    "notes": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds.\n\nhttps://tokyocheapo.com/events/araiyakushi-antique-market/20270110/"
+   },
+   "firstSeen": "2026-12-14T02:33:15Z"
+  },
+  {
    "id": "9ee6e12814",
    "series": "70a2aa9ee3",
    "title": "Machida Sunday Morning Market",
@@ -5110,6 +4372,36 @@
     "notes": "Eighteen regional hotpots and over 100 sakes by the Yokohama waterfront.\n\nhttps://tokyocheapo.com/events/yokohama-nabe-festival/"
    },
    "firstSeen": "2026-12-08T22:29:07Z"
+  },
+  {
+   "id": "9ac6c3572e",
+   "series": "8488246fd5",
+   "title": "Tado Fureai Hall Festival",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sat, Jan 16",
+   "time": "10 AM–3 PM",
+   "place": "Tado Fureai Hall, Meguro",
+   "placeLines": "Tado Fureai Hall, Meguro\n1-25-26 Meguro, Meguro",
+   "region": "MEGURO",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy stage performances, concerts, a flea market, and freshly baked goods.",
+   "url": "https://www.city.meguro.tokyo.jp/koureifukushi/event/hureaikanmatsuri2026.html",
+   "sources": [
+    "Meguro City events"
+   ],
+   "map": "Tado Fureai Hall, 1-25-26 Meguro, Meguro",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-16T01:00:00Z",
+    "end": "2027-01-16T06:00:00Z",
+    "notes": "Enjoy stage performances, concerts, a flea market, and freshly baked goods.\n\nhttps://www.city.meguro.tokyo.jp/koureifukushi/event/hureaikanmatsuri2026.html"
+   },
+   "firstSeen": "2026-12-14T02:33:15Z"
   },
   {
    "id": "191bceb965",
@@ -5868,6 +5160,39 @@
     "notes": "https://trx.jp/en/schejule"
    },
    "firstSeen": "2026-11-16T21:06:45Z"
+  },
+  {
+   "id": "535d72b837",
+   "series": "7fc16f0119",
+   "title": "Araiyakushi Antique Market",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "startMinute": 360,
+   "endMinute": 900,
+   "dates": "Sun, Feb 7",
+   "time": "6 AM–3 PM",
+   "place": "Nakano",
+   "placeLines": "Nakano",
+   "region": "NAKANO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds.",
+   "description": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds. What happens? The Araiyakushi Antique Market spreads out across the grounds of Arai Yakushi Baishoin ...",
+   "url": "https://tokyocheapo.com/events/araiyakushi-antique-market/20270207/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/araiyakushi-antique-market-bell-tower-stalls-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Nakano",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-06T21:00:00Z",
+    "end": "2027-02-07T06:00:00Z",
+    "notes": "Once a month, the grounds of a Nakano temple fill up with antique dealers and rare finds.\n\nhttps://tokyocheapo.com/events/araiyakushi-antique-market/20270207/"
+   },
+   "firstSeen": "2026-12-14T02:33:15Z"
   },
   {
    "id": "6f78763fdd",

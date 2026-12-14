@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ac6c3572e-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261214T023315Z
+SEQUENCE:0
+DTSTART:20270116T010000Z
+DTEND:20270116T060000Z
+SUMMARY:Tado Fureai Hall Festival
+LOCATION:Tado Fureai Hall\, 1-25-26 Meguro\, Meguro
+DESCRIPTION:Enjoy stage performances\, concerts\, a flea market\, and fresh
+ ly baked goods.\n\nhttps://www.city.meguro.tokyo.jp/koureifukushi/event/hu
+ reaikanmatsuri2026.html
+URL:https://www.city.meguro.tokyo.jp/koureifukushi/event/hureaikanmatsuri20
+ 26.html
+END:VEVENT
+END:VCALENDAR
