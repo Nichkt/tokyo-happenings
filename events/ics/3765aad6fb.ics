@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3765aad6fb-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Daikoku Matsuri Festival
+DESCRIPTION:https://www.gotokyo.org/en/spot/ev180/index.html
+URL:https://www.gotokyo.org/en/spot/ev180/index.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:758ce16dd6-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Miura-kaigan Kawazu Cherry Blossom Festival
+LOCATION:Miura
+DESCRIPTION:The Miura-kaigan Kawazu Cherry Blossom Festival celebrates an e
+ arly blooming variety of cherry blossom.\n\nhttps://tokyocheapo.com/events
+ /miura-kaigan-cherry-blossom-festival/
+URL:https://tokyocheapo.com/events/miura-kaigan-cherry-blossom-festival/
+END:VEVENT
+END:VCALENDAR

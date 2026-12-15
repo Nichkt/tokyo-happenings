@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7cb89df243-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:REDCLIFF Countdown Drone Show 2027
+LOCATION:Chiba
+DESCRIPTION:2\,027 drones and a midnight countdown over a Chiba racetrack.\
+ n\nhttps://tokyocheapo.com/events/redcliff-countdown-drone-show-funabashi/
+URL:https://tokyocheapo.com/events/redcliff-countdown-drone-show-funabashi/
+END:VEVENT
+END:VCALENDAR

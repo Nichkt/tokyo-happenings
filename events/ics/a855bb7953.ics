@@ -5,15 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a855bb7953-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261105T013153Z
-SEQUENCE:1
-LAST-MODIFIED:20261105T013153Z
+DTSTAMP:20261215T084718Z
+SEQUENCE:2
+LAST-MODIFIED:20261215T084718Z
 DTSTART:20261227T010000Z
 DTEND:20261227T070000Z
 SUMMARY:Tokyo Romantic Flea Market
 LOCATION:Ariake
 DESCRIPTION:Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\n
- https://tokyocheapo.com/events/tokyo-romantic-flea-market/20261227/
-URL:https://tokyocheapo.com/events/tokyo-romantic-flea-market/20261227/
+ https://tokyocheapo.com/events/tokyo-romantic-flea-market/
+URL:https://tokyocheapo.com/events/tokyo-romantic-flea-market/
 END:VEVENT
 END:VCALENDAR

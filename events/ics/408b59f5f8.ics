@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:408b59f5f8-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART:20270103T000000Z
+DTEND:20270103T083000Z
+SUMMARY:Kitain Temple Daruma Market in Kawagoe
+LOCATION:Kawagoe
+DESCRIPTION:Need a little luck in the new year?\n\nhttps://tokyocheapo.com/
+ events/kitain-temple-daruma-market-kawagoe/
+URL:https://tokyocheapo.com/events/kitain-temple-daruma-market-kawagoe/
+END:VEVENT
+END:VCALENDAR

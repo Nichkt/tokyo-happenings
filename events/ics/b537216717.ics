@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b537216717-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Hatsumode Grand Prayer Festival at Ryusenji Temple
+LOCATION:Kumagaya
+DESCRIPTION:Hours: 9 AM–5:30 PM\n\nRing in the New Year with the traditio
+ nal Japanese tradition of hatsumode.\n\nhttps://tokyocheapo.com/events/hat
+ sumode-ryusenji-temple/
+URL:https://tokyocheapo.com/events/hatsumode-ryusenji-temple/
+END:VEVENT
+END:VCALENDAR

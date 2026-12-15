@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a4f715a231-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261125T203205Z
-SEQUENCE:2
-LAST-MODIFIED:20261125T203205Z
+DTSTAMP:20261215T084718Z
+SEQUENCE:3
+LAST-MODIFIED:20261215T084718Z
 DTSTART:20261220T030000Z
 DTEND:20261220T080000Z
 SUMMARY:Shibuya Vintage & Artisan Market
@@ -15,7 +15,7 @@ LOCATION:Shibuya
 DESCRIPTION:Browse through racks of one-of-a-kind vintage fashion\, discove
  r handmade candles\, accessories\, and home decor\, or dig through rare ro
  ck and movie posters.\n\nhttps://tokyocheapo.com/events/shibuya-vintage-ar
- tisan-market/20261220/
-URL:https://tokyocheapo.com/events/shibuya-vintage-artisan-market/20261220/
+ tisan-market/
+URL:https://tokyocheapo.com/events/shibuya-vintage-artisan-market/
 END:VEVENT
 END:VCALENDAR

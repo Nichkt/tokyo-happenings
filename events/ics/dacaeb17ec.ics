@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dacaeb17ec-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270111
+TRANSP:TRANSPARENT
+SUMMARY:Onono-juku Satoyama Exchange Center Events
+LOCATION:Onono-juku Satoyama Exchange Center\, Machida
+DESCRIPTION:Hours: 10 AM–2 PM\n\nVisitors gather to take part in a relay-
+ style calligraphy event using traditional brushes.\n\nhttps://www.city.mac
+ hida.tokyo.jp/kanko/miru_aso/satoyamakoryukan/kouryukan_event.html
+URL:https://www.city.machida.tokyo.jp/kanko/miru_aso/satoyamakoryukan/koury
+ ukan_event.html
+END:VEVENT
+END:VCALENDAR

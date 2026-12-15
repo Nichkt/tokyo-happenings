@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c82611909a-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:Setagaya Plum Blossom Festival
+LOCATION:Umegaoka
+DESCRIPTION:Hours: 10 AM–4 PM\n\nSetagaya Plum Blossom Festival takes pla
+ ce at Hanegi Park in February.\n\nhttps://tokyocheapo.com/events/setagaya-
+ plum-festival/
+URL:https://tokyocheapo.com/events/setagaya-plum-festival/
+END:VEVENT
+END:VCALENDAR

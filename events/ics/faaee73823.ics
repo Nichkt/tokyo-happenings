@@ -5,17 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:faaee73823-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261105T013153Z
-SEQUENCE:2
-LAST-MODIFIED:20261105T013153Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261216
-TRANSP:TRANSPARENT
+DTSTAMP:20261215T084718Z
+SEQUENCE:3
+LAST-MODIFIED:20261215T084718Z
+DTSTART:20261214T230000Z
+DTEND:20261215T060000Z
 SUMMARY:Tomioka Hachimangu Shrine Antique Fair & Flea Market
 LOCATION:Fukagawa
-DESCRIPTION:Hours: 8 AM–3 PM\n\nThe antique fair leans toward curated\, h
- igher-value items\, while the flea market is more eclectic.\n\nhttps://tok
- yocheapo.com/events/tomioka-hachimangu-markets/20261213/
-URL:https://tokyocheapo.com/events/tomioka-hachimangu-markets/20261213/
+DESCRIPTION:The antique fair leans toward curated\, higher-value items\, wh
+ ile the flea market is more eclectic.\n\nhttps://tokyocheapo.com/events/to
+ mioka-hachimangu-markets/
+URL:https://tokyocheapo.com/events/tomioka-hachimangu-markets/
 END:VEVENT
 END:VCALENDAR

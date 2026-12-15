@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff4f9b19ca-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261215T084718Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+TRANSP:TRANSPARENT
+SUMMARY:Tokyo Midtown New Year
+LOCATION:Akasaka
+DESCRIPTION:Hours: 10 AM–7 PM\n\nGet there early and enjoy some free sake
+ .\n\nhttps://tokyocheapo.com/events/tokyo-midtown-new-year/
+URL:https://tokyocheapo.com/events/tokyo-midtown-new-year/
+END:VEVENT
+END:VCALENDAR
