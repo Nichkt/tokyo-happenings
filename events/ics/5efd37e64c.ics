@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5efd37e64c-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:Farmers and Kids Festa 2027
+LOCATION:Shibuya
+DESCRIPTION:Hours: 10 AM–4 PM\n\nAt this event farmers teach kids about w
+ here their food comes from.\n\nhttps://tokyocheapo.com/events/farmers-kids
+ -festa/
+URL:https://tokyocheapo.com/events/farmers-kids-festa/
+END:VEVENT
+END:VCALENDAR

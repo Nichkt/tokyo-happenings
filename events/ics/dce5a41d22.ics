@@ -5,13 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dce5a41d22-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261215T084718Z
-SEQUENCE:0
+DTSTAMP:20261216T050622Z
+SEQUENCE:1
+LAST-MODIFIED:20261216T050622Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:95th Shimokitazawa Tengu Festival
-DESCRIPTION:https://www.gotokyo.org/en/spot/ev120/index.html
+LOCATION:Shimokitazawa
+DESCRIPTION:Watch out for Tengu on the busy streets of Shimokitazawa!\n\nht
+ tps://www.gotokyo.org/en/spot/ev120/index.html
 URL:https://www.gotokyo.org/en/spot/ev120/index.html
 END:VEVENT
 END:VCALENDAR

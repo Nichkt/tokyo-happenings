@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce6d960b0b-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART:20270221T020000Z
+DTEND:20270221T080000Z
+SUMMARY:Chichibu Whisky Festival
+LOCATION:Chichibu
+DESCRIPTION:Explore the world of whisky at this enormous festival.\n\nhttps
+ ://tokyocheapo.com/events/chichibu-whisky-festival/
+URL:https://tokyocheapo.com/events/chichibu-whisky-festival/
+END:VEVENT
+END:VCALENDAR

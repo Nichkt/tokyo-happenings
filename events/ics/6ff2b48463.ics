@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ff2b48463-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART:20270110T010000Z
+DTEND:20270110T060000Z
+SUMMARY:Setagaya City 95th Anniversary New Year Gathering and Children Fest
+ ival
+LOCATION:Setagaya City Hall and Wakabayashi Park\, 4-21-27 Setagaya\, Setag
+ aya
+DESCRIPTION:Children can enjoy snow play\, ice slides\, stage performances\
+ , food stalls\, and traditional crafts.\n\nhttps://www.city.setagaya.lg.jp
+ /02006/36337.html
+URL:https://www.city.setagaya.lg.jp/02006/36337.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:986b7d8f13-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:Some no Komichi (Fabric-Dyeing Festival)
+LOCATION:Ochiai
+DESCRIPTION:Hours: 9 AM–5 PM\n\n“Some no Komichi” is a festival highl
+ ighting the art of dyeing and screen printing.\n\nhttps://tokyocheapo.com/
+ events/some-no-komichi-fabric-dyeing-festival/
+URL:https://tokyocheapo.com/events/some-no-komichi-fabric-dyeing-festival/
+END:VEVENT
+END:VCALENDAR

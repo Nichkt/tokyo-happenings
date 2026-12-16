@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f78875859f-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:Kichijoji International Animation Film Festival
+LOCATION:Kichijoji
+DESCRIPTION:Launched in 2005 as a local initiative backed by editors\, crit
+ ics and animation historians\, the festival has grown alongside the neighb
+ orhood.\n\nhttps://tokyocheapo.com/events/kichijoji-international-animatio
+ n-film-festival/
+URL:https://tokyocheapo.com/events/kichijoji-international-animation-film-f
+ estival/
+END:VEVENT
+END:VCALENDAR

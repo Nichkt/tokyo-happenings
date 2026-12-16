@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38c4d22e93-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Taitori Countdown 2026–2027
+LOCATION:Chiba
+DESCRIPTION:Hours: 7:30 PM–2:30 AM\n\nCount down to 2027 at a free commun
+ ity New Year's Eve event in Inzai\, Chiba.\n\nhttps://tokyocheapo.com/even
+ ts/taitori-countdown/
+URL:https://tokyocheapo.com/events/taitori-countdown/
+END:VEVENT
+END:VCALENDAR

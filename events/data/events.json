@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-15T08:47:18Z",
+ "generatedAt": "2026-12-16T05:06:22Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-15",
- "until": "2027-03-09",
+ "from": "2026-12-16",
+ "until": "2027-03-10",
  "regions": [
   {
    "id": "ADACHI",
@@ -239,7 +239,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 106
+   "events": 120
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -1559,40 +1559,6 @@
     "notes": "Hours: 3–9 PM\n\nThe Tachikawa Winter Market will have a variety of food trucks, a shopping marche and live music around Sunsun Road, surrounded by lights.\n\nhttps://www.tokyoweekender.com/event/tachikawa-winter-market/"
    },
    "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "faaee73823",
-   "series": "440efdd753",
-   "title": "Tomioka Hachimangu Shrine Antique Fair & Flea Market",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "startMinute": 480,
-   "endMinute": 900,
-   "dates": "Tue, Dec 15",
-   "time": "8 AM–3 PM",
-   "place": "Fukagawa",
-   "placeLines": "Fukagawa",
-   "region": "KOTO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "The antique fair leans toward curated, higher-value items, while the flea market is more eclectic.",
-   "url": "https://tokyocheapo.com/events/tomioka-hachimangu-markets/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2017/07/tomioka-hachimangu-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Fukagawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-14T23:00:00Z",
-    "end": "2026-12-15T06:00:00Z",
-    "notes": "The antique fair leans toward curated, higher-value items, while the flea market is more eclectic.\n\nhttps://tokyocheapo.com/events/tomioka-hachimangu-markets/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 3,
-   "changed": "2026-12-15T08:47:18Z"
   },
   {
    "id": "dbd7b88114",
@@ -3215,6 +3181,38 @@
    "firstSeen": "2026-11-24T21:23:02Z"
   },
   {
+   "id": "38c4d22e93",
+   "series": "2e091f135d",
+   "title": "Taitori Countdown 2026–2027",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "startMinute": 1170,
+   "endMinute": 150,
+   "dates": "Dec 31–Jan 1",
+   "time": "7:30 PM–2:30 AM",
+   "place": "Chiba",
+   "placeLines": "Chiba",
+   "region": "FARTHER",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Count down to 2027 at a free community New Year's Eve event in Inzai, Chiba.",
+   "url": "https://tokyocheapo.com/events/taitori-countdown/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-16-at-12.09.43-362x193.png",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Chiba",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-31",
+    "end": "2027-01-02",
+    "notes": "Hours: 7:30 PM–2:30 AM\n\nCount down to 2027 at a free community New Year's Eve event in Inzai, Chiba.\n\nhttps://tokyocheapo.com/events/taitori-countdown/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
    "id": "64fa585b76",
    "series": "370f1732dc",
    "title": "Liquidroom Presents New Year Festival 2027",
@@ -4099,36 +4097,35 @@
    "firstSeen": "2026-12-10T01:35:39Z"
   },
   {
-   "id": "a18c78e83c",
-   "series": "81871496db",
-   "title": "New Year Festival and New Year Children's Festival",
+   "id": "6ff2b48463",
+   "series": "c30b71c33d",
+   "title": "Setagaya City 95th Anniversary New Year Gathering and Children Festival",
    "start": "2027-01-10",
    "end": "2027-01-10",
    "startMinute": 600,
    "endMinute": 900,
    "dates": "Sun, Jan 10",
    "time": "10 AM–3 PM",
-   "place": "Setagaya City Office Surrounding Area",
-   "placeLines": "Setagaya City Office Surrounding Area\n4-21-27 Setagaya, Setagaya",
+   "place": "Setagaya City Hall and Wakabayashi Park",
+   "placeLines": "Setagaya City Hall and Wakabayashi Park\n4-21-27 Setagaya, Setagaya",
    "region": "SETAGAYA",
-   "category": "COMMUNITY",
+   "category": "SEASONAL",
    "cost": "Free",
    "free": true,
    "kids": true,
-   "political": true,
-   "summary": "Children can enjoy snow play, ice slides, food stalls, stamp rallies, and stage performances.",
+   "summary": "Children can enjoy snow play, ice slides, stage performances, food stalls, and traditional crafts.",
    "url": "https://www.city.setagaya.lg.jp/02006/36337.html",
    "sources": [
     "Setagaya City events"
    ],
-   "map": "Setagaya City Office Surrounding Area, 4-21-27 Setagaya, Setagaya",
+   "map": "Setagaya City Hall and Wakabayashi Park, 4-21-27 Setagaya, Setagaya",
    "calendar": {
     "allDay": false,
     "start": "2027-01-10T01:00:00Z",
     "end": "2027-01-10T06:00:00Z",
-    "notes": "Children can enjoy snow play, ice slides, food stalls, stamp rallies, and stage performances.\n\nhttps://www.city.setagaya.lg.jp/02006/36337.html"
+    "notes": "Children can enjoy snow play, ice slides, stage performances, food stalls, and traditional crafts.\n\nhttps://www.city.setagaya.lg.jp/02006/36337.html"
    },
-   "firstSeen": "2026-12-06T19:24:05Z"
+   "firstSeen": "2026-12-16T05:06:22Z"
   },
   {
    "id": "45ca0d99e9",
@@ -4161,6 +4158,39 @@
     "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270110/"
    },
    "firstSeen": "2026-11-25T20:32:05Z"
+  },
+  {
+   "id": "46785c0bc5",
+   "series": "85e365d20c",
+   "title": "Kamimizo (Mizono) Daruma Market",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "startMinute": 660,
+   "endMinute": 1020,
+   "dates": "Sun, Jan 10",
+   "time": "11 AM–5 PM",
+   "place": "Sagamihara",
+   "placeLines": "Sagamihara",
+   "region": "FARTHER",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "This is a friendly neighborhood festival with a fiery twist.",
+   "description": "This is a friendly neighborhood festival with a fiery twist. Along with daruma dolls of all shapes and sizes, see dances and a bonfire.",
+   "url": "https://tokyocheapo.com/events/kamimizo-mizono-daruma-market/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/01/daruma-burning-GettyImages-905397558-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Sagamihara",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-10T02:00:00Z",
+    "end": "2027-01-10T08:00:00Z",
+    "notes": "This is a friendly neighborhood festival with a fiery twist.\n\nhttps://tokyocheapo.com/events/kamimizo-mizono-daruma-market/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
   },
   {
    "id": "175eb37898",
@@ -4419,6 +4449,38 @@
    "firstSeen": "2026-12-08T22:29:07Z"
   },
   {
+   "id": "175a30e6db",
+   "series": "983f020868",
+   "title": "Matsuda Wintersweet Festival",
+   "start": "2027-01-16",
+   "end": "2027-02-14",
+   "startMinute": 540,
+   "endMinute": 960,
+   "dates": "Jan 16–Feb 14",
+   "time": "9 AM–4 PM",
+   "place": "Minami-Ashigara",
+   "placeLines": "Minami-Ashigara",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "¥500 (at the door)",
+   "free": false,
+   "summary": "Take a stroll through Matsuda's Yadoriki area, surrounded by crowds of people and Wintersweet shrubs.",
+   "url": "https://tokyocheapo.com/events/matsuda-wintersweet-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/12/Matsuda-Wintersweet-Festival-Matsuda-Town-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Minami-Ashigara",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-16",
+    "end": "2027-02-15",
+    "notes": "Hours: 9 AM–4 PM\n\nTake a stroll through Matsuda's Yadoriki area, surrounded by crowds of people and Wintersweet shrubs.\n\nhttps://tokyocheapo.com/events/matsuda-wintersweet-festival/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
    "id": "9ac6c3572e",
    "series": "8488246fd5",
    "title": "Tado Fureai Hall Festival",
@@ -4481,6 +4543,38 @@
    "firstSeen": "2026-12-04T19:48:17Z"
   },
   {
+   "id": "314e0e5381",
+   "series": "0d23ce50f0",
+   "title": "All Together Festival 2027",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Sun, Jan 17",
+   "time": "10 AM–4 PM",
+   "place": "Shibuya",
+   "placeLines": "Shibuya",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Free one-day multicultural festival at Shibuya Stream Hall on January 17, 2027, 10 a.m.–4 p.m.",
+   "url": "https://tokyocheapo.com/events/all-together-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/kv_h-362x193.png",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibuya",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-17T01:00:00Z",
+    "end": "2027-01-17T07:00:00Z",
+    "notes": "Free one-day multicultural festival at Shibuya Stream Hall on January 17, 2027, 10 a.m.–4 p.m.\n\nhttps://tokyocheapo.com/events/all-together-festival/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
    "id": "ff0fc68fd5",
    "series": "a2e068e555",
    "title": "Machi-Vege Market",
@@ -4521,7 +4615,7 @@
    "placeLines": "Kiba",
    "region": "KOTO",
    "category": "COMMUNITY",
-   "cost": "¥1,000 – ¥1,000",
+   "cost": "¥1,100 – ¥1,300",
    "free": false,
    "summary": "Art books and zines from Japan and abroad, now in January at MOT. Art",
    "url": "https://tokyocheapo.com/events/tokyo-art-book-fair/",
@@ -4834,21 +4928,31 @@
    "start": "2027-01-29",
    "end": "2027-01-31",
    "dates": "Jan 29–31",
+   "place": "Shimokitazawa",
+   "placeLines": "Shimokitazawa",
    "region": "SETAGAYA",
    "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Watch out for Tengu on the busy streets of Shimokitazawa!",
+   "description": "Watch out for Tengu on the busy streets of Shimokitazawa! Have your soybeans handy for when you see them, and keep your eyes peeled while enjoying the food stalls and festival.",
    "url": "https://www.gotokyo.org/en/spot/ev120/index.html",
    "image": "https://www.gotokyo.org/en/spot/ev120/images/ev120_gd10157_main_450.webp",
    "imageCredit": "GO TOKYO",
    "sources": [
-    "GO TOKYO"
+    "GO TOKYO",
+    "Tokyo Cheapo"
    ],
+   "map": "Shimokitazawa",
    "calendar": {
     "allDay": true,
     "start": "2027-01-29",
     "end": "2027-02-01",
-    "notes": "https://www.gotokyo.org/en/spot/ev120/index.html"
+    "notes": "Watch out for Tengu on the busy streets of Shimokitazawa!\n\nhttps://www.gotokyo.org/en/spot/ev120/index.html"
    },
-   "firstSeen": "2026-12-15T08:47:18Z"
+   "firstSeen": "2026-12-15T08:47:18Z",
+   "revision": 1,
+   "changed": "2026-12-16T05:06:22Z"
   },
   {
    "id": "047e5e2c0e",
@@ -5459,6 +5563,35 @@
    "changed": "2026-12-08T22:29:07Z"
   },
   {
+   "id": "d9483924b2",
+   "series": "1837344bf9",
+   "title": "Japan Brewers’ Cup 2027",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "dates": "Feb 12–14",
+   "place": "Bashamichi",
+   "placeLines": "Bashamichi",
+   "region": "FARTHER",
+   "category": "FOOD",
+   "cost": "¥800 – ¥1,500",
+   "free": false,
+   "summary": "The Japan Brewers' Cup is a craft beer festival and contest.",
+   "url": "https://tokyocheapo.com/events/japan-brewers-cup/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/05/craft-beer-scissors-glass_gdl-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Bashamichi",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-12",
+    "end": "2027-02-15",
+    "notes": "The Japan Brewers' Cup is a craft beer festival and contest.\n\nhttps://tokyocheapo.com/events/japan-brewers-cup/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
    "id": "eaf4503353",
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
@@ -5582,6 +5715,38 @@
    "firstSeen": "2026-11-20T19:10:23Z"
   },
   {
+   "id": "143f6396cc",
+   "series": "f5b5026b1b",
+   "title": "Tokunoshima Tourism & Products Fair",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Sun, Feb 14",
+   "time": "10 AM–4 PM",
+   "place": "Harajuku",
+   "placeLines": "Harajuku",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Experience Tokunoshima-an island in Kagoshima Prefecture- without leaving Tokyo.",
+   "url": "https://tokyocheapo.com/events/tokunoshima/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2017/01/tokunoshima-iStock-934431450-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Harajuku",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-14T01:00:00Z",
+    "end": "2027-02-14T07:00:00Z",
+    "notes": "Experience Tokunoshima-an island in Kagoshima Prefecture- without leaving Tokyo.\n\nhttps://tokyocheapo.com/events/tokunoshima/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
    "id": "a68a87d9e0",
    "series": "d3b0472641",
    "title": "Tokyo Romantic Flea Market",
@@ -5614,6 +5779,38 @@
    "firstSeen": "2026-11-25T20:32:05Z"
   },
   {
+   "id": "7d6cf879b4",
+   "series": "139ecadbeb",
+   "title": "Konosu Surprise Hinamatsuri",
+   "start": "2027-02-17",
+   "end": "2027-03-06",
+   "startMinute": 600,
+   "endMinute": 1260,
+   "dates": "Feb 17–Mar 6",
+   "time": "10 AM–9 PM",
+   "place": "Saitama",
+   "placeLines": "Saitama",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "The largest Hinamatsuri pyramid in Japan is erected in Saitama to celebrate Dolls', or Girls', Day.",
+   "url": "https://tokyocheapo.com/events/konosu-surprise-hinamatsuri/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/02/hina-matsuri-dolls-GettyImages-810056776-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Saitama",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-17",
+    "end": "2027-03-07",
+    "notes": "Hours: 10 AM–9 PM\n\nThe largest Hinamatsuri pyramid in Japan is erected in Saitama to celebrate Dolls', or Girls', Day.\n\nhttps://tokyocheapo.com/events/konosu-surprise-hinamatsuri/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
    "id": "63e950a181",
    "series": "9c3cc05445",
    "title": "Nakaikebukuro Park Flea Market",
@@ -5644,6 +5841,94 @@
     "notes": "Visitors can browse various flea market stalls, handmade goods, and workshops at the park.\n\nhttps://www.city.toshima.lg.jp/150/2612091215.html"
    },
    "firstSeen": "2026-12-11T04:30:49Z"
+  },
+  {
+   "id": "f78875859f",
+   "series": "919da53827",
+   "title": "Kichijoji International Animation Film Festival",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "dates": "Feb 19–21",
+   "place": "Kichijoji",
+   "placeLines": "Kichijoji",
+   "region": "TAMA",
+   "category": "CULTURAL",
+   "summary": "Launched in 2005 as a local initiative backed by editors, critics and animation historians, the festival has grown alongside the neighborhood.",
+   "url": "https://tokyocheapo.com/events/kichijoji-international-animation-film-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/05/GettyImages-151512174-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Kichijoji",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-19",
+    "end": "2027-02-22",
+    "notes": "Launched in 2005 as a local initiative backed by editors, critics and animation historians, the festival has grown alongside the neighborhood.\n\nhttps://tokyocheapo.com/events/kichijoji-international-animation-film-festival/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
+   "id": "3c997f57ed",
+   "series": "0afa9bffb6",
+   "title": "Sakana and Japan Festival 2027",
+   "start": "2027-02-19",
+   "end": "2027-02-23",
+   "dates": "Feb 19–23",
+   "place": "Shibuya",
+   "placeLines": "Shibuya",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Load up your plate with seafood at this year's Sakana and Japan Festival.",
+   "url": "https://tokyocheapo.com/events/sakana-and-japan-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/02/sub3-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibuya",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-19",
+    "end": "2027-02-24",
+    "notes": "Load up your plate with seafood at this year's Sakana and Japan Festival.\n\nhttps://tokyocheapo.com/events/sakana-and-japan-festival/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
+   "id": "986b7d8f13",
+   "series": "cf486b2ef8",
+   "title": "Some no Komichi (Fabric-Dyeing Festival)",
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "startMinute": 540,
+   "endMinute": 1020,
+   "dates": "Feb 19–21",
+   "time": "9 AM–5 PM",
+   "place": "Ochiai",
+   "placeLines": "Ochiai",
+   "region": "SHINJUKU",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "“Some no Komichi” is a festival highlighting the art of dyeing and screen printing.",
+   "url": "https://tokyocheapo.com/events/some-no-komichi-fabric-dyeing-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2013/12/Some-no-Kimichi-festival-iStock-yukihipo-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Ochiai",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-19",
+    "end": "2027-02-22",
+    "notes": "Hours: 9 AM–5 PM\n\n“Some no Komichi” is a festival highlighting the art of dyeing and screen printing.\n\nhttps://tokyocheapo.com/events/some-no-komichi-fabric-dyeing-festival/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
   },
   {
    "id": "fde612ce28",
@@ -5694,6 +5979,102 @@
    "firstSeen": "2026-11-27T20:03:50Z",
    "revision": 1,
    "changed": "2026-11-28T19:00:05Z"
+  },
+  {
+   "id": "c792b45ba3",
+   "series": "7e0ee91c21",
+   "title": "Katsuura Big Hinamatsuri",
+   "start": "2027-02-20",
+   "end": "2027-03-03",
+   "startMinute": 540,
+   "endMinute": 1140,
+   "dates": "Feb 20–Mar 3",
+   "time": "9 AM–7 PM",
+   "place": "Katsuura",
+   "placeLines": "Katsuura",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "The Katsuura Big Hina Doll Festival sees around 4,000 traditional Japanese dolls set up around Katsuura City in Chiba.",
+   "url": "https://tokyocheapo.com/events/katsuura-big-hinamatsuri/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/02/hinamatsuri-girls-day-chiba-GettyImages-665800652-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Katsuura",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-20",
+    "end": "2027-03-04",
+    "notes": "Hours: 9 AM–7 PM\n\nThe Katsuura Big Hina Doll Festival sees around 4,000 traditional Japanese dolls set up around Katsuura City in Chiba.\n\nhttps://tokyocheapo.com/events/katsuura-big-hinamatsuri/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
+   "id": "b65b26dddf",
+   "series": "3f75803b8e",
+   "title": "Iwatsuki Hina Doll Festival",
+   "start": "2027-02-20",
+   "end": "2027-03-07",
+   "startMinute": 600,
+   "endMinute": 1020,
+   "dates": "Feb 20–Mar 7",
+   "time": "10 AM–5 PM",
+   "place": "Saitama City",
+   "placeLines": "Saitama City",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "A unique festival to celebrate Hina Matsuri, from a town known for its Hina dolls.",
+   "url": "https://tokyocheapo.com/events/iwatsuki-hina-doll-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/01/16ac74e931da-3%E6%9C%88%E4%B8%8A%E5%B7%B3%E3%81%AE%E7%AF%80%E5%8F%A5-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Saitama City",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-20",
+    "end": "2027-03-08",
+    "notes": "Hours: 10 AM–5 PM\n\nA unique festival to celebrate Hina Matsuri, from a town known for its Hina dolls.\n\nhttps://tokyocheapo.com/events/iwatsuki-hina-doll-festival/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
+   "id": "ce6d960b0b",
+   "series": "d810c44793",
+   "title": "Chichibu Whisky Festival",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "startMinute": 660,
+   "endMinute": 1020,
+   "dates": "Sun, Feb 21",
+   "time": "11 AM–5 PM",
+   "place": "Chichibu",
+   "placeLines": "Chichibu",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "¥6,000 (advance sales)",
+   "free": false,
+   "summary": "Explore the world of whisky at this enormous festival.",
+   "url": "https://tokyocheapo.com/events/chichibu-whisky-festival/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2016/08/DSC02166-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Chichibu",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-21T02:00:00Z",
+    "end": "2027-02-21T08:00:00Z",
+    "notes": "Explore the world of whisky at this enormous festival.\n\nhttps://tokyocheapo.com/events/chichibu-whisky-festival/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
   },
   {
    "id": "44f0aa0587",
@@ -5936,6 +6317,39 @@
    "firstSeen": "2026-12-12T04:20:31Z",
    "revision": 1,
    "changed": "2026-12-13T03:02:34Z"
+  },
+  {
+   "id": "5efd37e64c",
+   "series": "52dc862dd8",
+   "title": "Farmers and Kids Festa 2027",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Mar 6–7",
+   "time": "10 AM–4 PM",
+   "place": "Shibuya",
+   "placeLines": "Shibuya",
+   "region": "SHIBUYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "kids": true,
+   "summary": "At this event farmers teach kids about where their food comes from.",
+   "url": "https://tokyocheapo.com/events/farmers-kids-festa/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2014/08/harvest-japan-GettyImages-964435518-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibuya",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-06",
+    "end": "2027-03-08",
+    "notes": "Hours: 10 AM–4 PM\n\nAt this event farmers teach kids about where their food comes from.\n\nhttps://tokyocheapo.com/events/farmers-kids-festa/"
+   },
+   "firstSeen": "2026-12-16T05:06:22Z"
   },
   {
    "id": "120883b190",

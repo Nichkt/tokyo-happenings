@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:46785c0bc5-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART:20270110T020000Z
+DTEND:20270110T080000Z
+SUMMARY:Kamimizo (Mizono) Daruma Market
+LOCATION:Sagamihara
+DESCRIPTION:This is a friendly neighborhood festival with a fiery twist.\n\
+ nhttps://tokyocheapo.com/events/kamimizo-mizono-daruma-market/
+URL:https://tokyocheapo.com/events/kamimizo-mizono-daruma-market/
+END:VEVENT
+END:VCALENDAR

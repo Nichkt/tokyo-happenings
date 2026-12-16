@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d9483924b2-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:Japan Brewers’ Cup 2027
+LOCATION:Bashamichi
+DESCRIPTION:The Japan Brewers' Cup is a craft beer festival and contest.\n\
+ nhttps://tokyocheapo.com/events/japan-brewers-cup/
+URL:https://tokyocheapo.com/events/japan-brewers-cup/
+END:VEVENT
+END:VCALENDAR

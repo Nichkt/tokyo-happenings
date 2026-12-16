@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c997f57ed-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:Sakana and Japan Festival 2027
+LOCATION:Shibuya
+DESCRIPTION:Load up your plate with seafood at this year's Sakana and Japan
+  Festival.\n\nhttps://tokyocheapo.com/events/sakana-and-japan-festival/
+URL:https://tokyocheapo.com/events/sakana-and-japan-festival/
+END:VEVENT
+END:VCALENDAR

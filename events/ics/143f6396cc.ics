@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:143f6396cc-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART:20270214T010000Z
+DTEND:20270214T070000Z
+SUMMARY:Tokunoshima Tourism & Products Fair
+LOCATION:Harajuku
+DESCRIPTION:Experience Tokunoshima-an island in Kagoshima Prefecture- witho
+ ut leaving Tokyo.\n\nhttps://tokyocheapo.com/events/tokunoshima/
+URL:https://tokyocheapo.com/events/tokunoshima/
+END:VEVENT
+END:VCALENDAR

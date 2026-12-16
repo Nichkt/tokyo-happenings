@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c792b45ba3-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T050622Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:Katsuura Big Hinamatsuri
+LOCATION:Katsuura
+DESCRIPTION:Hours: 9 AM–7 PM\n\nThe Katsuura Big Hina Doll Festival sees 
+ around 4\,000 traditional Japanese dolls set up around Katsuura City in Ch
+ iba.\n\nhttps://tokyocheapo.com/events/katsuura-big-hinamatsuri/
+URL:https://tokyocheapo.com/events/katsuura-big-hinamatsuri/
+END:VEVENT
+END:VCALENDAR
