@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48ce77e364-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261216T202126Z
+SEQUENCE:0
+DTSTART:20270102T003000Z
+DTEND:20270102T051000Z
+SUMMARY:Imperial Palace New Year Greeting
+LOCATION:Chiyoda
+DESCRIPTION:On January 2\, the Emperor and Empress step out onto a palace b
+ alcony to wish the public a happy new year.\n\nhttps://tokyocheapo.com/eve
+ nts/imperial-palace-new-year-greeting/
+URL:https://tokyocheapo.com/events/imperial-palace-new-year-greeting/
+END:VEVENT
+END:VCALENDAR

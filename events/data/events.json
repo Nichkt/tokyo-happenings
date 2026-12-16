@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-16T05:06:22Z",
+ "generatedAt": "2026-12-16T20:21:26Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-16",
- "until": "2027-03-10",
+ "from": "2026-12-17",
+ "until": "2027-03-11",
  "regions": [
   {
    "id": "ADACHI",
@@ -227,7 +227,7 @@
   },
   {
    "name": "Setagaya City events",
-   "events": 4
+   "events": 3
   },
   {
    "name": "Suginami City events",
@@ -239,7 +239,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 120
+   "events": 121
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -1561,48 +1561,12 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
-   "id": "dbd7b88114",
-   "series": "36250be7de",
-   "title": "Boro-ichi Hometown Products Exhibition",
-   "start": "2026-12-15",
-   "end": "2026-12-16",
-   "startMinute": 540,
-   "endMinute": 1200,
-   "dates": "Dec 15–16",
-   "time": "9 AM–8 PM",
-   "place": "Setagaya Shinkin Bank Head Office Parking Lot",
-   "placeLines": "Setagaya Shinkin Bank Head Office Parking Lot\n1-23-3 Setagaya, Setagaya",
-   "region": "SETAGAYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "watch": true,
-   "summary": "Regional partner municipalities sell local specialty products during the Boro-ichi market.",
-   "url": "https://www.city.setagaya.lg.jp/02072/20607.html",
-   "image": "https://www.city.setagaya.lg.jp/images/20607/boroichi_kusudama.jpg",
-   "imageCredit": "Setagaya City events",
-   "sources": [
-    "Setagaya City events"
-   ],
-   "map": "Setagaya Shinkin Bank Head Office Parking Lot, 1-23-3 Setagaya, Setagaya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-15",
-    "end": "2026-12-17",
-    "notes": "Hours: 9 AM–8 PM\n\nRegional partner municipalities sell local specialty products during the Boro-ichi market.\n\nhttps://www.city.setagaya.lg.jp/02072/20607.html"
-   },
-   "firstSeen": "2026-11-05T18:51:23Z"
-  },
-  {
    "id": "1a22c7a234",
    "series": "92acb9e759",
    "title": "Setagaya Boro-ichi (Flea Market)",
    "start": "2026-12-15",
    "end": "2027-01-16",
-   "startMinute": 540,
-   "endMinute": 1200,
    "dates": "Dec 15–Jan 16",
-   "time": "9 AM–8 PM",
    "place": "Setagaya",
    "placeLines": "Setagaya",
    "region": "SETAGAYA",
@@ -1623,11 +1587,11 @@
     "allDay": true,
     "start": "2026-12-15",
     "end": "2027-01-17",
-    "notes": "Hours: 9 AM–8 PM\n\nCheck out this flea market with more than 700 vendors.\n\nhttps://www.gotokyo.org/en/spot/ev114/index.html"
+    "notes": "Check out this flea market with more than 700 vendors.\n\nhttps://www.gotokyo.org/en/spot/ev114/index.html"
    },
    "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
+   "revision": 2,
+   "changed": "2026-12-16T20:21:26Z"
   },
   {
    "id": "282a9ffeb1",
@@ -3579,6 +3543,39 @@
    "firstSeen": "2026-12-08T22:29:07Z"
   },
   {
+   "id": "48ce77e364",
+   "series": "ced9a051d5",
+   "title": "Imperial Palace New Year Greeting",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "startMinute": 570,
+   "endMinute": 850,
+   "dates": "Sat, Jan 2",
+   "time": "9:30 AM–2:10 PM",
+   "place": "Chiyoda",
+   "placeLines": "Chiyoda",
+   "region": "CHIYODA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "On January 2, the Emperor and Empress step out onto a palace balcony to wish the public a happy new year.",
+   "description": "On January 2, the Emperor and Empress step out onto a palace balcony to wish the public a happy new year. It’s one of just two days a year when they greet crowds this way — the other ...",
+   "url": "https://tokyocheapo.com/events/imperial-palace-new-year-greeting/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/12/imperial-palace-moat-bridge_gdl-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Chiyoda",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-02T00:30:00Z",
+    "end": "2027-01-02T05:10:00Z",
+    "notes": "On January 2, the Emperor and Empress step out onto a palace balcony to wish the public a happy new year.\n\nhttps://tokyocheapo.com/events/imperial-palace-new-year-greeting/"
+   },
+   "firstSeen": "2026-12-16T20:21:26Z"
+  },
+  {
    "id": "ff4f9b19ca",
    "series": "727abd7872",
    "title": "Tokyo Midtown New Year",
@@ -4650,7 +4647,7 @@
    "free": true,
    "summary": "Play, learn, and connect.",
    "url": "https://tokyocheapo.com/events/tokyo-esports-festa/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/12/main-362x193.jpg",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/tokyo-esports-festa-2027-key-visual-362x193.jpg",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
     "Tokyo Cheapo"
