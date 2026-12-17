@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-16T20:21:26Z",
+ "generatedAt": "2026-12-17T17:15:54Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-17",
- "until": "2027-03-11",
+ "from": "2026-12-18",
+ "until": "2027-03-12",
  "regions": [
   {
    "id": "ADACHI",
@@ -198,6 +198,10 @@
    "events": 1
   },
   {
+   "name": "Edogawa City events",
+   "events": 1
+  },
+  {
    "name": "GO TOKYO",
    "events": 18
   },
@@ -239,7 +243,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 121
+   "events": 123
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -4315,21 +4319,30 @@
    "start": "2027-01-15",
    "end": "2027-01-17",
    "dates": "Jan 15–17",
+   "place": "Akihabara",
+   "placeLines": "Akihabara",
    "region": "CHIYODA",
    "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Daikoku Matsuri is a traditional festival sure to get your year off to a good start.",
    "url": "https://www.gotokyo.org/en/spot/ev180/index.html",
    "image": "https://www.gotokyo.org/en/spot/ev180/images/ev180_gd10035_main_450.webp",
    "imageCredit": "GO TOKYO",
    "sources": [
-    "GO TOKYO"
+    "GO TOKYO",
+    "Tokyo Cheapo"
    ],
+   "map": "Akihabara",
    "calendar": {
     "allDay": true,
     "start": "2027-01-15",
     "end": "2027-01-18",
-    "notes": "https://www.gotokyo.org/en/spot/ev180/index.html"
+    "notes": "Daikoku Matsuri is a traditional festival sure to get your year off to a good start.\n\nhttps://www.gotokyo.org/en/spot/ev180/index.html"
    },
-   "firstSeen": "2026-12-15T08:47:18Z"
+   "firstSeen": "2026-12-15T08:47:18Z",
+   "revision": 1,
+   "changed": "2026-12-17T17:15:54Z"
   },
   {
    "id": "e9788c256e",
@@ -4600,6 +4613,38 @@
     "notes": "Certified local farmers sell freshly harvested vegetables directly to consumers.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/machibejiiti.html"
    },
    "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "be589ddd64",
+   "series": "0f7581a33e",
+   "title": "Go Global Hub #3: Market Validation",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "startMinute": 1080,
+   "endMinute": 1290,
+   "dates": "Wed, Jan 20",
+   "time": "6–9:30 PM",
+   "place": "Shibuya",
+   "placeLines": "Shibuya",
+   "region": "SHIBUYA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Free pitch-and-feedback evening in Shibuya where founders test their business ideas on an international crowd.",
+   "url": "https://tokyocheapo.com/events/go-global-hub-3-market-validation/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/09/go-global-hub-2026-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibuya",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-20T09:00:00Z",
+    "end": "2027-01-20T12:30:00Z",
+    "notes": "Free pitch-and-feedback evening in Shibuya where founders test their business ideas on an international crowd.\n\nhttps://tokyocheapo.com/events/go-global-hub-3-market-validation/"
+   },
+   "firstSeen": "2026-12-17T17:15:54Z"
   },
   {
    "id": "d25b022ce8",
@@ -5123,6 +5168,38 @@
     "notes": "Enjoy food sales, product displays, and tourism exhibits from local shops and partner cities.\n\nhttps://www.city.toshima.lg.jp/123/machizukuri/sangyo/shotengai/ibento/2312130910.html"
    },
    "firstSeen": "2026-11-17T19:56:05Z"
+  },
+  {
+   "id": "e0d84f0040",
+   "series": "ce433165df",
+   "title": "Sumo Festival at Shinkawa Sakura-kan",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sun, Jan 31",
+   "time": "10 AM–3 PM",
+   "place": "Shinkawa Sakura-kan, Edogawa",
+   "placeLines": "Shinkawa Sakura-kan, Edogawa\n7-15-12 Funabori, Edogawa",
+   "region": "EDOGAWA",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy sumo wrestling performances, demonstrations, and chankonabe stew with stable masters and wrestlers.",
+   "url": "https://www.city.edogawa.tokyo.jp/event/27sumo.html",
+   "image": "https://www.city.edogawa.tokyo.jp/images/76012/1.jpg",
+   "imageCredit": "Edogawa City events",
+   "sources": [
+    "Edogawa City events"
+   ],
+   "map": "Shinkawa Sakura-kan, 7-15-12 Funabori, Edogawa",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-31T01:00:00Z",
+    "end": "2027-01-31T06:00:00Z",
+    "notes": "Enjoy sumo wrestling performances, demonstrations, and chankonabe stew with stable masters and wrestlers.\n\nhttps://www.city.edogawa.tokyo.jp/event/27sumo.html"
+   },
+   "firstSeen": "2026-12-17T17:15:54Z"
   },
   {
    "id": "8ad58ecd7a",

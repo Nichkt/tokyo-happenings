@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:be589ddd64-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261217T171554Z
+SEQUENCE:0
+DTSTART:20270120T090000Z
+DTEND:20270120T123000Z
+SUMMARY:Go Global Hub #3: Market Validation
+LOCATION:Shibuya
+DESCRIPTION:Free pitch-and-feedback evening in Shibuya where founders test 
+ their business ideas on an international crowd.\n\nhttps://tokyocheapo.com
+ /events/go-global-hub-3-market-validation/
+URL:https://tokyocheapo.com/events/go-global-hub-3-market-validation/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0d84f0040-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261217T171554Z
+SEQUENCE:0
+DTSTART:20270131T010000Z
+DTEND:20270131T060000Z
+SUMMARY:Sumo Festival at Shinkawa Sakura-kan
+LOCATION:Shinkawa Sakura-kan\, 7-15-12 Funabori\, Edogawa
+DESCRIPTION:Enjoy sumo wrestling performances\, demonstrations\, and chanko
+ nabe stew with stable masters and wrestlers.\n\nhttps://www.city.edogawa.t
+ okyo.jp/event/27sumo.html
+URL:https://www.city.edogawa.tokyo.jp/event/27sumo.html
+END:VEVENT
+END:VCALENDAR
