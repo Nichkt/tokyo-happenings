@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:52b33cecbd-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261218T165114Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Sylvanian Families Winter Market Shining Holiday Wishes
+LOCATION:Azabudai Hills Gallery Space (Garden Plaza A)\, Azabudai Hills Gar
+ den Plaza A\, Tokyo
+DESCRIPTION:Hours: 11 AM–7 PM\n\nAzabudai Hills will host a pop-up winter
+  market featuring Sylvanian Families with photo spots\, original goods and
+  a limited-time cafe menu.\n\nhttps://www.tokyoweekender.com/event/sylvani
+ an-families-winter-market-shining-holiday-wishes/
+URL:https://www.tokyoweekender.com/event/sylvanian-families-winter-market-s
+ hining-holiday-wishes/
+END:VEVENT
+END:VCALENDAR

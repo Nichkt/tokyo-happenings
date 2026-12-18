@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a8b4e6ef73-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261218T165114Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270108
+TRANSP:TRANSPARENT
+SUMMARY:Grand Nikko Tokyo Bay Maihama Countdown & New Year 2026-2027
+LOCATION:Grand Nikko Tokyo Bay Maihama
+DESCRIPTION:Grand Nikko Tokyo Bay Maihama will ring in the new year with a 
+ variety of special events including a live performances and a countdown.\n
+ \nhttps://www.tokyoweekender.com/event/grand-nikko-tokyo-bay-maihama-count
+ down-new-year-2026-2027/
+URL:https://www.tokyoweekender.com/event/grand-nikko-tokyo-bay-maihama-coun
+ tdown-new-year-2026-2027/
+END:VEVENT
+END:VCALENDAR

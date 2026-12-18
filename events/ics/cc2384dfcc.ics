@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cc2384dfcc-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261218T165114Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:Arakawa Kirakira Parade
+LOCATION:Arakawa Yuen\, 6-35-11 Nishiogu\, Arakawa
+DESCRIPTION:Hours: 5–5:30 PM\n\nIlluminated electric bicycles ride throug
+ h the park to music.\n\nhttps://www.city.arakawa.tokyo.jp/a038/eventkarend
+ a-/parade3.html
+URL:https://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade3.html
+END:VEVENT
+END:VCALENDAR

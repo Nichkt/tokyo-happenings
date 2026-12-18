@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:078aeb0de7-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261218T165114Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Tokyo Dome City New Year
+LOCATION:Suidobashi
+DESCRIPTION:Hours: 11 AM–6 PM\n\nOutdoor kotatsu\, lion dances\, sumo\, a
+ nd lucky bags over the first four days of the year.\n\nhttps://tokyocheapo
+ .com/events/tokyo-dome-city-new-year/
+URL:https://tokyocheapo.com/events/tokyo-dome-city-new-year/
+END:VEVENT
+END:VCALENDAR

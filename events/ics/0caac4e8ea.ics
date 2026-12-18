@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0caac4e8ea-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261218T165114Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Pop Mart Holiday Pop Up: Wishes Come True
+LOCATION:Hills Café/Space\, Hills Cafe / Space\, Tokyo
+DESCRIPTION:Hours: 11 AM–9 PM\n\nPop Mart\, the brand known for popular c
+ haracters like Labubu and Molly\, will host a festive pop-up event with a 
+ wish-granting post office.\n\nhttps://www.tokyoweekender.com/event/pop-mar
+ t-holiday-pop-up-wishes-come-true/
+URL:https://www.tokyoweekender.com/event/pop-mart-holiday-pop-up-wishes-com
+ e-true/
+END:VEVENT
+END:VCALENDAR

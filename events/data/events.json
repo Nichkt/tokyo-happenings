@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-17T17:15:54Z",
+ "generatedAt": "2026-12-18T16:51:14Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-18",
- "until": "2027-03-12",
+ "from": "2026-12-19",
+ "until": "2027-03-13",
  "regions": [
   {
    "id": "ADACHI",
@@ -187,7 +187,7 @@
  "sources": [
   {
    "name": "Arakawa City events",
-   "events": 5
+   "events": 6
   },
   {
    "name": "asakusajinja.jp",
@@ -243,7 +243,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 123
+   "events": 124
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -251,7 +251,7 @@
   },
   {
    "name": "Tokyo Weekender",
-   "events": 24
+   "events": 28
   },
   {
    "name": "Toshima City events",
@@ -1336,6 +1336,39 @@
    "changed": "2026-11-17T19:56:05Z"
   },
   {
+   "id": "52b33cecbd",
+   "series": "51fe8c50b6",
+   "title": "Sylvanian Families Winter Market Shining Holiday Wishes",
+   "start": "2026-12-05",
+   "end": "2026-12-27",
+   "startMinute": 660,
+   "endMinute": 1140,
+   "dates": "Dec 5–27",
+   "time": "11 AM–7 PM",
+   "place": "Azabudai Hills Gallery Space (Garden Plaza A)",
+   "placeLines": "Azabudai Hills Gallery Space (Garden Plaza A)\nAzabudai Hills Garden Plaza A",
+   "region": "MINATO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Azabudai Hills will host a pop-up winter market featuring Sylvanian Families with photo spots, original goods and a limited-time cafe menu.",
+   "description": "Azabudai Hills will host a pop-up winter market featuring Sylvanian Families with photo spots, original goods and a limited-time cafe menu. Azabudai Hills Gallery Cafe: 10:00 a.m. to 8:00 p.m. (last order for drinks at 7:30 p.m.)",
+   "url": "https://www.tokyoweekender.com/event/sylvanian-families-winter-market-shining-holiday-wishes/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/20261205_0472_pic_01.jpg",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Azabudai Hills Gallery Space (Garden Plaza A), Azabudai Hills Garden Plaza A, Tokyo",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-05",
+    "end": "2026-12-28",
+    "notes": "Hours: 11 AM–7 PM\n\nAzabudai Hills will host a pop-up winter market featuring Sylvanian Families with photo spots, original goods and a limited-time cafe menu.\n\nhttps://www.tokyoweekender.com/event/sylvanian-families-winter-market-shining-holiday-wishes/"
+   },
+   "firstSeen": "2026-12-18T16:51:14Z"
+  },
+  {
    "id": "0b6207784f",
    "series": "dc9064c630",
    "title": "Hanayashiki Christmas",
@@ -1632,6 +1665,39 @@
    "changed": "2026-11-24T21:23:02Z"
   },
   {
+   "id": "0caac4e8ea",
+   "series": "6be444d363",
+   "title": "Pop Mart Holiday Pop Up: Wishes Come True",
+   "start": "2026-12-16",
+   "end": "2026-12-25",
+   "startMinute": 660,
+   "endMinute": 1260,
+   "dates": "Dec 16–25",
+   "time": "11 AM–9 PM",
+   "place": "Hills Café/Space",
+   "placeLines": "Hills Café/Space\nHills Cafe / Space",
+   "region": "MINATO",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Pop Mart, the brand known for popular characters like Labubu and Molly, will host a festive pop-up event with a wish-granting post office.",
+   "description": "Pop Mart, the brand known for popular characters like Labubu and Molly, will host a festive pop-up event with a wish-granting post office. Twinkle Twinkle tree (December 7-December 25)lighting hours: 5:00 p.m. - 10:00 p.m.",
+   "url": "https://www.tokyoweekender.com/event/pop-mart-holiday-pop-up-wishes-come-true/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/main-2.jpg",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Hills Café/Space, Hills Cafe / Space, Tokyo",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-16",
+    "end": "2026-12-26",
+    "notes": "Hours: 11 AM–9 PM\n\nPop Mart, the brand known for popular characters like Labubu and Molly, will host a festive pop-up event with a wish-granting post office.\n\nhttps://www.tokyoweekender.com/event/pop-mart-holiday-pop-up-wishes-come-true/"
+   },
+   "firstSeen": "2026-12-18T16:51:14Z"
+  },
+  {
    "id": "f2085eecef",
    "series": "f59d80760f",
    "title": "Omohara Christmas Illuminations",
@@ -1863,42 +1929,6 @@
     "notes": "Taste fresh seafood and specialties from the Sanriku region.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
    },
    "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "05b6fa5d2b",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "startMinute": 525,
-   "endMinute": 855,
-   "dates": "Dec 19–20",
-   "time": "8:45 AM–2:15 PM",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-19",
-    "end": "2026-12-21",
-    "notes": "Hours: 8:45 AM–2:15 PM\n\nOne of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "ff717311c8",
@@ -2260,6 +2290,39 @@
     "notes": "Hours: 5–5:30 PM\n\nIlluminated electric bicycles parade through the glowing park grounds playing music.\n\nhttps://www.city.arakawa.tokyo.jp/a038/eventkarenda-/26paraede12.html"
    },
    "firstSeen": "2026-11-04T21:05:06Z"
+  },
+  {
+   "id": "05b6fa5d2b",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "dates": "Sun, Dec 20",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
+   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
+   "url": "https://trx.jp/en/schejule",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Recycle Movement flea markets",
+    "Tokyo Cheapo"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-20",
+    "end": "2026-12-21",
+    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-11-04T21:05:06Z",
+   "revision": 3,
+   "changed": "2026-12-18T16:51:14Z"
   },
   {
    "id": "405af98c4c",
@@ -2744,6 +2807,37 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
+   "id": "a792825901",
+   "series": "12f4cda3b7",
+   "title": "Idol Xmas Fes 2026",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "startMinute": 855,
+   "dates": "Thu, Dec 24",
+   "time": "2:15 PM",
+   "place": "Yokohama Arena",
+   "placeLines": "Yokohama Arena",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "¥6000",
+   "free": false,
+   "summary": "Idol Xmas Fes is an indoor idol music festival gathering various popular groups for a Christmas spectacle with charity initiatives.",
+   "url": "https://www.tokyoweekender.com/event/idol-xmas-fes-2026/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/6d126c02167084c8ed574db79834eb0f.png",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Yokohama Arena, Tokyo",
+   "calendar": {
+    "allDay": false,
+    "start": "2026-12-24T05:15:00Z",
+    "end": "2026-12-24T06:15:00Z",
+    "notes": "Idol Xmas Fes is an indoor idol music festival gathering various popular groups for a Christmas spectacle with charity initiatives.\n\nhttps://www.tokyoweekender.com/event/idol-xmas-fes-2026/"
+   },
+   "firstSeen": "2026-12-18T16:51:14Z"
+  },
+  {
    "id": "5e3cd04b5f",
    "series": "7e4ba8ae94",
    "title": "Countdown Japan 26/27",
@@ -2988,6 +3082,36 @@
     "notes": "A neighborhood festival featuring a lottery, bingo, quiz rallies, and treats for children.\n\nhttps://www.city.meguro.tokyo.jp/sangyoukeizai/event/2026syoutengaiwinterevent.html"
    },
    "firstSeen": "2026-11-04T21:05:06Z"
+  },
+  {
+   "id": "a8b4e6ef73",
+   "series": "6440f40e4b",
+   "title": "Grand Nikko Tokyo Bay Maihama Countdown & New Year 2026-2027",
+   "start": "2026-12-28",
+   "end": "2027-01-07",
+   "dates": "Dec 28–Jan 7",
+   "place": "Grand Nikko Tokyo Bay Maihama",
+   "placeLines": "Grand Nikko Tokyo Bay Maihama",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Grand Nikko Tokyo Bay Maihama will ring in the new year with a variety of special events including a live performances and a countdown.",
+   "description": "Grand Nikko Tokyo Bay Maihama will ring in the new year with a variety of special events including a live performances and a countdown. Some activities require a fee",
+   "url": "https://www.tokyoweekender.com/event/grand-nikko-tokyo-bay-maihama-countdown-new-year-2026-2027/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/sub1-1.jpg",
+   "imageCredit": "Tokyo Weekender",
+   "sources": [
+    "Tokyo Weekender"
+   ],
+   "map": "Grand Nikko Tokyo Bay Maihama",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-28",
+    "end": "2027-01-08",
+    "notes": "Grand Nikko Tokyo Bay Maihama will ring in the new year with a variety of special events including a live performances and a countdown.\n\nhttps://www.tokyoweekender.com/event/grand-nikko-tokyo-bay-maihama-countdown-new-year-2026-2027/"
+   },
+   "firstSeen": "2026-12-18T16:51:14Z"
   },
   {
    "id": "b4e6fc46c8",
@@ -3454,6 +3578,38 @@
     "notes": "Hours: 9 AM–5:30 PM\n\nRing in the New Year with the traditional Japanese tradition of hatsumode.\n\nhttps://tokyocheapo.com/events/hatsumode-ryusenji-temple/"
    },
    "firstSeen": "2026-12-15T08:47:18Z"
+  },
+  {
+   "id": "078aeb0de7",
+   "series": "9e66a2f9b8",
+   "title": "Tokyo Dome City New Year",
+   "start": "2027-01-01",
+   "end": "2027-01-04",
+   "startMinute": 660,
+   "endMinute": 1080,
+   "dates": "Jan 1–4",
+   "time": "11 AM–6 PM",
+   "place": "Suidobashi",
+   "placeLines": "Suidobashi",
+   "region": "BUNKYO",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Outdoor kotatsu, lion dances, sumo, and lucky bags over the first four days of the year.",
+   "url": "https://tokyocheapo.com/events/tokyo-dome-city-new-year/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/tokyo-dome-city-new-year-kotatsu-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Suidobashi",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-01",
+    "end": "2027-01-05",
+    "notes": "Hours: 11 AM–6 PM\n\nOutdoor kotatsu, lion dances, sumo, and lucky bags over the first four days of the year.\n\nhttps://tokyocheapo.com/events/tokyo-dome-city-new-year/"
+   },
+   "firstSeen": "2026-12-18T16:51:14Z"
   },
   {
    "id": "96816007d1",
@@ -6424,6 +6580,38 @@
     "notes": "Hours: 10 AM–4 PM\n\nAt this event farmers teach kids about where their food comes from.\n\nhttps://tokyocheapo.com/events/farmers-kids-festa/"
    },
    "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
+   "id": "cc2384dfcc",
+   "series": "a5e52b2aa6",
+   "title": "Arakawa Kirakira Parade",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "startMinute": 1020,
+   "endMinute": 1050,
+   "dates": "Mar 13–14",
+   "time": "5–5:30 PM",
+   "place": "Arakawa Yuen",
+   "placeLines": "Arakawa Yuen\n6-35-11 Nishiogu, Arakawa",
+   "region": "ARAKAWA",
+   "category": "SEASONAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Illuminated electric bicycles ride through the park to music.",
+   "url": "https://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade3.html",
+   "image": "https://www.city.arakawa.tokyo.jp/images/40384/parado.jpg",
+   "imageCredit": "Arakawa City events",
+   "sources": [
+    "Arakawa City events"
+   ],
+   "map": "Arakawa Yuen, 6-35-11 Nishiogu, Arakawa",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-13",
+    "end": "2027-03-15",
+    "notes": "Hours: 5–5:30 PM\n\nIlluminated electric bicycles ride through the park to music.\n\nhttps://www.city.arakawa.tokyo.jp/a038/eventkarenda-/parade3.html"
+   },
+   "firstSeen": "2026-12-18T16:51:14Z"
   },
   {
    "id": "120883b190",
