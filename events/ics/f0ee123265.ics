@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0ee123265-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261219T155753Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Ohi Racecourse Flea Market
+LOCATION:Oimachi
+DESCRIPTION:Hours: 8:45 AM–2:15 PM\n\nOne of the biggest flea markets in 
+ Tokyo\, there's almost nothing you won't be able to find amongst the rows 
+ of stalls and tarps.\n\nhttps://tokyocheapo.com/events/ohi-racecourse-flea
+ -market/
+URL:https://tokyocheapo.com/events/ohi-racecourse-flea-market/
+END:VEVENT
+END:VCALENDAR

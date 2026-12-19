@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:190267a909-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261219T155753Z
+SEQUENCE:0
+DTSTART:20270314T010000Z
+DTEND:20270314T070000Z
+SUMMARY:Tokyo Romantic Flea Market
+LOCATION:Ariake
+DESCRIPTION:Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\n
+ https://tokyocheapo.com/events/tokyo-romantic-flea-market/20270314/
+URL:https://tokyocheapo.com/events/tokyo-romantic-flea-market/20270314/
+END:VEVENT
+END:VCALENDAR
