@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-20T16:14:41Z",
+ "generatedAt": "2026-12-21T20:20:34Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-21",
- "until": "2027-03-15",
+ "from": "2026-12-22",
+ "until": "2027-03-16",
  "regions": [
   {
    "id": "ADACHI",
@@ -211,7 +211,7 @@
   },
   {
    "name": "Machida City sightseeing events",
-   "events": 4
+   "events": 3
   },
   {
    "name": "Meguro City events",
@@ -1717,70 +1717,6 @@
    "firstSeen": "2026-12-11T04:30:49Z"
   },
   {
-   "id": "686d85f527",
-   "series": "754b245595",
-   "title": "End of Year Festival at Nishiarai Daishi Temple",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "startMinute": 540,
-   "endMinute": 1200,
-   "dates": "Mon, Dec 21",
-   "time": "9 AM–8 PM",
-   "place": "Nishiarai",
-   "placeLines": "Nishiarai",
-   "region": "ADACHI",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Visit Nisharai Daishi Temple's end of year festival to buy lucky charms and festival food.",
-   "url": "https://tokyocheapo.com/events/nishiarai-daishi-temple-end-year-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/05/iStock-1284674643-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Nishiarai",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-21T00:00:00Z",
-    "end": "2026-12-21T11:00:00Z",
-    "notes": "Visit Nisharai Daishi Temple's end of year festival to buy lucky charms and festival food.\n\nhttps://tokyocheapo.com/events/nishiarai-daishi-temple-end-year-festival/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "f9943a44e6",
-   "series": "a2e068e555",
-   "title": "Machi-Vege Market",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "startMinute": 660,
-   "endMinute": 765,
-   "dates": "Mon, Dec 21",
-   "time": "11 AM–12:45 PM",
-   "place": "Machida City Hall Front Entrance",
-   "placeLines": "Machida City Hall Front Entrance\n2-2-22 Morino, Machida",
-   "region": "TAMA",
-   "category": "FARMERS",
-   "cost": "Free",
-   "free": true,
-   "summary": "Certified local farmers sell freshly harvested vegetables directly to consumers.",
-   "url": "https://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/machibejiiti.html",
-   "sources": [
-    "Machida City sightseeing events"
-   ],
-   "map": "Machida City Hall Front Entrance, 2-2-22 Morino, Machida",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-21T02:00:00Z",
-    "end": "2026-12-21T03:45:00Z",
-    "notes": "Certified local farmers sell freshly harvested vegetables directly to consumers.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/machibejiiti.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
    "id": "38de33100b",
    "series": "b716e12024",
    "title": "Winter Solstice Festival",
@@ -1968,32 +1904,6 @@
    "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
-   "id": "fc254e9320",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "dates": "Dec 26–27",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "url": "https://trx.jp/en/schejule",
-   "sources": [
-    "Tokyo Recycle Movement flea markets"
-   ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-26",
-    "end": "2026-12-28",
-    "notes": "https://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 3,
-   "changed": "2026-12-15T08:47:18Z"
-  },
-  {
    "id": "9c36dbca1f",
    "series": "8b533afa96",
    "title": "World Christmas Festival",
@@ -2019,6 +1929,42 @@
     "notes": "Celebrate the holiday season with international food and festive goods from around the world.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
    },
    "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "fc254e9320",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "startMinute": 525,
+   "endMinute": 855,
+   "dates": "Dec 26–27",
+   "time": "8:45 AM–2:15 PM",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
+   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
+   "url": "https://trx.jp/en/schejule",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Recycle Movement flea markets",
+    "Tokyo Cheapo"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-26",
+    "end": "2026-12-28",
+    "notes": "Hours: 8:45 AM–2:15 PM\n\nOne of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-11-04T21:05:06Z",
+   "revision": 4,
+   "changed": "2026-12-21T20:20:34Z"
   },
   {
    "id": "26f70f33a3",
