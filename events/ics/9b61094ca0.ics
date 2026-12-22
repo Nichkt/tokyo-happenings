@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b61094ca0-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261222T180236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:Keio Ekiben Fair 2027
+LOCATION:Shinjuku
+DESCRIPTION:Hours: 10 AM–8 PM\n\nMore than 350 kinds of station bento fro
+ m across Japan\, many cooked fresh on the spot\, on one Shinjuku departmen
+ t store floor.\n\nhttps://tokyocheapo.com/events/keio-ekiben-fair/
+URL:https://tokyocheapo.com/events/keio-ekiben-fair/
+END:VEVENT
+END:VCALENDAR

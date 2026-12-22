@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c53ad5d64-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261222T180236Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T060000Z
+SUMMARY:Kita City Food Education Fair
+LOCATION:Akabane Kaikan\, 1-13-1 Akabaneminami\, Kita
+DESCRIPTION:Enjoy food education booths\, interactive experience corners\, 
+ and local agricultural produce sales.\n\nhttps://www.city.kita.lg.jp/socia
+ lcare-health/health/1008457/1018282/1019011.html
+URL:https://www.city.kita.lg.jp/socialcare-health/health/1008457/1018282/10
+ 19011.html
+END:VEVENT
+END:VCALENDAR

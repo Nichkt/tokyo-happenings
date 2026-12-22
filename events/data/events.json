@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-21T20:20:34Z",
+ "generatedAt": "2026-12-22T18:02:36Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-22",
- "until": "2027-03-16",
+ "from": "2026-12-23",
+ "until": "2027-03-17",
  "regions": [
   {
    "id": "ADACHI",
@@ -207,7 +207,7 @@
   },
   {
    "name": "Kita City events",
-   "events": 2
+   "events": 3
   },
   {
    "name": "Machida City sightseeing events",
@@ -235,7 +235,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 110
+   "events": 111
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -1717,35 +1717,6 @@
    "firstSeen": "2026-12-11T04:30:49Z"
   },
   {
-   "id": "38de33100b",
-   "series": "b716e12024",
-   "title": "Winter Solstice Festival",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "dates": "Tue, Dec 22",
-   "place": "Waseda",
-   "placeLines": "Waseda",
-   "region": "SHINJUKU",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Protect yourself from the cold of winter at the Winter Solstice Festival.",
-   "url": "https://tokyocheapo.com/events/winter-solstice-festival/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2016/10/GettyImages-576722974-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Waseda",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-22",
-    "end": "2026-12-23",
-    "notes": "Protect yourself from the cold of winter at the Winter Solstice Festival.\n\nhttps://tokyocheapo.com/events/winter-solstice-festival/"
-   },
-   "firstSeen": "2026-12-08T00:36:54Z"
-  },
-  {
    "id": "1f68954cd5",
    "series": "44eae663c8",
    "title": "Numabukuro and Minakami Market",
@@ -2872,6 +2843,38 @@
    "firstSeen": "2026-12-15T08:47:18Z"
   },
   {
+   "id": "9b61094ca0",
+   "series": "9ca5d3a78d",
+   "title": "Keio Ekiben Fair 2027",
+   "start": "2027-01-06",
+   "end": "2027-01-24",
+   "startMinute": 600,
+   "endMinute": 1200,
+   "dates": "Jan 6–24",
+   "time": "10 AM–8 PM",
+   "place": "Shinjuku",
+   "placeLines": "Shinjuku",
+   "region": "SHINJUKU",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "More than 350 kinds of station bento from across Japan, many cooked fresh on the spot, on one Shinjuku department store floor.",
+   "url": "https://tokyocheapo.com/events/keio-ekiben-fair/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/03/PXL_20230329_044607457-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shinjuku",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-06",
+    "end": "2027-01-25",
+    "notes": "Hours: 10 AM–8 PM\n\nMore than 350 kinds of station bento from across Japan, many cooked fresh on the spot, on one Shinjuku department store floor.\n\nhttps://tokyocheapo.com/events/keio-ekiben-fair/"
+   },
+   "firstSeen": "2026-12-22T18:02:36Z"
+  },
+  {
    "id": "dacaeb17ec",
    "series": "8058f92cc0",
    "title": "Onono-juku Satoyama Exchange Center Events",
@@ -3026,6 +3029,35 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "64087f18cf",
+   "series": "c8e5c842f4",
+   "title": "Hiroshima Furusato Matsuri 2027",
+   "start": "2027-01-08",
+   "end": "2027-01-11",
+   "dates": "Jan 8–11",
+   "place": "Ueno",
+   "placeLines": "Ueno",
+   "region": "TAITO",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Hiroshima okonomiyaki and oysters in Ueno Park with a 100-label sake tasting on the side.",
+   "url": "https://tokyocheapo.com/events/hiroshima-furusato-matsuri/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2020/04/Festival-Food-Okonomiyaki-iStock-1150729927-JianGang-Wang-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Ueno",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-08",
+    "end": "2027-01-12",
+    "notes": "Hiroshima okonomiyaki and oysters in Ueno Park with a 100-label sake tasting on the side.\n\nhttps://tokyocheapo.com/events/hiroshima-furusato-matsuri/"
+   },
+   "firstSeen": "2026-12-22T18:02:36Z"
   },
   {
    "id": "c8ba35fa7a",
@@ -4019,6 +4051,38 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "3c53ad5d64",
+   "series": "e54b43f0d4",
+   "title": "Kita City Food Education Fair",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "startMinute": 600,
+   "endMinute": 900,
+   "dates": "Sat, Jan 23",
+   "time": "10 AM–3 PM",
+   "place": "Akabane Kaikan, Kita",
+   "placeLines": "Akabane Kaikan, Kita\n1-13-1 Akabaneminami, Kita",
+   "region": "KITA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy food education booths, interactive experience corners, and local agricultural produce sales.",
+   "url": "https://www.city.kita.lg.jp/socialcare-health/health/1008457/1018282/1019011.html",
+   "image": "https://www.city.kita.lg.jp/_res/projects/default_project/_page_/001/019/011/chirasi.jpg",
+   "imageCredit": "Kita City events",
+   "sources": [
+    "Kita City events"
+   ],
+   "map": "Akabane Kaikan, 1-13-1 Akabaneminami, Kita",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-23T01:00:00Z",
+    "end": "2027-01-23T06:00:00Z",
+    "notes": "Enjoy food education booths, interactive experience corners, and local agricultural produce sales.\n\nhttps://www.city.kita.lg.jp/socialcare-health/health/1008457/1018282/1019011.html"
+   },
+   "firstSeen": "2026-12-22T18:02:36Z"
   },
   {
    "id": "b528655673",

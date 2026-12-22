@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:64087f18cf-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261222T180236Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Hiroshima Furusato Matsuri 2027
+LOCATION:Ueno
+DESCRIPTION:Hiroshima okonomiyaki and oysters in Ueno Park with a 100-label
+  sake tasting on the side.\n\nhttps://tokyocheapo.com/events/hiroshima-fur
+ usato-matsuri/
+URL:https://tokyocheapo.com/events/hiroshima-furusato-matsuri/
+END:VEVENT
+END:VCALENDAR
