@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d5581a2d21-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261223T175906Z
+SEQUENCE:0
+DTSTART:20270318T023000Z
+DTEND:20270318T060000Z
+SUMMARY:Golden Dragon Dance (March)
+LOCATION:Asakusa
+DESCRIPTION:Check out the Golden Dragon Dance at the popular Sensoji Temple
+ .\n\nhttps://tokyocheapo.com/events/golden-dragon-dance/
+URL:https://tokyocheapo.com/events/golden-dragon-dance/
+END:VEVENT
+END:VCALENDAR

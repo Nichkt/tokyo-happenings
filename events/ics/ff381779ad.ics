@@ -4,15 +4,15 @@ PRODID:-//Nicholas Ton//Tokyo Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:a68a87d9e0-tokyo-happenings@nichkt.github.io
-DTSTAMP:20261125T203205Z
+UID:ff381779ad-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261223T175906Z
 SEQUENCE:0
 DTSTART:20270214T010000Z
 DTEND:20270214T070000Z
-SUMMARY:Tokyo Romantic Flea Market
-LOCATION:Ariake
+SUMMARY:Flea Market at Aeon Mall Futtsu
+LOCATION:Aeon Mall Futtsu\, Futtsu City
 DESCRIPTION:Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\n
- https://tokyocheapo.com/events/tokyo-romantic-flea-market/20270214/
-URL:https://tokyocheapo.com/events/tokyo-romantic-flea-market/20270214/
+ https://trx.jp/en/schejule
+URL:https://trx.jp/en/schejule
 END:VEVENT
 END:VCALENDAR

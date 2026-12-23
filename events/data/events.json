@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-22T18:02:36Z",
+ "generatedAt": "2026-12-23T17:59:06Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-23",
- "until": "2027-03-17",
+ "from": "2026-12-24",
+ "until": "2027-03-18",
  "regions": [
   {
    "id": "ADACHI",
@@ -187,7 +187,7 @@
  "sources": [
   {
    "name": "Arakawa City events",
-   "events": 4
+   "events": 3
   },
   {
    "name": "asakusajinja.jp",
@@ -222,12 +222,12 @@
    "events": 1
   },
   {
-   "name": "Nakano City events",
-   "events": 1
+   "name": "Setagaya City events",
+   "events": 4
   },
   {
-   "name": "Setagaya City events",
-   "events": 3
+   "name": "Tachikawa City events",
+   "events": 1
   },
   {
    "name": "Taito City events",
@@ -239,7 +239,7 @@
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 19
+   "events": 23
   },
   {
    "name": "Tokyo Weekender",
@@ -1715,103 +1715,6 @@
     "notes": "Kawaii Lab's free forest of Christmas trees on the Miyashita Park rooftop in Shibuya, December 18 to 25, plus Care Bears decorations and menus around the mall.\n\nhttps://tokyocheapo.com/events/miyashita-christmas-park/"
    },
    "firstSeen": "2026-12-11T04:30:49Z"
-  },
-  {
-   "id": "1f68954cd5",
-   "series": "44eae663c8",
-   "title": "Numabukuro and Minakami Market",
-   "start": "2026-12-22",
-   "end": "2026-12-23",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Dec 22–23",
-   "time": "10 AM–4 PM",
-   "place": "Numabukuro Shinkokai Shotenkai Office, Nakano",
-   "placeLines": "Numabukuro Shinkokai Shotenkai Office, Nakano\n2-29-9 Numabukuro, Nakano",
-   "region": "NAKANO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Local specialty products and fresh vegetables from Minakami town are on sale.",
-   "url": "https://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_numabukurominakami.html",
-   "sources": [
-    "Nakano City events"
-   ],
-   "map": "Numabukuro Shinkokai Shotenkai Office, 2-29-9 Numabukuro, Nakano",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-22",
-    "end": "2026-12-24",
-    "notes": "Hours: 10 AM–4 PM\n\nLocal specialty products and fresh vegetables from Minakami town are on sale.\n\nhttps://www.city.tokyo-nakano.lg.jp/kanko/machirenkei/shotengai_numabukurominakami.html"
-   },
-   "firstSeen": "2026-12-03T13:35:54Z"
-  },
-  {
-   "id": "f38af44618",
-   "series": "9f17e37e1f",
-   "title": "Safety and Security Spot Festival",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "startMinute": 780,
-   "endMinute": 960,
-   "dates": "Wed, Dec 23",
-   "time": "1–4 PM",
-   "place": "Yui no Mori Arakawa",
-   "placeLines": "Yui no Mori Arakawa\n2-25-3 Arakawa, Arakawa",
-   "region": "ARAKAWA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "kids": true,
-   "summary": "Children can learn traffic safety and crime prevention through fun games, photo spots, and interactive simulator activities.",
-   "url": "https://www.city.arakawa.tokyo.jp/a014/spot/r8_spotfestival.html",
-   "image": "https://www.city.arakawa.tokyo.jp/images/47098/spot_fiyer820x1160.png",
-   "imageCredit": "Arakawa City events",
-   "sources": [
-    "Arakawa City events"
-   ],
-   "map": "Yui no Mori Arakawa, 2-25-3 Arakawa, Arakawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-23T04:00:00Z",
-    "end": "2026-12-23T07:00:00Z",
-    "notes": "Children can learn traffic safety and crime prevention through fun games, photo spots, and interactive simulator activities.\n\nhttps://www.city.arakawa.tokyo.jp/a014/spot/r8_spotfestival.html"
-   },
-   "firstSeen": "2026-11-18T19:27:00Z"
-  },
-  {
-   "id": "f3691d9c7a",
-   "series": "9e30971131",
-   "title": "Candlelight: Christmas Pop Hits",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "startMinute": 1140,
-   "endMinute": 1205,
-   "dates": "Wed, Dec 23",
-   "time": "7–8:05 PM",
-   "place": "Shinagawa",
-   "placeLines": "Shinagawa",
-   "region": "SHINAGAWA",
-   "category": "SEASONAL",
-   "cost": "¥4,700 – ¥8,950",
-   "free": false,
-   "summary": "A string quartet warm your winter night with classic Christmas pop.",
-   "url": "https://tokyocheapo.com/events/candlelight-christmas-pop-hits/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/09/Candlelight-Concert-Fever-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shinagawa",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-23T10:00:00Z",
-    "end": "2026-12-23T11:05:00Z",
-    "notes": "A string quartet warm your winter night with classic Christmas pop.\n\nhttps://tokyocheapo.com/events/candlelight-christmas-pop-hits/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "a792825901",
@@ -4085,6 +3988,39 @@
    "firstSeen": "2026-12-22T18:02:36Z"
   },
   {
+   "id": "eff0bfa6f9",
+   "series": "ae6d6a5643",
+   "title": "Kuhombutsu District New Year Children's Festival",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "startMinute": 600,
+   "endMinute": 750,
+   "dates": "Sat, Jan 23",
+   "time": "10 AM–12:30 PM",
+   "place": "Jorinjimichi Approach and Kuhombutsu District Hall, Setagaya",
+   "placeLines": "Jorinjimichi Approach and Kuhombutsu District Hall, Setagaya",
+   "region": "SETAGAYA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "kids": true,
+   "summary": "Children can enjoy traditional games and community activities celebrating the New Year.",
+   "url": "https://www.city.setagaya.lg.jp/01020/35776.html",
+   "image": "https://www.city.setagaya.lg.jp/images/35776/img_36212.jpg",
+   "imageCredit": "Setagaya City events",
+   "sources": [
+    "Setagaya City events"
+   ],
+   "map": "Jorinjimichi Approach and Kuhombutsu District Hall, Setagaya",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-23T01:00:00Z",
+    "end": "2027-01-23T03:30:00Z",
+    "notes": "Children can enjoy traditional games and community activities celebrating the New Year.\n\nhttps://www.city.setagaya.lg.jp/01020/35776.html"
+   },
+   "firstSeen": "2026-12-23T17:59:06Z"
+  },
+  {
    "id": "b528655673",
    "series": "0f810696d4",
    "title": "Usokae Bullfinch Exchange",
@@ -4402,6 +4338,36 @@
     "notes": "https://trx.jp/en/schejule"
    },
    "firstSeen": "2026-11-26T20:17:43Z"
+  },
+  {
+   "id": "ab18f469bf",
+   "series": "b01e52dcf1",
+   "title": "Iretachi Family Festival",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "startMinute": 600,
+   "endMinute": 840,
+   "dates": "Sun, Jan 31",
+   "time": "10 AM–2 PM",
+   "place": "Tachikawa City Children's Future Center",
+   "placeLines": "Tachikawa City Children's Future Center\n3-3-6 Nishikicho, Tachikawa",
+   "region": "TAMA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Families can enjoy crawler races, mini games, outdoor play, a zero-yen market, and bon odori dancing.",
+   "url": "https://www.city.tachikawa.lg.jp/kosodate/m-kosodate/1004942/1005037/1026037.html",
+   "sources": [
+    "Tachikawa City events"
+   ],
+   "map": "Tachikawa City Children's Future Center, 3-3-6 Nishikicho, Tachikawa",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-31T01:00:00Z",
+    "end": "2027-01-31T05:00:00Z",
+    "notes": "Families can enjoy crawler races, mini games, outdoor play, a zero-yen market, and bon odori dancing.\n\nhttps://www.city.tachikawa.lg.jp/kosodate/m-kosodate/1004942/1005037/1026037.html"
+   },
+   "firstSeen": "2026-12-23T17:59:06Z"
   },
   {
    "id": "fac4776bd8",
@@ -5055,6 +5021,39 @@
    "firstSeen": "2026-11-20T19:10:23Z"
   },
   {
+   "id": "ff381779ad",
+   "series": "50d2269fd2",
+   "title": "Flea Market at Aeon Mall Futtsu",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Sun, Feb 14",
+   "time": "10 AM–4 PM",
+   "place": "Aeon Mall Futtsu, Futtsu City",
+   "placeLines": "Aeon Mall Futtsu, Futtsu City",
+   "region": "KOTO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy a sweet stroll around this antique Tokyo Flea Market.",
+   "url": "https://trx.jp/en/schejule",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Flea-market-Japan-iStock-530003716-akiyoko-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Recycle Movement flea markets",
+    "Tokyo Cheapo"
+   ],
+   "map": "Aeon Mall Futtsu, Futtsu City",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-14T01:00:00Z",
+    "end": "2027-02-14T07:00:00Z",
+    "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-23T17:59:06Z"
+  },
+  {
    "id": "143f6396cc",
    "series": "f5b5026b1b",
    "title": "Tokunoshima Tourism & Products Fair",
@@ -5085,38 +5084,6 @@
     "notes": "Experience Tokunoshima-an island in Kagoshima Prefecture- without leaving Tokyo.\n\nhttps://tokyocheapo.com/events/tokunoshima/"
    },
    "firstSeen": "2026-12-16T05:06:22Z"
-  },
-  {
-   "id": "a68a87d9e0",
-   "series": "d3b0472641",
-   "title": "Tokyo Romantic Flea Market",
-   "start": "2027-02-14",
-   "end": "2027-02-14",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sun, Feb 14",
-   "time": "10 AM–4 PM",
-   "place": "Ariake",
-   "placeLines": "Ariake",
-   "region": "KOTO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy a sweet stroll around this antique Tokyo Flea Market.",
-   "url": "https://tokyocheapo.com/events/tokyo-romantic-flea-market/20270214/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Flea-market-Japan-iStock-530003716-akiyoko-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ariake",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-02-14T01:00:00Z",
-    "end": "2027-02-14T07:00:00Z",
-    "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270214/"
-   },
-   "firstSeen": "2026-11-25T20:32:05Z"
   },
   {
    "id": "7d6cf879b4",
@@ -5692,6 +5659,54 @@
    "firstSeen": "2026-12-16T05:06:22Z"
   },
   {
+   "id": "6afc2d5534",
+   "series": "eb6b80c3a1",
+   "title": "MOTTAINAI Flea Market at Komazawa Olympic Park",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "dates": "Sun, Mar 7",
+   "place": "Komazawa Olympic Park, Setagaya Ward",
+   "placeLines": "Komazawa Olympic Park, Setagaya Ward",
+   "region": "SETAGAYA",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Komazawa Olympic Park, Setagaya Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-07",
+    "end": "2027-03-08",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-23T17:59:06Z"
+  },
+  {
+   "id": "acf8aaf646",
+   "series": "ceeb4272e3",
+   "title": "Musamura Flea Market",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "dates": "Mar 13–14",
+   "place": "Musamura Flea Market, Musashimurayama City",
+   "placeLines": "Musamura Flea Market, Musashimurayama City",
+   "region": "TAMA",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Musamura Flea Market, Musashimurayama City",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-13",
+    "end": "2027-03-15",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-23T17:59:06Z"
+  },
+  {
    "id": "cc2384dfcc",
    "series": "a5e52b2aa6",
    "title": "Arakawa Kirakira Parade",
@@ -5724,6 +5739,30 @@
    "firstSeen": "2026-12-18T16:51:14Z"
   },
   {
+   "id": "f7bd1abbf1",
+   "series": "6cf59202df",
+   "title": "Flea Market at Ike Sun Park",
+   "start": "2027-03-14",
+   "end": "2027-03-14",
+   "dates": "Sun, Mar 14",
+   "place": "Ike Sun Park, Toshima Ward",
+   "placeLines": "Ike Sun Park, Toshima Ward",
+   "region": "TOSHIMA",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Ike Sun Park, Toshima Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-14",
+    "end": "2027-03-15",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-23T17:59:06Z"
+  },
+  {
    "id": "190267a909",
    "series": "d3b0472641",
    "title": "Tokyo Romantic Flea Market",
@@ -5754,6 +5793,38 @@
     "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/20270314/"
    },
    "firstSeen": "2026-12-19T15:57:53Z"
+  },
+  {
+   "id": "d5581a2d21",
+   "series": "6c3f134f88",
+   "title": "Golden Dragon Dance (March)",
+   "start": "2027-03-18",
+   "end": "2027-03-18",
+   "startMinute": 690,
+   "endMinute": 900,
+   "dates": "Thu, Mar 18",
+   "time": "11:30 AM–3 PM",
+   "place": "Asakusa",
+   "placeLines": "Asakusa",
+   "region": "TAITO",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Check out the Golden Dragon Dance at the popular Sensoji Temple.",
+   "url": "https://tokyocheapo.com/events/golden-dragon-dance/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2015/03/000095_22_3_2014_S-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Asakusa",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-03-18T02:30:00Z",
+    "end": "2027-03-18T06:00:00Z",
+    "notes": "Check out the Golden Dragon Dance at the popular Sensoji Temple.\n\nhttps://tokyocheapo.com/events/golden-dragon-dance/"
+   },
+   "firstSeen": "2026-12-23T17:59:06Z"
   },
   {
    "id": "120883b190",

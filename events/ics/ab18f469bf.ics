@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab18f469bf-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261223T175906Z
+SEQUENCE:0
+DTSTART:20270131T010000Z
+DTEND:20270131T050000Z
+SUMMARY:Iretachi Family Festival
+LOCATION:Tachikawa City Children's Future Center\, 3-3-6 Nishikicho\, Tachi
+ kawa
+DESCRIPTION:Families can enjoy crawler races\, mini games\, outdoor play\, 
+ a zero-yen market\, and bon odori dancing.\n\nhttps://www.city.tachikawa.l
+ g.jp/kosodate/m-kosodate/1004942/1005037/1026037.html
+URL:https://www.city.tachikawa.lg.jp/kosodate/m-kosodate/1004942/1005037/10
+ 26037.html
+END:VEVENT
+END:VCALENDAR

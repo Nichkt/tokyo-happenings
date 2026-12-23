@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eff0bfa6f9-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261223T175906Z
+SEQUENCE:0
+DTSTART:20270123T010000Z
+DTEND:20270123T033000Z
+SUMMARY:Kuhombutsu District New Year Children's Festival
+LOCATION:Jorinjimichi Approach and Kuhombutsu District Hall\, Setagaya
+DESCRIPTION:Children can enjoy traditional games and community activities c
+ elebrating the New Year.\n\nhttps://www.city.setagaya.lg.jp/01020/35776.ht
+ ml
+URL:https://www.city.setagaya.lg.jp/01020/35776.html
+END:VEVENT
+END:VCALENDAR
