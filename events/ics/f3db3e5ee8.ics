@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3db3e5ee8-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261224T175048Z
+SEQUENCE:0
+DTSTART:20270111T040000Z
+DTEND:20270111T063000Z
+SUMMARY:Heaven Artist in Shibuya: Coming of Age Day Street Performances
+LOCATION:Shibuya
+DESCRIPTION:Thirteen of Tokyo's licensed street performers take over Dogenz
+ aka for a free afternoon of juggling\, acrobatics\, dance\, and music.\n\n
+ https://tokyocheapo.com/events/heaven-artist-in-shibuya/
+URL:https://tokyocheapo.com/events/heaven-artist-in-shibuya/
+END:VEVENT
+END:VCALENDAR

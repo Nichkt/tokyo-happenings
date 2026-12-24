@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:15989b4cc7-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261224T175048Z
+SEQUENCE:0
+DTSTART:20270127T060000Z
+DTEND:20270127T073000Z
+SUMMARY:Setsubun Gathering
+LOCATION:Shinmachi Cultural Center\, 1-66 Shinmachi\, Fuchu
+DESCRIPTION:Children can enjoy storytelling\, bean throwing\, and making pa
+ per ogre masks for Setsubun.\n\nhttps://www.city.fuchu.tokyo.jp/bunka/bunk
+ acenter/shinmachi/setsubunnnotsudoi.html
+URL:https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/shinmachi/setsubunnno
+ tsudoi.html
+END:VEVENT
+END:VCALENDAR

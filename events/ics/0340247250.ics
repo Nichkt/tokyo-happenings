@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0340247250-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261224T175048Z
+SEQUENCE:0
+DTSTART:20270101T090000Z
+DTEND:20270101T110000Z
+SUMMARY:New Year Sunrise at Yokohama Marine Tower
+LOCATION:Yokohama Marine Tower\, Tokyo
+DESCRIPTION:Celebrate the new year 100 meters aboveground at the Yokohama M
+ arine Tower and enjoy the first sunrise of the year from the observation d
+ eck.\n\nhttps://www.tokyoweekender.com/event/new-year-sunrise-at-yokohama-
+ marine-tower/
+URL:https://www.tokyoweekender.com/event/new-year-sunrise-at-yokohama-marin
+ e-tower/
+END:VEVENT
+END:VCALENDAR
