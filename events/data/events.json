@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-24T17:50:48Z",
+ "generatedAt": "2026-12-25T17:51:37Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-25",
- "until": "2027-03-19",
+ "from": "2026-12-26",
+ "until": "2027-03-20",
  "regions": [
   {
    "id": "ADACHI",
@@ -207,7 +207,7 @@
   },
   {
    "name": "GO TOKYO",
-   "events": 17
+   "events": 12
   },
   {
    "name": "Kita City events",
@@ -239,15 +239,15 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 112
+   "events": 89
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 23
+   "events": 24
   },
   {
    "name": "Tokyo Weekender",
-   "events": 28
+   "events": 11
   },
   {
    "name": "Toshima City events",
@@ -255,7 +255,7 @@
   },
   {
    "name": "Ueno Park events",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Yoyogi Park Events & Festivals",
@@ -263,530 +263,6 @@
   }
  ],
  "events": [
-  {
-   "id": "7126f2813f",
-   "series": "d8d1d52c92",
-   "title": "Moomin Valley Park Christmas",
-   "start": "2026-10-31",
-   "end": "2026-12-25",
-   "dates": "Oct 31–Dec 25",
-   "place": "Hanno",
-   "placeLines": "Hanno",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "free": false,
-   "summary": "The Moomins, famously, have no idea what Christmas is.",
-   "url": "https://tokyocheapo.com/events/moomin-valley-park-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub10-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Hanno",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-10-31",
-    "end": "2026-12-26",
-    "notes": "The Moomins, famously, have no idea what Christmas is.\n\nhttps://tokyocheapo.com/events/moomin-valley-park-christmas/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "3663e54dd1",
-   "series": "7b11de2edb",
-   "title": "Shibuya Scramble Christmas",
-   "start": "2026-11-05",
-   "end": "2026-12-25",
-   "dates": "Nov 5–Dec 25",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "SEASONAL",
-   "cost": "¥1,200 – ¥3,700",
-   "free": false,
-   "summary": "Who knew Shibuya could shine brighter?",
-   "url": "https://tokyocheapo.com/events/shibuya-scramble-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/10/main-10-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-05",
-    "end": "2026-12-26",
-    "notes": "Who knew Shibuya could shine brighter?\n\nhttps://tokyocheapo.com/events/shibuya-scramble-christmas/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z"
-  },
-  {
-   "id": "f51d64ec81",
-   "series": "ea92928b02",
-   "title": "Tokyo Dome Hotel Winter Illuminations",
-   "start": "2026-11-05",
-   "end": "2026-12-25",
-   "dates": "Nov 5–Dec 25",
-   "place": "Tokyo Dome Hotel",
-   "placeLines": "Tokyo Dome Hotel",
-   "region": "BUNKYO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Tokyo Dome Hotel is partnering with Tokyo Snow Dome City with Christmas lights, seasonal cocktails, Christmas cakes and accommodation plans.",
-   "description": "Tokyo Dome Hotel is partnering with Tokyo Snow Dome City with Christmas lights, seasonal cocktails, Christmas cakes and accommodation plans. Drinks start at ¥900 | Accommodation starts at ¥13,900",
-   "url": "https://www.tokyoweekender.com/event/tokyo-dome-hotel-winter-illuminations/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/10/main-6.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Tokyo Dome Hotel",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-05",
-    "end": "2026-12-26",
-    "notes": "Tokyo Dome Hotel is partnering with Tokyo Snow Dome City with Christmas lights, seasonal cocktails, Christmas cakes and accommodation plans.\n\nhttps://www.tokyoweekender.com/event/tokyo-dome-hotel-winter-illuminations/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "31e6b78187",
-   "series": "e609f02d71",
-   "title": "Tokyo Skytree Town Picture Book Christmas Market",
-   "start": "2026-11-05",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1320,
-   "dates": "Nov 5–Dec 25",
-   "time": "11 AM–10 PM",
-   "place": "Tokyo Skytree Town Sky Arena",
-   "placeLines": "Tokyo Skytree Town Sky Arena\nSky Arena",
-   "region": "SUMIDA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Tokyo Skytree Town's annual Christmas market will feature food, drinks, fun photo spots and a giant stollen cutting ceremony.",
-   "description": "Tokyo Skytree Town's annual Christmas market will feature food, drinks, fun photo spots and a giant stollen cutting ceremony. last order at 21:00",
-   "url": "https://www.tokyoweekender.com/event/tokyo-skytree-town-picture-book-christmas-market/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/10/41446-459-62bcc029832a839a44f41d285f5ac608-3900x2600-1.webp",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Tokyo Skytree Town Sky Arena",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-05",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–10 PM\n\nTokyo Skytree Town's annual Christmas market will feature food, drinks, fun photo spots and a giant stollen cutting ceremony.\n\nhttps://www.tokyoweekender.com/event/tokyo-skytree-town-picture-book-christmas-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "4b78986116",
-   "series": "bc0b1e6976",
-   "title": "Roppongi Hills Christmas 2026",
-   "start": "2026-11-05",
-   "end": "2026-12-25",
-   "startMinute": 1020,
-   "endMinute": 1320,
-   "dates": "Nov 5–Dec 25",
-   "time": "5–10 PM",
-   "place": "Roppongi Hills O-Yane Plaza",
-   "placeLines": "Roppongi Hills O-Yane Plaza\nROPPONGI HILLS Christmas Market",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Roppongi Hills Christmas Market will celebrate its momentous 20th anniversary recreating the famous Christmas market in Stuttgart, Germany.",
-   "url": "https://www.gotokyo.org/en/spot/ev129/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev129/images/ev129_gd10138_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO",
-    "Tokyo Weekender",
-    "Tokyo Cheapo"
-   ],
-   "map": "Roppongi Hills O-Yane Plaza, ROPPONGI HILLS Christmas Market",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-05",
-    "end": "2026-12-26",
-    "notes": "Hours: 5–10 PM\n\nRoppongi Hills Christmas Market will celebrate its momentous 20th anniversary recreating the famous Christmas market in Stuttgart, Germany.\n\nhttps://www.gotokyo.org/en/spot/ev129/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "979f4f8485",
-   "series": "e8084f13f5",
-   "title": "Tokyo Skytree Town Dream Christmas 2026",
-   "start": "2026-11-05",
-   "end": "2026-12-25",
-   "startMinute": 1050,
-   "endMinute": 1320,
-   "dates": "Nov 5–Dec 25",
-   "time": "5:30–10 PM",
-   "place": "Tokyo Skytree Town, Oshiage",
-   "placeLines": "Tokyo Skytree Town, Oshiage",
-   "region": "SUMIDA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Snack on yuletide treats at the base of what might be Japan's biggest Christmas tree.",
-   "url": "https://www.gotokyo.org/en/spot/ev165/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev165/images/ev165_main_450_gd10027.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO",
-    "Tokyo Cheapo",
-    "Tokyo Weekender"
-   ],
-   "map": "Tokyo Skytree Town, Oshiage",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-05",
-    "end": "2026-12-26",
-    "notes": "Hours: 5:30–10 PM\n\nSnack on yuletide treats at the base of what might be Japan's biggest Christmas tree.\n\nhttps://www.gotokyo.org/en/spot/ev165/index.html"
-   },
-   "firstSeen": "2026-11-05T18:51:23Z"
-  },
-  {
-   "id": "50c0ce69cc",
-   "series": "7ae2a4fdfb",
-   "title": "Sanrio Puroland Christmas",
-   "start": "2026-11-06",
-   "end": "2026-12-25",
-   "dates": "Nov 6–Dec 25",
-   "place": "Sanrio Puroland, Tama",
-   "placeLines": "Sanrio Puroland, Tama",
-   "region": "TAMA",
-   "category": "SEASONAL",
-   "cost": "¥2,500 – ¥6,600",
-   "free": false,
-   "political": true,
-   "summary": "Help Santa get ready with Hello Kitty: a new light show, a free Kuma no Gakko stamp rally and a closing-time dance.",
-   "url": "https://tokyocheapo.com/events/sanrio-puroland-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/puroland-illumination-christmas-2026-key-visual-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo",
-    "Tokyo Weekender"
-   ],
-   "map": "Sanrio Puroland, Tama",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-06",
-    "end": "2026-12-26",
-    "notes": "Help Santa get ready with Hello Kitty: a new light show, a free Kuma no Gakko stamp rally and a closing-time dance.\n\nhttps://tokyocheapo.com/events/sanrio-puroland-christmas/"
-   },
-   "firstSeen": "2026-11-11T17:49:00Z"
-  },
-  {
-   "id": "21d4ed31f0",
-   "series": "2de2ec8cc4",
-   "title": "Tokyo Christmas Advent",
-   "start": "2026-11-06",
-   "end": "2026-12-25",
-   "startMinute": 720,
-   "endMinute": 1380,
-   "dates": "Nov 6–Dec 25",
-   "time": "12–11 PM",
-   "place": "Ueno Park, Taito",
-   "placeLines": "Ueno Park, Taito",
-   "region": "TAITO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Festive holiday market and seasonal decorations welcome the winter season.",
-   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/11/img_information_01.jpg.webp",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Ueno Park events",
-    "Tokyo Weekender",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ueno Park, Taito",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-06",
-    "end": "2026-12-26",
-    "notes": "Hours: 12–11 PM\n\nFestive holiday market and seasonal decorations welcome the winter season.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T00:00:30Z"
-  },
-  {
-   "id": "9fc5e25b55",
-   "series": "744cad7510",
-   "title": "Ark Hills Christmas",
-   "start": "2026-11-07",
-   "end": "2026-12-25",
-   "startMinute": 480,
-   "endMinute": 1410,
-   "dates": "Nov 7–Dec 25",
-   "time": "8 AM–11:30 PM",
-   "place": "Ark Hills Ark Karajan Square, Akasaka",
-   "placeLines": "Ark Hills Ark Karajan Square, Akasaka\nArk Hills Karajan Square",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Ark Hills will present a six-meter-tall Christmas tree decorated in festive red and white gift-ribbon ornaments and warm gold illuminations.",
-   "description": "Ark Hills will present a six-meter-tall Christmas tree decorated in festive red and white gift-ribbon ornaments and warm gold illuminations. Ark Hills: 8:00 a.m. to 11:30 p.m. | Ark Hills South Tower: 7:00 a.m. to 1:00 a.m. the next morning",
-   "url": "https://www.tokyoweekender.com/event/ark-hills-christmas/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/10/20261107_0231_pic_01.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ark Hills Ark Karajan Square, Ark Hills Karajan Square, Akasaka",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-07",
-    "end": "2026-12-26",
-    "notes": "Hours: 8 AM–11:30 PM\n\nArk Hills will present a six-meter-tall Christmas tree decorated in festive red and white gift-ribbon ornaments and warm gold illuminations.\n\nhttps://www.tokyoweekender.com/event/ark-hills-christmas/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T00:00:30Z"
-  },
-  {
-   "id": "ca3214f5c3",
-   "series": "612c8e7d67",
-   "title": "Tobu Ikebukuro Christmas Market",
-   "start": "2026-11-07",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1260,
-   "dates": "Nov 7–Dec 25",
-   "time": "11 AM–9 PM",
-   "place": "Ikebukuro",
-   "placeLines": "Ikebukuro",
-   "region": "TOSHIMA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "A free rooftop Christmas market with mulled wine and s'mores, right above Ikebukuro Station.",
-   "url": "https://tokyocheapo.com/events/tobu-ikebukuro-christmas-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/tobu-ikebukuro-christmas-market-kids-play-area-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ikebukuro",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-07",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–9 PM\n\nA free rooftop Christmas market with mulled wine and s'mores, right above Ikebukuro Station.\n\nhttps://tokyocheapo.com/events/tobu-ikebukuro-christmas-market/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "007efc5bdb",
-   "series": "7f9e0648d9",
-   "title": "Cocoon City Christmas Market",
-   "start": "2026-11-07",
-   "end": "2026-12-25",
-   "startMinute": 720,
-   "endMinute": 1320,
-   "dates": "Nov 7–Dec 25",
-   "time": "12–10 PM",
-   "place": "Saitama City",
-   "placeLines": "Saitama City",
-   "region": "FARTHER",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "With a roster of rotating stalls, it's a different market each time.",
-   "url": "https://tokyocheapo.com/events/cocoon-city-christmas-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/cocoon-city-christmas-market-2026-huts-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Saitama City",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-07",
-    "end": "2026-12-26",
-    "notes": "Hours: 12–10 PM\n\nWith a roster of rotating stalls, it's a different market each time.\n\nhttps://tokyocheapo.com/events/cocoon-city-christmas-market/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "ac2068e6f0",
-   "series": "d3e3c90252",
-   "title": "Tokyo Disney Christmas",
-   "start": "2026-11-11",
-   "end": "2026-12-25",
-   "dates": "Nov 11–Dec 25",
-   "place": "Tokyo Disney Resort, Urayasu",
-   "placeLines": "Tokyo Disney Resort, Urayasu",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "starting at ¥9400",
-   "free": false,
-   "summary": "Sparkling decorations and seasonal shows – that and more at Tokyo Disneyland this festive season.",
-   "url": "https://tokyocheapo.com/events/tokyo-disney-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/10/tokyodisneyland-house_klook-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo",
-    "Tokyo Weekender"
-   ],
-   "map": "Tokyo Disney Resort, Urayasu",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-11",
-    "end": "2026-12-26",
-    "notes": "Sparkling decorations and seasonal shows – that and more at Tokyo Disneyland this festive season.\n\nhttps://tokyocheapo.com/events/tokyo-disney-christmas/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "b6cb780171",
-   "series": "a7a24868bb",
-   "title": "Marunouchi Bright Holiday: Harry Potter Illumination",
-   "start": "2026-11-12",
-   "end": "2026-12-25",
-   "dates": "Nov 12–Dec 25",
-   "place": "Tokyo Station area and Marunouchi-Nakadori Ave",
-   "placeLines": "Tokyo Station area and Marunouchi-Nakadori Ave\nMarunouchi Naka-dori St.",
-   "region": "CHIYODA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "The entire Marunouchi district will transform into a festive holiday stage inspired by Harry Potter, with nine different installations.",
-   "description": "The entire Marunouchi district will transform into a festive holiday stage inspired by Harry Potter, with nine different installations. Lighting hours vary per installation",
-   "url": "https://www.tokyoweekender.com/event/marunouchi-bright-holiday-harry-potter-illumination/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/11/sub2-2.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Tokyo Station area and Marunouchi-Nakadori Ave, Marunouchi Naka-dori St.",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-12",
-    "end": "2026-12-26",
-    "notes": "The entire Marunouchi district will transform into a festive holiday stage inspired by Harry Potter, with nine different installations.\n\nhttps://www.tokyoweekender.com/event/marunouchi-bright-holiday-harry-potter-illumination/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "ed776a17f1",
-   "series": "25375bfad2",
-   "title": "Toranomon Hills Christmas",
-   "start": "2026-11-12",
-   "end": "2026-12-25",
-   "dates": "Nov 12–Dec 25",
-   "place": "Toranomon Hills",
-   "placeLines": "Toranomon Hills",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Toranomon Hills illuminations will include a display of 13 real Christmas trees surrounded by colorful, giant ornament-shaped balloons.",
-   "url": "https://www.tokyoweekender.com/event/toranomon-hills-christmas/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/10/20261023_0295_pic_01.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Toranomon Hills, Toranomon Hills Mori Tower, Tokyo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-12",
-    "end": "2026-12-26",
-    "notes": "The Toranomon Hills illuminations will include a display of 13 real Christmas trees surrounded by colorful, giant ornament-shaped balloons.\n\nhttps://www.tokyoweekender.com/event/toranomon-hills-christmas/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "fa40e39f4f",
-   "series": "9285beb72f",
-   "title": "Marunouchi Street Park Christmas Market",
-   "start": "2026-11-12",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1320,
-   "dates": "Nov 12–Dec 25",
-   "time": "11 AM–10 PM",
-   "place": "Tokyo Station area and Marunouchi-Nakadori Ave",
-   "placeLines": "Tokyo Station area and Marunouchi-Nakadori Ave\nMarunouchi Naka-dori St.",
-   "region": "CHIYODA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Marunouchi Street Park will have its biggest ever Christmas market, with shops and gourmet menus, including Harry Potter-themed displays.",
-   "description": "Marunouchi Street Park will have its biggest ever Christmas market, with shops and gourmet menus, including Harry Potter-themed displays. Gyoko-dori Ave. will be open November 27 to December 25, 11:00 a.m. - 10:00 p.m.",
-   "url": "https://www.tokyoweekender.com/event/marunouchi-street-park-christmas-market/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/11/16002-329-ce87ebe382c671fc10af22854e40e496-1876x1032-1.webp",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender",
-    "Tokyo Cheapo"
-   ],
-   "map": "Tokyo Station area and Marunouchi-Nakadori Ave, Marunouchi Naka-dori St.",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-12",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–10 PM\n\nMarunouchi Street Park will have its biggest ever Christmas market, with shops and gourmet menus, including Harry Potter-themed displays.\n\nhttps://www.tokyoweekender.com/event/marunouchi-street-park-christmas-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "3b3abd4fbd",
-   "series": "01d0a16faf",
-   "title": "Tokyo Tower Christmas Market 2026",
-   "start": "2026-11-13",
-   "end": "2026-12-25",
-   "startMinute": 720,
-   "endMinute": 1320,
-   "dates": "Nov 13–Dec 25",
-   "time": "12–10 PM",
-   "place": "Tokyo Tower, Shibakoen",
-   "placeLines": "Tokyo Tower, Shibakoen",
-   "region": "MINATO",
-   "category": "NIGHT_MARKET",
-   "cost": "¥1,000 – ¥2,000",
-   "free": false,
-   "summary": "Wander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.",
-   "url": "https://www.gotokyo.org/en/spot/ev135/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev135/images/ev135_main_450_gd10142_01.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO",
-    "Tokyo Cheapo",
-    "Tokyo Weekender"
-   ],
-   "map": "Tokyo Tower, Shibakoen",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-13",
-    "end": "2026-12-26",
-    "notes": "Hours: 12–10 PM\n\nWander through the crowds with delicious German snacks and drinks, while live music and illuminations really embrace the Yule spirit.\n\nhttps://www.gotokyo.org/en/spot/ev135/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 5,
-   "changed": "2026-12-14T02:33:15Z"
-  },
   {
    "id": "f0dacf729b",
    "series": "f5ed7c2002",
@@ -821,135 +297,6 @@
    "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
-   "id": "bdf63a6d5c",
-   "series": "8c3848ea8f",
-   "title": "Takanawa Gateway City Christmas",
-   "start": "2026-11-19",
-   "end": "2026-12-25",
-   "dates": "Nov 19–Dec 25",
-   "place": "Takanawa",
-   "placeLines": "Takanawa",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Takanawa Gateway City goes all festive, with a parade, seasonal lights, and two weekends of food trucks and free live music in Gateway Park.",
-   "description": "Takanawa Gateway City goes all festive, with a parade, seasonal lights, and two weekends of food trucks and free live music in Gateway Park. What to expect Takanawa Gateway is one of the three ...",
-   "url": "https://tokyocheapo.com/events/takanawa-gateway-city-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/takanawa-gateway-city-christmas-parade-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Takanawa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-19",
-    "end": "2026-12-26",
-    "notes": "Takanawa Gateway City goes all festive, with a parade, seasonal lights, and two weekends of food trucks and free live music in Gateway Park.\n\nhttps://tokyocheapo.com/events/takanawa-gateway-city-christmas/"
-   },
-   "firstSeen": "2026-11-19T19:31:37Z"
-  },
-  {
-   "id": "bd605f300c",
-   "series": "945eead564",
-   "title": "Tokyo Christmas Market in Shin-Toyosu",
-   "start": "2026-11-20",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1290,
-   "dates": "Nov 20–Dec 25",
-   "time": "11 AM–9:30 PM",
-   "place": "Shin-toyosu Sakura Park",
-   "placeLines": "Shin-toyosu Sakura Park",
-   "region": "KOTO",
-   "category": "NIGHT_MARKET",
-   "cost": "Starting from ¥1000",
-   "free": false,
-   "summary": "Tokyo Christmas Market will host its biggest ever event at Shin-Toyosu and Shiba Park, featuring illuminations, live music, food and drinks. Shiba Park venue...",
-   "description": "Tokyo Christmas Market will host its biggest ever event at Shin-Toyosu and Shiba Park, featuring illuminations, live music, food and drinks. Shiba Park venue will start on December 4 On November 20: 4:00 p.m.-9:30 p.m.; last admission at 8:30 p.m. and last order at 9:00 p.m.",
-   "url": "https://www.tokyoweekender.com/event/tokyo-christmas-market-shin-toyosu/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/11/sub19.jpeg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Shin-toyosu Sakura Park, Tokyo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-20",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–9:30 PM\n\nTokyo Christmas Market will host its biggest ever event at Shin-Toyosu and Shiba Park, featuring illuminations, live music, food and drinks. Shiba Park venue...\n\nhttps://www.tokyoweekender.com/event/tokyo-christmas-market-shin-toyosu/"
-   },
-   "firstSeen": "2026-11-06T07:18:52Z"
-  },
-  {
-   "id": "cb402e8181",
-   "series": "624ee6b495",
-   "title": "Yokohama Kannai Ballpark Xmas Market",
-   "start": "2026-11-20",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1260,
-   "dates": "Nov 20–Dec 25",
-   "time": "11 AM–9 PM",
-   "place": "Kannai",
-   "placeLines": "Kannai",
-   "region": "FARTHER",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "A free German-style Christmas market and illumination in Yokohama Park, next to the baseball stadium.",
-   "url": "https://tokyocheapo.com/events/yokohama-kannai-ballpark-xmas-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/ballpark-xmas-yokohama-market-gate-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Kannai",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-20",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–9 PM\n\nA free German-style Christmas market and illumination in Yokohama Park, next to the baseball stadium.\n\nhttps://tokyocheapo.com/events/yokohama-kannai-ballpark-xmas-market/"
-   },
-   "firstSeen": "2026-11-06T07:18:52Z"
-  },
-  {
-   "id": "3a737a6de0",
-   "series": "c49d495536",
-   "title": "Yokohama Red Brick Warehouse Christmas Market",
-   "start": "2026-11-20",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1320,
-   "dates": "Nov 20–Dec 25",
-   "time": "11 AM–10 PM",
-   "place": "Minatomirai",
-   "placeLines": "Minatomirai",
-   "region": "FARTHER",
-   "category": "NIGHT_MARKET",
-   "cost": "¥500 – ¥1,000",
-   "free": false,
-   "summary": "Wander through the whimsical stalls selling traditional Christmas snacks and treats while wrapped up warm.",
-   "url": "https://tokyocheapo.com/events/red-brick-warehouse-christmas-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/yokohama-red-brick-christmas-market-2026-dusk-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Minatomirai",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-20",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–10 PM\n\nWander through the whimsical stalls selling traditional Christmas snacks and treats while wrapped up warm.\n\nhttps://tokyocheapo.com/events/red-brick-warehouse-christmas-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "1a197eaa59",
    "series": "63125f03e3",
    "title": "Odaiba Winter Illuminations 2026: TokyoBay Light Wish",
@@ -980,102 +327,6 @@
     "notes": "Hours: 5–10 PM\n\nA free 40-meter tree of light in Symbol Promenade Park, plus Christmas displays at Odaiba’s malls and hotels.\n\nhttps://tokyocheapo.com/events/odaiba-illuminations/"
    },
    "firstSeen": "2026-11-18T19:27:00Z"
-  },
-  {
-   "id": "09a62b219e",
-   "series": "3a1952c44c",
-   "title": "Chiikawa Christmas Market",
-   "start": "2026-11-24",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1260,
-   "dates": "Nov 24–Dec 25",
-   "time": "11 AM–9 PM",
-   "place": "Toyosuna Park (in front of Aeon Mall Makuhari Shintoshin), Chiba",
-   "placeLines": "Toyosuna Park (in front of Aeon Mall Makuhari Shintoshin), Chiba\nChiba City Toyosuna Park",
-   "region": "FARTHER",
-   "category": "NIGHT_MARKET",
-   "free": false,
-   "summary": "Celebrate the holidays at Chiikawa's Christmas Market, a 6000-square-meter event filled with festive lights, treats and character photo spots.",
-   "description": "Celebrate the holidays at Chiikawa's Christmas Market, a 6000-square-meter event filled with festive lights, treats and character photo spots. Lights will be on from around 4:00 PM until closing time Last entry slot: 6:30 p.m. – 7:00 p.m.",
-   "url": "https://www.tokyoweekender.com/event/chiikawa-christmas-market/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/11/main.png",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender",
-    "Tokyo Cheapo"
-   ],
-   "map": "Toyosuna Park (in front of Aeon Mall Makuhari Shintoshin), Chiba City Toyosuna Park",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-24",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–9 PM\n\nCelebrate the holidays at Chiikawa's Christmas Market, a 6000-square-meter event filled with festive lights, treats and character photo spots.\n\nhttps://www.tokyoweekender.com/event/chiikawa-christmas-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T00:00:30Z"
-  },
-  {
-   "id": "d2c81e8f1f",
-   "series": "856ccf64ce",
-   "title": "Midtown Christmas 2026",
-   "start": "2026-11-26",
-   "end": "2026-12-25",
-   "startMinute": 1020,
-   "endMinute": 1380,
-   "dates": "Nov 26–Dec 25",
-   "time": "5–11 PM",
-   "place": "Tokyo Midtown, Akasaka",
-   "placeLines": "Tokyo Midtown, Akasaka",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Midtown illumination is an incredibly popular Christmas event.",
-   "url": "https://www.gotokyo.org/en/spot/ev174/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev174/images/ev174_main_450_gd10140.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO",
-    "Tokyo Cheapo",
-    "Tokyo Weekender"
-   ],
-   "map": "Tokyo Midtown, Akasaka",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-26",
-    "end": "2026-12-26",
-    "notes": "Hours: 5–11 PM\n\nThe Midtown illumination is an incredibly popular Christmas event.\n\nhttps://www.gotokyo.org/en/spot/ev174/index.html"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-11-17T19:56:05Z"
-  },
-  {
-   "id": "268748a0f8",
-   "series": "ea1d53b15c",
-   "title": "Adachi Luminous Night Festival 2026",
-   "start": "2026-11-28",
-   "end": "2026-12-25",
-   "dates": "Nov 28–Dec 25",
-   "region": "ADACHI",
-   "category": "COMMUNITY",
-   "url": "https://www.gotokyo.org/en/spot/ev123/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev123/images/ev123_main_450_gd10073.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-28",
-    "end": "2026-12-26",
-    "notes": "https://www.gotokyo.org/en/spot/ev123/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "d36efd1219",
@@ -1111,35 +362,6 @@
    "firstSeen": "2026-11-12T18:59:59Z"
   },
   {
-   "id": "211572de44",
-   "series": "69746b1515",
-   "title": "The Holiday Scene Christmas Market in Shinjuku",
-   "start": "2026-12-01",
-   "end": "2026-12-25",
-   "dates": "Dec 1–25",
-   "place": "Shinjuku",
-   "placeLines": "Shinjuku",
-   "region": "SHINJUKU",
-   "category": "NIGHT_MARKET",
-   "cost": "¥500 – ¥1,000",
-   "free": false,
-   "summary": "A movie-themed Christmas market on a rooftop right above Shinjuku Station.",
-   "url": "https://tokyocheapo.com/events/the-holiday-scene-christmas-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/holiday-scene-christmas-market-santa-mural-docomo-tower-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shinjuku",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-01",
-    "end": "2026-12-26",
-    "notes": "A movie-themed Christmas market on a rooftop right above Shinjuku Station.\n\nhttps://tokyocheapo.com/events/the-holiday-scene-christmas-market/"
-   },
-   "firstSeen": "2026-12-02T09:09:02Z"
-  },
-  {
    "id": "1ab72edb6c",
    "series": "3e83c76df0",
    "title": "Omotesando Illumination",
@@ -1173,39 +395,6 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 3,
    "changed": "2026-11-16T21:06:45Z"
-  },
-  {
-   "id": "ff4a25d2ea",
-   "series": "bf97755423",
-   "title": "Garlic Christmas at Okubo Park",
-   "start": "2026-12-02",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1260,
-   "dates": "Dec 2–25",
-   "time": "11 AM–9 PM",
-   "place": "Okubo",
-   "placeLines": "Okubo",
-   "region": "SHINJUKU",
-   "category": "FOOD",
-   "cost": "Free",
-   "free": true,
-   "summary": "It’s objectively true that everyone loves garlic and everyone loves Christmas.",
-   "description": "It’s objectively true that everyone loves garlic and everyone loves Christmas. So when you put the two together, it’s going to be delicious. What to expect It’s not huge, but ...",
-   "url": "https://tokyocheapo.com/events/garlic-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/garlic-christmas-okubo-park-christmas-tree-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Okubo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-02",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–9 PM\n\nIt’s objectively true that everyone loves garlic and everyone loves Christmas.\n\nhttps://tokyocheapo.com/events/garlic-christmas/"
-   },
-   "firstSeen": "2026-12-10T01:35:39Z"
   },
   {
    "id": "af86afdf50",
@@ -1425,40 +614,6 @@
    "firstSeen": "2026-11-11T17:49:00Z"
   },
   {
-   "id": "7822df85c1",
-   "series": "d587bd6a6c",
-   "title": "Keyaki Hiroba Christmas Market",
-   "start": "2026-12-11",
-   "end": "2026-12-25",
-   "startMinute": 720,
-   "endMinute": 1260,
-   "dates": "Dec 11–25",
-   "time": "12–9 PM",
-   "place": "Saitama City",
-   "placeLines": "Saitama City",
-   "region": "FARTHER",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "This Saitama Christmas market is just 40 minutes from Shinjuku Station.",
-   "url": "https://tokyocheapo.com/events/tama-ari-town-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/sub21-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Saitama City",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-11",
-    "end": "2026-12-26",
-    "notes": "Hours: 12–9 PM\n\nThis Saitama Christmas market is just 40 minutes from Shinjuku Station.\n\nhttps://tokyocheapo.com/events/tama-ari-town-christmas/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
-  },
-  {
    "id": "2c1fd45f5d",
    "series": "525bc96c44",
    "title": "Shibuya Blue Cave Illumination",
@@ -1492,38 +647,6 @@
    "firstSeen": "2026-11-04T21:05:06Z",
    "revision": 2,
    "changed": "2026-12-02T09:09:02Z"
-  },
-  {
-   "id": "c9197a3671",
-   "series": "dfcf8dbb3b",
-   "title": "Pieroth Wine Experience Christmas at Tokyo Midtown Hibiya",
-   "start": "2026-12-12",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1260,
-   "dates": "Dec 12–25",
-   "time": "11 AM–9 PM",
-   "place": "Hibiya",
-   "placeLines": "Hibiya",
-   "region": "CHIYODA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Free tastings of 50-plus wines at Tokyo Midtown Hibiya in the run-up to Christmas.",
-   "url": "https://tokyocheapo.com/events/world-wine-festival-winter/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2022/11/wine-tasting-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Hibiya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–9 PM\n\nFree tastings of 50-plus wines at Tokyo Midtown Hibiya in the run-up to Christmas.\n\nhttps://tokyocheapo.com/events/world-wine-festival-winter/"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
    "id": "6ad38589ea",
@@ -1561,39 +684,6 @@
    "changed": "2026-12-10T01:35:39Z"
   },
   {
-   "id": "a0eca885aa",
-   "series": "4df0b4d4f4",
-   "title": "Tachikawa Winter Market",
-   "start": "2026-12-13",
-   "end": "2026-12-25",
-   "startMinute": 900,
-   "endMinute": 1260,
-   "dates": "Dec 13–25",
-   "time": "3–9 PM",
-   "place": "Tachikawa Sunsun Road",
-   "placeLines": "Tachikawa Sunsun Road\nSun Sun Rd, Tachikawa, Tokyo",
-   "region": "TAMA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Tachikawa Winter Market will have a variety of food trucks, a shopping marche and live music around Sunsun Road, surrounded by lights.",
-   "description": "The Tachikawa Winter Market will have a variety of food trucks, a shopping marche and live music around Sunsun Road, surrounded by lights. Market only open on select days",
-   "url": "https://www.tokyoweekender.com/event/tachikawa-winter-market/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/10/2026-market-2.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Tachikawa Sunsun Road, Sun Sun Rd, Tachikawa, Tokyo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-13",
-    "end": "2026-12-26",
-    "notes": "Hours: 3–9 PM\n\nThe Tachikawa Winter Market will have a variety of food trucks, a shopping marche and live music around Sunsun Road, surrounded by lights.\n\nhttps://www.tokyoweekender.com/event/tachikawa-winter-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
    "id": "1a22c7a234",
    "series": "92acb9e759",
    "title": "Setagaya Boro-ichi (Flea Market)",
@@ -1625,100 +715,6 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 2,
    "changed": "2026-12-16T20:21:26Z"
-  },
-  {
-   "id": "0caac4e8ea",
-   "series": "6be444d363",
-   "title": "Pop Mart Holiday Pop Up: Wishes Come True",
-   "start": "2026-12-16",
-   "end": "2026-12-25",
-   "startMinute": 660,
-   "endMinute": 1260,
-   "dates": "Dec 16–25",
-   "time": "11 AM–9 PM",
-   "place": "Hills Café/Space",
-   "placeLines": "Hills Café/Space\nHills Cafe / Space",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Pop Mart, the brand known for popular characters like Labubu and Molly, will host a festive pop-up event with a wish-granting post office.",
-   "description": "Pop Mart, the brand known for popular characters like Labubu and Molly, will host a festive pop-up event with a wish-granting post office. Twinkle Twinkle tree (December 7-December 25)lighting hours: 5:00 p.m. - 10:00 p.m.",
-   "url": "https://www.tokyoweekender.com/event/pop-mart-holiday-pop-up-wishes-come-true/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/main-2.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Hills Café/Space, Hills Cafe / Space, Tokyo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-16",
-    "end": "2026-12-26",
-    "notes": "Hours: 11 AM–9 PM\n\nPop Mart, the brand known for popular characters like Labubu and Molly, will host a festive pop-up event with a wish-granting post office.\n\nhttps://www.tokyoweekender.com/event/pop-mart-holiday-pop-up-wishes-come-true/"
-   },
-   "firstSeen": "2026-12-18T16:51:14Z"
-  },
-  {
-   "id": "f2085eecef",
-   "series": "f59d80760f",
-   "title": "Omohara Christmas Illuminations",
-   "start": "2026-12-16",
-   "end": "2026-12-25",
-   "startMinute": 1050,
-   "endMinute": 1350,
-   "dates": "Dec 16–25",
-   "time": "5:30–10:30 PM",
-   "place": "Harajuku",
-   "placeLines": "Harajuku",
-   "region": "SHIBUYA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Tokyu Plaza Omotesando's rooftop forest goes green for Christmas.",
-   "url": "https://tokyocheapo.com/events/omohara-christmas-illuminations/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/omohara-green-xmas-2026-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Harajuku",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-16",
-    "end": "2026-12-26",
-    "notes": "Hours: 5:30–10:30 PM\n\nTokyu Plaza Omotesando's rooftop forest goes green for Christmas.\n\nhttps://tokyocheapo.com/events/omohara-christmas-illuminations/"
-   },
-   "firstSeen": "2026-12-08T00:36:54Z"
-  },
-  {
-   "id": "f17048a0b0",
-   "series": "54061f62cd",
-   "title": "Christmas at Miyashita Park 2026: Merry Kawaii X’mas and Care Bears",
-   "start": "2026-12-18",
-   "end": "2026-12-25",
-   "dates": "Dec 18–25",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Kawaii Lab's free forest of Christmas trees on the Miyashita Park rooftop in Shibuya, December 18 to 25, plus Care Bears decorations and menus around the mall.",
-   "url": "https://tokyocheapo.com/events/miyashita-christmas-park/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/merry-kawaii-xmas-miyashita-park-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-18",
-    "end": "2026-12-26",
-    "notes": "Kawaii Lab's free forest of Christmas trees on the Miyashita Park rooftop in Shibuya, December 18 to 25, plus Care Bears decorations and menus around the mall.\n\nhttps://tokyocheapo.com/events/miyashita-christmas-park/"
-   },
-   "firstSeen": "2026-12-11T04:30:49Z"
   },
   {
    "id": "5e3cd04b5f",
@@ -5893,6 +4889,30 @@
     "notes": "Check out the Golden Dragon Dance at the popular Sensoji Temple.\n\nhttps://tokyocheapo.com/events/golden-dragon-dance/"
    },
    "firstSeen": "2026-12-23T17:59:06Z"
+  },
+  {
+   "id": "6d7ee46380",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "dates": "Sat, Mar 20",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-20",
+    "end": "2027-03-21",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-25T17:51:37Z"
   },
   {
    "id": "120883b190",
