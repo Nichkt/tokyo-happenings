@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-25T17:51:37Z",
+ "generatedAt": "2026-12-26T16:54:21Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-26",
- "until": "2027-03-20",
+ "from": "2026-12-27",
+ "until": "2027-03-21",
  "regions": [
   {
    "id": "ADACHI",
@@ -207,7 +207,7 @@
   },
   {
    "name": "GO TOKYO",
-   "events": 12
+   "events": 11
   },
   {
    "name": "Kita City events",
@@ -220,10 +220,6 @@
   {
    "name": "Meguro City events",
    "events": 2
-  },
-  {
-   "name": "Minato City events",
-   "events": 1
   },
   {
    "name": "Setagaya City events",
@@ -239,7 +235,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 89
+   "events": 87
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -487,38 +483,6 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
-  },
-  {
-   "id": "5324a14c28",
-   "series": "798a2c305f",
-   "title": "Odaiba Rainbow Fireworks 2026",
-   "start": "2026-12-05",
-   "end": "2026-12-26",
-   "dates": "Dec 5–26",
-   "place": "Odaiba",
-   "placeLines": "Odaiba",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Odaiba Rainbow Fireworks is a rare winter fireworks event held every Saturday in December.",
-   "url": "https://www.gotokyo.org/en/spot/ev278/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev278/images/ev278_main_450_gd10202.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO",
-    "Tokyo Cheapo"
-   ],
-   "map": "Odaiba",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-27",
-    "notes": "Odaiba Rainbow Fireworks is a rare winter fireworks event held every Saturday in December.\n\nhttps://www.gotokyo.org/en/spot/ev278/index.html"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 2,
-   "changed": "2026-11-17T19:56:05Z"
   },
   {
    "id": "52b33cecbd",
@@ -774,42 +738,6 @@
    "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
-   "id": "fc254e9320",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "startMinute": 525,
-   "endMinute": 855,
-   "dates": "Dec 26–27",
-   "time": "8:45 AM–2:15 PM",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-26",
-    "end": "2026-12-28",
-    "notes": "Hours: 8:45 AM–2:15 PM\n\nOne of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 4,
-   "changed": "2026-12-21T20:20:34Z"
-  },
-  {
    "id": "26f70f33a3",
    "series": "389c98421f",
    "title": "Tenku no Hatsumisora: New Year at Tokyo City View",
@@ -841,71 +769,37 @@
    "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
-   "id": "2306f25576",
-   "series": "06a710f38b",
-   "title": "Petit Play Park",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "startMinute": 810,
-   "endMinute": 930,
-   "dates": "Sat, Dec 26",
-   "time": "1:30–3:30 PM",
-   "place": "Takahashi Korekiyo Memorial Park, Minato",
-   "placeLines": "Takahashi Korekiyo Memorial Park, Minato\n7-3-39 Akasaka, Minato",
-   "region": "MINATO",
-   "category": "COMMUNITY",
+   "id": "fc254e9320",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "dates": "Sun, Dec 27",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
    "cost": "Free",
    "free": true,
-   "kids": true,
-   "summary": "Children can enjoy tree climbing, hammocks, rope games, and picture books brought by the local library.",
-   "url": "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1226korekiyo.html",
-   "image": "https://www.city.minato.tokyo.jp/images/183586/20261204144115.jpg",
-   "imageCredit": "Minato City events",
-   "sources": [
-    "Minato City events"
-   ],
-   "map": "Takahashi Korekiyo Memorial Park, 7-3-39 Akasaka, Minato",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-26T04:30:00Z",
-    "end": "2026-12-26T06:30:00Z",
-    "notes": "Children can enjoy tree climbing, hammocks, rope games, and picture books brought by the local library.\n\nhttps://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1226korekiyo.html"
-   },
-   "firstSeen": "2026-12-08T00:36:54Z"
-  },
-  {
-   "id": "df0a076965",
-   "series": "43998f76f8",
-   "title": "Candlelight: A Night of Christmas Classics",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "startMinute": 1050,
-   "endMinute": 1110,
-   "dates": "Sat, Dec 26",
-   "time": "5:30–6:30 PM",
-   "place": "Ginza",
-   "placeLines": "Ginza",
-   "region": "CHUO",
-   "category": "SEASONAL",
-   "cost": "¥5,350 – ¥9,800",
-   "free": false,
-   "summary": "Beat the Christmas chill with the classic sounds of Santa Claus.",
-   "url": "https://tokyocheapo.com/events/candlelight-a-night-of-christmas-classics/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/10/candlelight-concert-362x193.jpg",
+   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
+   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
+   "url": "https://trx.jp/en/schejule",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
    "imageCredit": "Tokyo Cheapo",
    "sources": [
+    "Tokyo Recycle Movement flea markets",
     "Tokyo Cheapo"
    ],
-   "map": "Ginza",
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "calendar": {
-    "allDay": false,
-    "start": "2026-12-26T08:30:00Z",
-    "end": "2026-12-26T09:30:00Z",
-    "notes": "Beat the Christmas chill with the classic sounds of Santa Claus.\n\nhttps://tokyocheapo.com/events/candlelight-a-night-of-christmas-classics/"
+    "allDay": true,
+    "start": "2026-12-27",
+    "end": "2026-12-28",
+    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
    },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
+   "firstSeen": "2026-11-04T21:05:06Z",
+   "revision": 5,
+   "changed": "2026-12-26T16:54:21Z"
   },
   {
    "id": "a855bb7953",
@@ -4895,8 +4789,8 @@
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
    "start": "2027-03-20",
-   "end": "2027-03-20",
-   "dates": "Sat, Mar 20",
+   "end": "2027-03-21",
+   "dates": "Mar 20–21",
    "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
    "region": "SHINAGAWA",
@@ -4909,10 +4803,12 @@
    "calendar": {
     "allDay": true,
     "start": "2027-03-20",
-    "end": "2027-03-21",
+    "end": "2027-03-22",
     "notes": "https://trx.jp/en/schejule"
    },
-   "firstSeen": "2026-12-25T17:51:37Z"
+   "firstSeen": "2026-12-25T17:51:37Z",
+   "revision": 1,
+   "changed": "2026-12-26T16:54:21Z"
   },
   {
    "id": "120883b190",
