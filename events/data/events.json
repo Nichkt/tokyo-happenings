@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-26T16:54:21Z",
+ "generatedAt": "2026-12-27T17:28:48Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-27",
- "until": "2027-03-21",
+ "from": "2026-12-28",
+ "until": "2027-03-22",
  "regions": [
   {
    "id": "ADACHI",
@@ -219,7 +219,7 @@
   },
   {
    "name": "Meguro City events",
-   "events": 2
+   "events": 1
   },
   {
    "name": "Setagaya City events",
@@ -235,27 +235,19 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 87
+   "events": 80
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 24
+   "events": 23
   },
   {
    "name": "Tokyo Weekender",
-   "events": 11
+   "events": 9
   },
   {
    "name": "Toshima City events",
    "events": 3
-  },
-  {
-   "name": "Ueno Park events",
-   "events": 1
-  },
-  {
-   "name": "Yoyogi Park Events & Festivals",
-   "events": 1
   }
  ],
  "events": [
@@ -358,14 +350,14 @@
    "firstSeen": "2026-11-12T18:59:59Z"
   },
   {
-   "id": "1ab72edb6c",
-   "series": "3e83c76df0",
-   "title": "Omotesando Illumination",
+   "id": "b9dc3ee854",
+   "series": "13b47acc15",
+   "title": "Omotesando Dior Christmas Illumination",
    "start": "2026-12-01",
-   "end": "2026-12-27",
+   "end": "2027-01-27",
    "startMinute": 1020,
    "endMinute": 1320,
-   "dates": "Dec 1–27",
+   "dates": "Dec 1–Jan 27",
    "time": "5–10 PM",
    "place": "Between Jingumae Intersection and Omotesando Intersection",
    "placeLines": "Between Jingumae Intersection and Omotesando Intersection\nOmote-Sando Ave, Tokyo",
@@ -373,49 +365,21 @@
    "category": "SEASONAL",
    "cost": "Free",
    "free": true,
-   "summary": "Walking in a winter wonderland indeed, this stretch of Omotesando's busy street lit up will have you feeling Christmassy in no time.",
-   "url": "https://tokyocheapo.com/events/omotesando-illuminations/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2018/11/Omotesando-Illuminations-istock-wnmkm-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
+   "summary": "The Omotesando Illumination offers a sophisticated light-lit walk along Omotesando Avenue, featuring over 900,000 lights.",
+   "url": "https://www.tokyoweekender.com/event/omotesando-christmas-illumination/",
+   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/11/illuminations-2025-omotesando.jpg",
+   "imageCredit": "Tokyo Weekender",
    "sources": [
-    "Tokyo Cheapo",
     "Tokyo Weekender"
    ],
    "map": "Between Jingumae Intersection and Omotesando Intersection, Omote-Sando Ave, Tokyo",
    "calendar": {
     "allDay": true,
     "start": "2026-12-01",
-    "end": "2026-12-28",
-    "notes": "Hours: 5–10 PM\n\nWalking in a winter wonderland indeed, this stretch of Omotesando's busy street lit up will have you feeling Christmassy in no time.\n\nhttps://tokyocheapo.com/events/omotesando-illuminations/"
+    "end": "2027-01-28",
+    "notes": "Hours: 5–10 PM\n\nThe Omotesando Illumination offers a sophisticated light-lit walk along Omotesando Avenue, featuring over 900,000 lights.\n\nhttps://www.tokyoweekender.com/event/omotesando-christmas-illumination/"
    },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 3,
-   "changed": "2026-11-16T21:06:45Z"
-  },
-  {
-   "id": "af86afdf50",
-   "series": "fcbc5a5ee4",
-   "title": "Meet Your Art Festival Annex",
-   "start": "2026-12-04",
-   "end": "2026-12-27",
-   "dates": "Dec 4–27",
-   "region": "SHIBUYA",
-   "category": "ARTS",
-   "url": "https://www.yoyogipark.info/2026/meet-your-art-festival-annex-yoyogi-park-2026/",
-   "image": "https://www.yoyogipark.info/wp-content/uploads/2026/09/image-150x150.png",
-   "imageCredit": "Yoyogi Park Events & Festivals",
-   "sources": [
-    "Yoyogi Park Events & Festivals"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-28",
-    "notes": "https://www.yoyogipark.info/2026/meet-your-art-festival-annex-yoyogi-park-2026/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
+   "firstSeen": "2026-12-27T17:28:48Z"
   },
   {
    "id": "b88821a672",
@@ -485,169 +449,6 @@
    "changed": "2026-11-05T01:31:53Z"
   },
   {
-   "id": "52b33cecbd",
-   "series": "51fe8c50b6",
-   "title": "Sylvanian Families Winter Market Shining Holiday Wishes",
-   "start": "2026-12-05",
-   "end": "2026-12-27",
-   "startMinute": 660,
-   "endMinute": 1140,
-   "dates": "Dec 5–27",
-   "time": "11 AM–7 PM",
-   "place": "Azabudai Hills Gallery Space (Garden Plaza A)",
-   "placeLines": "Azabudai Hills Gallery Space (Garden Plaza A)\nAzabudai Hills Garden Plaza A",
-   "region": "MINATO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Azabudai Hills will host a pop-up winter market featuring Sylvanian Families with photo spots, original goods and a limited-time cafe menu.",
-   "description": "Azabudai Hills will host a pop-up winter market featuring Sylvanian Families with photo spots, original goods and a limited-time cafe menu. Azabudai Hills Gallery Cafe: 10:00 a.m. to 8:00 p.m. (last order for drinks at 7:30 p.m.)",
-   "url": "https://www.tokyoweekender.com/event/sylvanian-families-winter-market-shining-holiday-wishes/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/20261205_0472_pic_01.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Azabudai Hills Gallery Space (Garden Plaza A), Azabudai Hills Garden Plaza A, Tokyo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-28",
-    "notes": "Hours: 11 AM–7 PM\n\nAzabudai Hills will host a pop-up winter market featuring Sylvanian Families with photo spots, original goods and a limited-time cafe menu.\n\nhttps://www.tokyoweekender.com/event/sylvanian-families-winter-market-shining-holiday-wishes/"
-   },
-   "firstSeen": "2026-12-18T16:51:14Z"
-  },
-  {
-   "id": "0b6207784f",
-   "series": "dc9064c630",
-   "title": "Hanayashiki Christmas",
-   "start": "2026-12-05",
-   "end": "2026-12-27",
-   "startMinute": 780,
-   "dates": "Dec 5–27",
-   "time": "1 PM",
-   "place": "Asakusa",
-   "placeLines": "Asakusa",
-   "region": "TAITO",
-   "category": "SEASONAL",
-   "cost": "¥1,600 (at the door)",
-   "free": false,
-   "summary": "Dance along to Christmas songs at the retro Asakusa amusement park.",
-   "url": "https://tokyocheapo.com/events/hanayashiki-christmas/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/11/GettyImages-1175684792-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Asakusa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-05",
-    "end": "2026-12-28",
-    "notes": "Hours: 1 PM\n\nDance along to Christmas songs at the retro Asakusa amusement park.\n\nhttps://tokyocheapo.com/events/hanayashiki-christmas/"
-   },
-   "firstSeen": "2026-12-03T13:35:54Z"
-  },
-  {
-   "id": "59ae33f602",
-   "series": "82f1829c5d",
-   "title": "Furusato Tokyo Ouen Festival (Christmas Market)",
-   "start": "2026-12-11",
-   "end": "2026-12-27",
-   "dates": "Dec 11–27",
-   "place": "Yoyogi",
-   "placeLines": "Yoyogi",
-   "region": "SHIBUYA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "A winter market promoting Japan's hometown tax program.",
-   "url": "https://tokyocheapo.com/events/furusato-tokyo-ouen-festival-christmas-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/11/yoyogi-park-autumn-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Yoyogi",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-11",
-    "end": "2026-12-28",
-    "notes": "A winter market promoting Japan's hometown tax program.\n\nhttps://tokyocheapo.com/events/furusato-tokyo-ouen-festival-christmas-market/"
-   },
-   "firstSeen": "2026-11-11T17:49:00Z"
-  },
-  {
-   "id": "2c1fd45f5d",
-   "series": "525bc96c44",
-   "title": "Shibuya Blue Cave Illumination",
-   "start": "2026-12-11",
-   "end": "2026-12-27",
-   "startMinute": 1020,
-   "endMinute": 1320,
-   "dates": "Dec 11–27",
-   "time": "5–10 PM",
-   "place": "Shibuya Koen Dori",
-   "placeLines": "Shibuya Koen Dori",
-   "region": "SHIBUYA",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "This popular illumination creates an immersive \"blue cave\" experience by covering a street near Yoyogi Park with hundreds of thousands of dazzling blu",
-   "url": "https://www.tokyoweekender.com/event/shibuya-blue-cave-illumination/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/11/illuminations-2025-blue-cave.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender",
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya Koen Dori",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-11",
-    "end": "2026-12-28",
-    "notes": "Hours: 5–10 PM\n\nThis popular illumination creates an immersive \"blue cave\" experience by covering a street near Yoyogi Park with hundreds of thousands of dazzling blu\n\nhttps://www.tokyoweekender.com/event/shibuya-blue-cave-illumination/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-12-02T09:09:02Z"
-  },
-  {
-   "id": "6ad38589ea",
-   "series": "8aea19abab",
-   "title": "Starlight Illumination at Shinrin Koen",
-   "start": "2026-12-12",
-   "end": "2026-12-27",
-   "startMinute": 960,
-   "endMinute": 1230,
-   "dates": "Dec 12–27",
-   "time": "4–8:30 PM",
-   "place": "Kumagaya",
-   "placeLines": "Kumagaya",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "¥450 (at the door)",
-   "free": false,
-   "summary": "550,000 bulbs strung through the trees of Saitama’s huge national park.",
-   "description": "550,000 bulbs strung through the trees of Saitama’s huge national park. What to expect Light and Forest Story runs in three chapters at Musashi Kyuryo National Government Park, starting ...",
-   "url": "https://tokyocheapo.com/events/shinrin-koen-starlight-illumination/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/shinrin-koen-starlight-illumination-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Kumagaya",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-12",
-    "end": "2026-12-28",
-    "notes": "Hours: 4–8:30 PM\n\n550,000 bulbs strung through the trees of Saitama’s huge national park.\n\nhttps://tokyocheapo.com/events/shinrin-koen-starlight-illumination/"
-   },
-   "firstSeen": "2026-12-08T00:36:54Z",
-   "revision": 1,
-   "changed": "2026-12-10T01:35:39Z"
-  },
-  {
    "id": "1a22c7a234",
    "series": "92acb9e759",
    "title": "Setagaya Boro-ichi (Flea Market)",
@@ -711,33 +512,6 @@
    "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
-   "id": "9c36dbca1f",
-   "series": "8b533afa96",
-   "title": "World Christmas Festival",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "dates": "Dec 26–27",
-   "place": "Ueno Park, Taito",
-   "placeLines": "Ueno Park, Taito",
-   "region": "TAITO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Celebrate the holiday season with international food and festive goods from around the world.",
-   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
-   "sources": [
-    "Ueno Park events"
-   ],
-   "map": "Ueno Park, Taito",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-26",
-    "end": "2026-12-28",
-    "notes": "Celebrate the holiday season with international food and festive goods from around the world.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
    "id": "26f70f33a3",
    "series": "389c98421f",
    "title": "Tenku no Hatsumisora: New Year at Tokyo City View",
@@ -767,104 +541,6 @@
     "notes": "Hours: 10 AM–10 PM\n\nA giant sheep in calligraphy, New Year drinks and a first-sunrise viewing 250 meters above Roppongi.\n\nhttps://tokyocheapo.com/events/tokyo-city-view-new-year/"
    },
    "firstSeen": "2026-12-08T00:36:54Z"
-  },
-  {
-   "id": "fc254e9320",
-   "series": "4d79464ba6",
-   "title": "Ohi Racecourse Tokyo City Flea Market",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "dates": "Sun, Dec 27",
-   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "region": "SHINAGAWA",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.",
-   "description": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps. Feel free to haggle while you hunt, it's all part of the appeal ...",
-   "url": "https://trx.jp/en/schejule",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/08/ohi-racecourse-fleamarket-outdoors-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Recycle Movement flea markets",
-    "Tokyo Cheapo"
-   ],
-   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-27",
-    "end": "2026-12-28",
-    "notes": "One of the biggest flea markets in Tokyo, there's almost nothing you won't be able to find amongst the rows of stalls and tarps.\n\nhttps://trx.jp/en/schejule"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 5,
-   "changed": "2026-12-26T16:54:21Z"
-  },
-  {
-   "id": "a855bb7953",
-   "series": "d3b0472641",
-   "title": "Tokyo Romantic Flea Market",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "startMinute": 600,
-   "endMinute": 960,
-   "dates": "Sun, Dec 27",
-   "time": "10 AM–4 PM",
-   "place": "Ariake",
-   "placeLines": "Ariake",
-   "region": "KOTO",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Enjoy a sweet stroll around this antique Tokyo Flea Market.",
-   "url": "https://tokyocheapo.com/events/tokyo-romantic-flea-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2019/08/Flea-market-Japan-iStock-530003716-akiyoko-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Ariake",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-27T01:00:00Z",
-    "end": "2026-12-27T07:00:00Z",
-    "notes": "Enjoy a sweet stroll around this antique Tokyo Flea Market.\n\nhttps://tokyocheapo.com/events/tokyo-romantic-flea-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-12-15T08:47:18Z"
-  },
-  {
-   "id": "eb8415c0ce",
-   "series": "740fb1b6bd",
-   "title": "Senzoku Ginkgo Festival",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "startMinute": 660,
-   "endMinute": 900,
-   "dates": "Sun, Dec 27",
-   "time": "11 AM–3 PM",
-   "place": "Senzoku Station Fureai Square, Meguro",
-   "placeLines": "Senzoku Station Fureai Square, Meguro\n2-6-8 Senzoku, Meguro",
-   "region": "MEGURO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "political": true,
-   "summary": "A neighborhood festival featuring a lottery, bingo, quiz rallies, and treats for children.",
-   "url": "https://www.city.meguro.tokyo.jp/sangyoukeizai/event/2026syoutengaiwinterevent.html",
-   "sources": [
-    "Meguro City events"
-   ],
-   "map": "Senzoku Station Fureai Square, 2-6-8 Senzoku, Meguro",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-27T02:00:00Z",
-    "end": "2026-12-27T06:00:00Z",
-    "notes": "A neighborhood festival featuring a lottery, bingo, quiz rallies, and treats for children.\n\nhttps://www.city.meguro.tokyo.jp/sangyoukeizai/event/2026syoutengaiwinterevent.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z"
   },
   {
    "id": "a8b4e6ef73",
