@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf594371fa-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261228T213549Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Japan Hot Cocktail Fair
+LOCATION:Ueno Park\, 5-20 Uenokoen\, Taito
+DESCRIPTION:Warm up with a variety of hot cocktails and winter beverages.\n
+ \nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
+URL:https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6505b6d731-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261228T213549Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:New Year Antique Fair
+LOCATION:Ueno Park\, 5-20 Uenokoen\, Taito
+DESCRIPTION:Browse and purchase a variety of vintage items and antiques at 
+ the park plaza.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/u
+ eno/event
+URL:https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
+END:VEVENT
+END:VCALENDAR

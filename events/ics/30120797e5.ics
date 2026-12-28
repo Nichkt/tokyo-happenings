@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:30120797e5-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261228T213549Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Nikomi and Local Sake Festival
+LOCATION:Ueno Park\, 5-20 Uenokoen\, Taito
+DESCRIPTION:Savor hearty stew dishes paired with local sake drinks.\n\nhttp
+ s://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
+URL:https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event
+END:VEVENT
+END:VCALENDAR

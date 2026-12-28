@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22ab3eba9d-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261228T213549Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:Sakata Sake and Delicacies Fair
+LOCATION:Asukayama Park\, 1-1-3 Oji\, Kita
+DESCRIPTION:Hours: 10 AM–4 PM\n\nEnjoy delicious local sake and regional 
+ food specialties from Sakata City\, Yamagata.\n\nhttps://www.city.kita.lg.
+ jp/parks/1026272/1027262.html
+URL:https://www.city.kita.lg.jp/parks/1026272/1027262.html
+END:VEVENT
+END:VCALENDAR

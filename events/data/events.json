@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-27T17:28:48Z",
+ "generatedAt": "2026-12-28T21:35:49Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-28",
- "until": "2027-03-22",
+ "from": "2026-12-29",
+ "until": "2027-03-23",
  "regions": [
   {
    "id": "ADACHI",
@@ -211,7 +211,7 @@
   },
   {
    "name": "Kita City events",
-   "events": 3
+   "events": 4
   },
   {
    "name": "Machida City sightseeing events",
@@ -235,7 +235,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 80
+   "events": 81
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -248,6 +248,10 @@
   {
    "name": "Toshima City events",
    "events": 3
+  },
+  {
+   "name": "Ueno Park events",
+   "events": 5
   }
  ],
  "events": [
@@ -571,40 +575,6 @@
     "notes": "Grand Nikko Tokyo Bay Maihama will ring in the new year with a variety of special events including a live performances and a countdown.\n\nhttps://www.tokyoweekender.com/event/grand-nikko-tokyo-bay-maihama-countdown-new-year-2026-2027/"
    },
    "firstSeen": "2026-12-18T16:51:14Z"
-  },
-  {
-   "id": "b4e6fc46c8",
-   "series": "960cf8bc65",
-   "title": "Naritasan Kawagoe Betsuin Flea Market",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "startMinute": 360,
-   "endMinute": 840,
-   "dates": "Mon, Dec 28",
-   "time": "6 AM–2 PM",
-   "place": "Kawagoe",
-   "placeLines": "Kawagoe",
-   "region": "FARTHER",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Hunt for bargains in Little Edo.",
-   "url": "https://tokyocheapo.com/events/naritasan-kawagoe-betsuin-flea-market/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/09/GettyImages-2190620219-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Kawagoe",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-27T21:00:00Z",
-    "end": "2026-12-28T05:00:00Z",
-    "notes": "Hunt for bargains in Little Edo.\n\nhttps://tokyocheapo.com/events/naritasan-kawagoe-betsuin-flea-market/"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-12-15T08:47:18Z"
   },
   {
    "id": "7cb89df243",
@@ -1317,6 +1287,33 @@
    "firstSeen": "2026-12-15T08:47:18Z"
   },
   {
+   "id": "6505b6d731",
+   "series": "02760a3d21",
+   "title": "New Year Antique Fair",
+   "start": "2027-01-04",
+   "end": "2027-01-20",
+   "dates": "Jan 4–20",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito\n5-20 Uenokoen, Taito",
+   "region": "TAITO",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Browse and purchase a variety of vintage items and antiques at the park plaza.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, 5-20 Uenokoen, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-04",
+    "end": "2027-01-21",
+    "notes": "Browse and purchase a variety of vintage items and antiques at the park plaza.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
+  },
+  {
    "id": "9b61094ca0",
    "series": "9ca5d3a78d",
    "title": "Keio Ekiben Fair 2027",
@@ -1503,6 +1500,33 @@
    "firstSeen": "2026-11-05T00:00:30Z",
    "revision": 1,
    "changed": "2026-11-05T01:31:53Z"
+  },
+  {
+   "id": "f707a2c3bc",
+   "series": "1f190a6683",
+   "title": "Hiroshima Furusato Festival",
+   "start": "2027-01-08",
+   "end": "2027-01-11",
+   "dates": "Jan 8–11",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito\n5-20 Uenokoen, Taito",
+   "region": "TAITO",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "Taste regional foods and specialties from Hiroshima Prefecture.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, 5-20 Uenokoen, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-08",
+    "end": "2027-01-12",
+    "notes": "Taste regional foods and specialties from Hiroshima Prefecture.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
   },
   {
    "id": "64087f18cf",
@@ -2053,6 +2077,33 @@
    "changed": "2026-12-15T08:47:18Z"
   },
   {
+   "id": "30120797e5",
+   "series": "373ba8c347",
+   "title": "Nikomi and Local Sake Festival",
+   "start": "2027-01-14",
+   "end": "2027-01-17",
+   "dates": "Jan 14–17",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito\n5-20 Uenokoen, Taito",
+   "region": "TAITO",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "Savor hearty stew dishes paired with local sake drinks.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, 5-20 Uenokoen, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-14",
+    "end": "2027-01-18",
+    "notes": "Savor hearty stew dishes paired with local sake drinks.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
+  },
+  {
    "id": "3765aad6fb",
    "series": "fbc56ae635",
    "title": "Daikoku Matsuri Festival",
@@ -2259,6 +2310,38 @@
     "notes": "Enjoy stage performances, concerts, a flea market, and freshly baked goods.\n\nhttps://www.city.meguro.tokyo.jp/koureifukushi/event/hureaikanmatsuri2026.html"
    },
    "firstSeen": "2026-12-14T02:33:15Z"
+  },
+  {
+   "id": "1913ca4c44",
+   "series": "dc8942cc6c",
+   "title": "Koenji Picnic Marche",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "startMinute": 660,
+   "endMinute": 1020,
+   "dates": "Sat, Jan 16",
+   "time": "11 AM–5 PM",
+   "place": "Koenji",
+   "placeLines": "Koenji",
+   "region": "SUGINAMI",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Free monthly market with bread, sweets, coffee and crafts at Flat Sugihachi in Koenji.",
+   "url": "https://tokyocheapo.com/events/koenji-picnic-marche/20270116/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/upload-8-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Koenji",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-16T02:00:00Z",
+    "end": "2027-01-16T08:00:00Z",
+    "notes": "Free monthly market with bread, sweets, coffee and crafts at Flat Sugihachi in Koenji.\n\nhttps://tokyocheapo.com/events/koenji-picnic-marche/20270116/"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
   },
   {
    "id": "191bceb965",
@@ -2533,6 +2616,33 @@
    "firstSeen": "2026-11-16T21:06:45Z"
   },
   {
+   "id": "3b4b47035b",
+   "series": "556a8fab1c",
+   "title": "Nou-Fuku Festa",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "dates": "Jan 23–24",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito\n5-20 Uenokoen, Taito",
+   "region": "TAITO",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "Discover fresh agricultural products and foods produced through agriculture-welfare collaboration.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, 5-20 Uenokoen, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-23",
+    "end": "2027-01-25",
+    "notes": "Discover fresh agricultural products and foods produced through agriculture-welfare collaboration.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
+  },
+  {
    "id": "941f383fd7",
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
@@ -2710,6 +2820,33 @@
     "notes": "Visitors exchange wooden bullfinch carvings to pray for peace and good fortune for the coming year.\n\nhttps://www.city.taito.lg.jp/event/kanko/usokaenosinzi.html"
    },
    "firstSeen": "2026-12-02T09:09:02Z"
+  },
+  {
+   "id": "cf594371fa",
+   "series": "e3c3193c88",
+   "title": "Japan Hot Cocktail Fair",
+   "start": "2027-01-27",
+   "end": "2027-01-31",
+   "dates": "Jan 27–31",
+   "place": "Ueno Park, Taito",
+   "placeLines": "Ueno Park, Taito\n5-20 Uenokoen, Taito",
+   "region": "TAITO",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "Warm up with a variety of hot cocktails and winter beverages.",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event",
+   "sources": [
+    "Ueno Park events"
+   ],
+   "map": "Ueno Park, 5-20 Uenokoen, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-27",
+    "end": "2027-02-01",
+    "notes": "Warm up with a variety of hot cocktails and winter beverages.\n\nhttps://www.kensetsu.metro.tokyo.lg.jp/jimusho/toubuk/ueno/event"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
   },
   {
    "id": "15989b4cc7",
@@ -3333,6 +3470,38 @@
     "notes": "Hours: 9 AM–5 PM\n\nThe plum festival at Mukojima-Hyakkaen Gardens has traditional shows (incl.\n\nhttps://tokyocheapo.com/events/mukojima-hyakkaen-plum-festival/"
    },
    "firstSeen": "2026-12-15T08:47:18Z"
+  },
+  {
+   "id": "22ab3eba9d",
+   "series": "2c8ccf28cb",
+   "title": "Sakata Sake and Delicacies Fair",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Feb 6–7",
+   "time": "10 AM–4 PM",
+   "place": "Asukayama Park, Kita",
+   "placeLines": "Asukayama Park, Kita\n1-1-3 Oji, Kita",
+   "region": "KITA",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy delicious local sake and regional food specialties from Sakata City, Yamagata.",
+   "url": "https://www.city.kita.lg.jp/parks/1026272/1027262.html",
+   "image": "https://www.city.kita.lg.jp/_res/projects/default_project/_page_/001/027/262/chirashi.png",
+   "imageCredit": "Kita City events",
+   "sources": [
+    "Kita City events"
+   ],
+   "map": "Asukayama Park, 1-1-3 Oji, Kita",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-02-06",
+    "end": "2027-02-08",
+    "notes": "Hours: 10 AM–4 PM\n\nEnjoy delicious local sake and regional food specialties from Sakata City, Yamagata.\n\nhttps://www.city.kita.lg.jp/parks/1026272/1027262.html"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
   },
   {
    "id": "c82611909a",
@@ -3984,6 +4153,38 @@
     "notes": "Hours: 10 AM–5 PM\n\nA unique festival to celebrate Hina Matsuri, from a town known for its Hina dolls.\n\nhttps://tokyocheapo.com/events/iwatsuki-hina-doll-festival/"
    },
    "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
+   "id": "a287256beb",
+   "series": "dc8942cc6c",
+   "title": "Koenji Picnic Marche",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "startMinute": 660,
+   "endMinute": 1020,
+   "dates": "Sat, Feb 20",
+   "time": "11 AM–5 PM",
+   "place": "Koenji",
+   "placeLines": "Koenji",
+   "region": "SUGINAMI",
+   "category": "NIGHT_MARKET",
+   "cost": "Free",
+   "free": true,
+   "summary": "Free monthly market with bread, sweets, coffee and crafts at Flat Sugihachi in Koenji.",
+   "url": "https://tokyocheapo.com/events/koenji-picnic-marche/20270220/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/10/upload-8-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Koenji",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-20T02:00:00Z",
+    "end": "2027-02-20T08:00:00Z",
+    "notes": "Free monthly market with bread, sweets, coffee and crafts at Flat Sugihachi in Koenji.\n\nhttps://tokyocheapo.com/events/koenji-picnic-marche/20270220/"
+   },
+   "firstSeen": "2026-12-28T21:35:49Z"
   },
   {
    "id": "ce6d960b0b",
