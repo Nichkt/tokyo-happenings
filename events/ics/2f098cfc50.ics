@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2f098cfc50-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261229T185708Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:The World of Hagoita: Yoshiko Minamikawa’s Decorative New Year Pa
+ ddles
+LOCATION:Shibamata
+DESCRIPTION:Hours: 9 AM–6 PM\n\nFree exhibition of Edo-style hagoita\, or
+ nate New Year paddles decorated with padded fabric pictures\, by Katsushik
+ a artisan Yoshiko Minamikawa.\n\nhttps://tokyocheapo.com/events/the-world-
+ of-hagoita-yoshiko-minamikawas-decorative-new-year-paddles/
+URL:https://tokyocheapo.com/events/the-world-of-hagoita-yoshiko-minamikawas
+ -decorative-new-year-paddles/
+END:VEVENT
+END:VCALENDAR

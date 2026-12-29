@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-28T21:35:49Z",
+ "generatedAt": "2026-12-29T18:57:08Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-29",
- "until": "2027-03-23",
+ "from": "2026-12-30",
+ "until": "2027-03-24",
  "regions": [
   {
    "id": "ADACHI",
@@ -235,11 +235,11 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 81
+   "events": 82
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 23
+   "events": 25
   },
   {
    "name": "Tokyo Weekender",
@@ -545,6 +545,38 @@
     "notes": "Hours: 10 AM–10 PM\n\nA giant sheep in calligraphy, New Year drinks and a first-sunrise viewing 250 meters above Roppongi.\n\nhttps://tokyocheapo.com/events/tokyo-city-view-new-year/"
    },
    "firstSeen": "2026-12-08T00:36:54Z"
+  },
+  {
+   "id": "2f098cfc50",
+   "series": "cf27da3fc2",
+   "title": "The World of Hagoita: Yoshiko Minamikawa’s Decorative New Year Paddles",
+   "start": "2026-12-27",
+   "end": "2027-01-24",
+   "startMinute": 540,
+   "endMinute": 1080,
+   "dates": "Dec 27–Jan 24",
+   "time": "9 AM–6 PM",
+   "place": "Shibamata",
+   "placeLines": "Shibamata",
+   "region": "KATSUSHIKA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Free exhibition of Edo-style hagoita, ornate New Year paddles decorated with padded fabric pictures, by Katsushika artisan Yoshiko Minamikawa.",
+   "url": "https://tokyocheapo.com/events/the-world-of-hagoita-yoshiko-minamikawas-decorative-new-year-paddles/",
+   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/upload-5-362x193.jpg",
+   "imageCredit": "Tokyo Cheapo",
+   "sources": [
+    "Tokyo Cheapo"
+   ],
+   "map": "Shibamata",
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-27",
+    "end": "2027-01-25",
+    "notes": "Hours: 9 AM–6 PM\n\nFree exhibition of Edo-style hagoita, ornate New Year paddles decorated with padded fabric pictures, by Katsushika artisan Yoshiko Minamikawa.\n\nhttps://tokyocheapo.com/events/the-world-of-hagoita-yoshiko-minamikawas-decorative-new-year-paddles/"
+   },
+   "firstSeen": "2026-12-29T18:57:08Z"
   },
   {
    "id": "a8b4e6ef73",
@@ -4662,6 +4694,30 @@
    "firstSeen": "2026-12-23T17:59:06Z"
   },
   {
+   "id": "ad82221dd3",
+   "series": "2874187612",
+   "title": "MOTTAINAI Flea Market at Nakano Central Park",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "dates": "Mar 20–21",
+   "place": "Nakano Central Park, Nakano Ward",
+   "placeLines": "Nakano Central Park, Nakano Ward",
+   "region": "NAKANO",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Nakano Central Park, Nakano Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-20",
+    "end": "2027-03-22",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-29T18:57:08Z"
+  },
+  {
    "id": "6d7ee46380",
    "series": "4d79464ba6",
    "title": "Ohi Racecourse Tokyo City Flea Market",
@@ -4686,6 +4742,30 @@
    "firstSeen": "2026-12-25T17:51:37Z",
    "revision": 1,
    "changed": "2026-12-26T16:54:21Z"
+  },
+  {
+   "id": "85a9294742",
+   "series": "80cc00ba85",
+   "title": "Todoroki Green Space Flea Market",
+   "start": "2027-03-22",
+   "end": "2027-03-22",
+   "dates": "Mon, Mar 22",
+   "place": "Todoroki Green Space Flea Market, Kawasaki City",
+   "placeLines": "Todoroki Green Space Flea Market, Kawasaki City",
+   "region": "FARTHER",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Todoroki Green Space Flea Market, Kawasaki City",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-22",
+    "end": "2027-03-23",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2026-12-29T18:57:08Z"
   },
   {
    "id": "120883b190",
