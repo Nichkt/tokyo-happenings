@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-29T18:57:08Z",
+ "generatedAt": "2026-12-30T18:34:12Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-30",
- "until": "2027-03-24",
+ "from": "2026-12-31",
+ "until": "2027-03-25",
  "regions": [
   {
    "id": "ADACHI",
@@ -235,7 +235,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 82
+   "events": 81
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -417,40 +417,6 @@
     "notes": "Hours: 5–10 PM\n\nSee the famous cherry blossom view of Meguro River in winter — well, sort of.\n\nhttps://www.gotokyo.org/en/spot/ev125/index.html"
    },
    "firstSeen": "2026-11-17T19:56:05Z"
-  },
-  {
-   "id": "db3d703c57",
-   "series": "a89e9d55e5",
-   "title": "Yokohama Winter Illuminations (Yorunoyo)",
-   "start": "2026-12-04",
-   "end": "2026-12-30",
-   "startMinute": 1020,
-   "endMinute": 1265,
-   "dates": "Dec 4–30",
-   "time": "5–9:05 PM",
-   "place": "Yokohama",
-   "placeLines": "Yokohama",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Yokohama's waters come to life with these uniquely breathtaking illuminations.",
-   "url": "https://tokyocheapo.com/events/yokohama-winter-illumination/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2025/10/main-8-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Yokohama",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-04",
-    "end": "2026-12-31",
-    "notes": "Hours: 5–9:05 PM\n\nYokohama's waters come to life with these uniquely breathtaking illuminations.\n\nhttps://tokyocheapo.com/events/yokohama-winter-illumination/"
-   },
-   "firstSeen": "2026-11-05T00:00:30Z",
-   "revision": 1,
-   "changed": "2026-11-05T01:31:53Z"
   },
   {
    "id": "1a22c7a234",
