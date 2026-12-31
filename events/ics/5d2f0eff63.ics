@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5d2f0eff63-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261231T185354Z
+SEQUENCE:0
+DTSTART:20270130T010000Z
+DTEND:20270130T040000Z
+SUMMARY:Sumin Children's Festival
+LOCATION:Sumiyoshi Cultural Center\, 1-61 Sumiyoshicho\, Fuchu
+DESCRIPTION:Children can enjoy science experiments\, games\, puppet shows\,
+  and snack booths.\n\nhttps://www.city.fuchu.tokyo.jp/bunka/bunkacenter/su
+ miyoshi/suminnkodomomaturi.html
+URL:https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/sumiyoshi/suminnkodom
+ omaturi.html
+END:VEVENT
+END:VCALENDAR

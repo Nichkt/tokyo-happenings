@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:30140659e0-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261231T185354Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Komatsuna Gourmet Stamp Rally
+LOCATION:Participating shops across Edogawa City
+DESCRIPTION:Visit local restaurants and shops featuring Edogawa's signature
+  komatsuna greens to win prizes in a stamp rally.\n\nhttps://www.city.edog
+ awa.tokyo.jp/event/komatsunastamp202627.html
+URL:https://www.city.edogawa.tokyo.jp/event/komatsunastamp202627.html
+END:VEVENT
+END:VCALENDAR

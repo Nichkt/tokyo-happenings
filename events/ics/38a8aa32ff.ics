@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Tokyo Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:38a8aa32ff-tokyo-happenings@nichkt.github.io
+DTSTAMP:20261231T185354Z
+SEQUENCE:0
+DTSTART:20270130T043000Z
+DTEND:20270130T053000Z
+SUMMARY:Setsubun Gathering
+LOCATION:Musashidai Cultural Center\, 2-2 Musashidai\, Fuchu
+DESCRIPTION:Visitors can make ogre masks and participate in traditional bea
+ n-throwing festivities.\n\nhttps://www.city.fuchu.tokyo.jp/bunka/bunkacent
+ er/musashidai/setsubunnnotsudoimusashidai.html
+URL:https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/setsubunnn
+ otsudoimusashidai.html
+END:VEVENT
+END:VCALENDAR

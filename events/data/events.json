@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-30T18:34:12Z",
+ "generatedAt": "2026-12-31T18:53:54Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2026-12-31",
- "until": "2027-03-25",
+ "from": "2027-01-01",
+ "until": "2027-03-26",
  "regions": [
   {
    "id": "ADACHI",
@@ -199,11 +199,11 @@
   },
   {
    "name": "Edogawa City events",
-   "events": 1
+   "events": 2
   },
   {
    "name": "Fuchu City events",
-   "events": 1
+   "events": 4
   },
   {
    "name": "GO TOKYO",
@@ -215,7 +215,7 @@
   },
   {
    "name": "Machida City sightseeing events",
-   "events": 3
+   "events": 5
   },
   {
    "name": "Meguro City events",
@@ -235,7 +235,7 @@
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 81
+   "events": 77
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
@@ -243,7 +243,7 @@
   },
   {
    "name": "Tokyo Weekender",
-   "events": 9
+   "events": 5
   },
   {
    "name": "Toshima City events",
@@ -287,38 +287,6 @@
     "notes": "Hours: 4:30–10:30 PM\n\nNow in its 26th year, the Tama Center Illumination will dazzle with a 12-meter-tall tree, a Hello Kitty Balloon, animal topiaries and more.\n\nhttps://www.tokyoweekender.com/event/tama-center-illumination/"
    },
    "firstSeen": "2026-11-04T21:05:06Z"
-  },
-  {
-   "id": "1a197eaa59",
-   "series": "63125f03e3",
-   "title": "Odaiba Winter Illuminations 2026: TokyoBay Light Wish",
-   "start": "2026-11-20",
-   "end": "2026-12-31",
-   "startMinute": 1020,
-   "endMinute": 1320,
-   "dates": "Nov 20–Dec 31",
-   "time": "5–10 PM",
-   "place": "Odaiba",
-   "placeLines": "Odaiba",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "A free 40-meter tree of light in Symbol Promenade Park, plus Christmas displays at Odaiba’s malls and hotels.",
-   "url": "https://tokyocheapo.com/events/odaiba-illuminations/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/tokyobay-light-wish-dream-wish-tree-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Odaiba",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-11-20",
-    "end": "2027-01-01",
-    "notes": "Hours: 5–10 PM\n\nA free 40-meter tree of light in Symbol Promenade Park, plus Christmas displays at Odaiba’s malls and hotels.\n\nhttps://tokyocheapo.com/events/odaiba-illuminations/"
-   },
-   "firstSeen": "2026-11-18T19:27:00Z"
   },
   {
    "id": "d36efd1219",
@@ -452,36 +420,6 @@
    "changed": "2026-12-16T20:21:26Z"
   },
   {
-   "id": "5e3cd04b5f",
-   "series": "7e4ba8ae94",
-   "title": "Countdown Japan 26/27",
-   "start": "2026-12-26",
-   "end": "2026-12-31",
-   "dates": "Dec 26–31",
-   "place": "Makuhari Messe",
-   "placeLines": "Makuhari Messe",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "cost": "starting at ¥15000",
-   "free": false,
-   "summary": "Countdown Japan 26/27 is Japan's largest New Year's music festival with top performers like Candy Tune, Le Sserafim, Monaki and Enhypen.",
-   "description": "Countdown Japan 26/27 is Japan's largest New Year's music festival with top performers like Candy Tune, Le Sserafim, Monaki and Enhypen. On December 26, 27, 29 and 30: Doors open 9:30 a.m., Show ends 8:40 p.m. | On December 31: Doors open 12:30 p.m., Show ends 5:00 a.m. the following day | No...",
-   "url": "https://www.tokyoweekender.com/event/countdown-japan-2627/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/12/ogp.png",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Makuhari Messe, Tokyo",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-26",
-    "end": "2027-01-01",
-    "notes": "Countdown Japan 26/27 is Japan's largest New Year's music festival with top performers like Candy Tune, Le Sserafim, Monaki and Enhypen.\n\nhttps://www.tokyoweekender.com/event/countdown-japan-2627/"
-   },
-   "firstSeen": "2026-12-02T09:09:02Z"
-  },
-  {
    "id": "26f70f33a3",
    "series": "389c98421f",
    "title": "Tenku no Hatsumisora: New Year at Tokyo City View",
@@ -575,6 +513,31 @@
    "firstSeen": "2026-12-18T16:51:14Z"
   },
   {
+   "id": "c67e623468",
+   "series": "12fcad5023",
+   "title": "Oji Fox Parade (Kitsune no Gyoretsu)",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "dates": "Dec 31–Jan 1",
+   "region": "KITA",
+   "category": "COMMUNITY",
+   "url": "https://www.gotokyo.org/en/spot/ev107/index.html",
+   "image": "https://www.gotokyo.org/en/spot/ev107/images/ev041_gd10153_main_450.webp",
+   "imageCredit": "GO TOKYO",
+   "sources": [
+    "GO TOKYO"
+   ],
+   "calendar": {
+    "allDay": true,
+    "start": "2026-12-31",
+    "end": "2027-01-02",
+    "notes": "https://www.gotokyo.org/en/spot/ev107/index.html"
+   },
+   "firstSeen": "2026-11-04T21:05:06Z",
+   "revision": 3,
+   "changed": "2026-12-31T18:53:54Z"
+  },
+  {
    "id": "7cb89df243",
    "series": "a9b13dbf2f",
    "title": "REDCLIFF Countdown Drone Show 2027",
@@ -633,38 +596,6 @@
     "notes": "Hours: 6 PM–1 AM\n\nWatch 2025 drift away on the waves, and 2026 light up the skies in Yokosuka.\n\nhttps://tokyocheapo.com/events/yokosuka-countdown/"
    },
    "firstSeen": "2026-11-18T19:27:00Z"
-  },
-  {
-   "id": "2b13413459",
-   "series": "e34275fe1e",
-   "title": "Party the Playwright New Year Countdown",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 1130,
-   "dates": "Thu, Dec 31",
-   "time": "6:50 PM",
-   "place": "Blue Note Place",
-   "placeLines": "Blue Note Place",
-   "region": "SHIBUYA",
-   "category": "COMMUNITY",
-   "cost": "¥7000",
-   "free": false,
-   "summary": "The \"Playwright\" label, a sensation in Japanese jazz/instrumental music, is holding a showcase event at Blue Note Place for New Year's.",
-   "description": "The \"Playwright\" label, a sensation in Japanese jazz/instrumental music, is holding a showcase event at Blue Note Place for New Year's. Price is per person; A minimum of one order per person is required Doors open at 6:00 p.m. | Event ends at 2:00 a.m. the following day",
-   "url": "https://www.tokyoweekender.com/event/party-the-playwright-new-year-countdown/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2026/12/251231_02.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Blue Note Place, Tokyo",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T09:50:00Z",
-    "end": "2026-12-31T10:50:00Z",
-    "notes": "The \"Playwright\" label, a sensation in Japanese jazz/instrumental music, is holding a showcase event at Blue Note Place for New Year's.\n\nhttps://www.tokyoweekender.com/event/party-the-playwright-new-year-countdown/"
-   },
-   "firstSeen": "2026-12-08T00:36:54Z"
   },
   {
    "id": "221abe37fc",
@@ -732,139 +663,6 @@
    "firstSeen": "2026-12-16T05:06:22Z"
   },
   {
-   "id": "64fa585b76",
-   "series": "370f1732dc",
-   "title": "Liquidroom Presents New Year Festival 2027",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 1200,
-   "dates": "Thu, Dec 31",
-   "time": "8 PM",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "SEASONAL",
-   "cost": "¥7,000 (advance sales)",
-   "free": false,
-   "summary": "Join a good bash this New Year's Eve at Liquidroom, a well-known, popular live music venue in Shibuya.",
-   "url": "https://tokyocheapo.com/events/liquidroom-new-year/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/09/Melvins-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T11:00:00Z",
-    "end": "2026-12-31T12:00:00Z",
-    "notes": "Join a good bash this New Year's Eve at Liquidroom, a well-known, popular live music venue in Shibuya.\n\nhttps://tokyocheapo.com/events/liquidroom-new-year/"
-   },
-   "firstSeen": "2026-11-18T19:27:00Z"
-  },
-  {
-   "id": "44111988a5",
-   "series": "0941815382",
-   "title": "Or Countdown to 2027",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 1260,
-   "dates": "Thu, Dec 31",
-   "time": "9 PM",
-   "place": "Or Miyashita Park",
-   "placeLines": "Or Miyashita Park",
-   "region": "SHIBUYA",
-   "category": "COMMUNITY",
-   "cost": "starting at ¥3000",
-   "free": false,
-   "summary": "The Or nightclub New Year's celebration will have an energetic lineup of both domestic and international performers to ring in the new year.",
-   "description": "The Or nightclub New Year's celebration will have an energetic lineup of both domestic and international performers to ring in the new year. advance tickets: ¥3000 | regular admission: ¥3500 | admission until 11:00 p.m.: ¥3000",
-   "url": "https://www.tokyoweekender.com/event/or-presents-new-years-countdown/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/12/20261231_OR3F.jpg",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Or Miyashita Park, Tokyo",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T12:00:00Z",
-    "end": "2026-12-31T13:00:00Z",
-    "notes": "The Or nightclub New Year's celebration will have an energetic lineup of both domestic and international performers to ring in the new year.\n\nhttps://www.tokyoweekender.com/event/or-presents-new-years-countdown/"
-   },
-   "firstSeen": "2026-12-03T13:35:54Z"
-  },
-  {
-   "id": "cd009d085e",
-   "series": "c3208f3eba",
-   "title": "New Year’s Eve Bell-Ringing at Zojoji Temple",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 1290,
-   "endMinute": 1380,
-   "dates": "Thu, Dec 31",
-   "time": "9:30–11 PM",
-   "place": "Shiba",
-   "placeLines": "Shiba",
-   "region": "MINATO",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Hear the temple bell ring 108 times under Tokyo Tower, or pay to take a swing yourself.",
-   "description": "Hear the temple bell ring 108 times under Tokyo Tower, or pay to take a swing yourself. It's all over before midnight now.",
-   "url": "https://tokyocheapo.com/events/zojoji-new-years-eve-bell/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2015/11/zojoji-temple-tokyo-tower-AP-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shiba",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T12:30:00Z",
-    "end": "2026-12-31T14:00:00Z",
-    "notes": "Hear the temple bell ring 108 times under Tokyo Tower, or pay to take a swing yourself.\n\nhttps://tokyocheapo.com/events/zojoji-new-years-eve-bell/"
-   },
-   "firstSeen": "2026-11-26T20:17:43Z"
-  },
-  {
-   "id": "c67e623468",
-   "series": "12fcad5023",
-   "title": "Oji Fox Parade (Kitsune no Gyoretsu)",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "startMinute": 1380,
-   "endMinute": 90,
-   "dates": "Dec 31–Jan 1",
-   "time": "11 PM–1:30 AM",
-   "place": "Oji Inari Shrine",
-   "placeLines": "Oji Inari Shrine",
-   "region": "KITA",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "The Oji Fox Parade, a new year tradition, has over 300 participants in traditional costumes and fox masks, walking to Oji Inari Shrine.",
-   "description": "The Oji Fox Parade, a new year tradition, has over 300 participants in traditional costumes and fox masks, walking to Oji Inari Shrine. Participation requires prior registration and has a fee",
-   "url": "https://www.gotokyo.org/en/spot/ev107/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev107/images/ev041_gd10153_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO",
-    "Tokyo Weekender",
-    "Tokyo Cheapo"
-   ],
-   "map": "Oji Inari Shrine",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-31",
-    "end": "2027-01-02",
-    "notes": "Hours: 11 PM–1:30 AM\n\nThe Oji Fox Parade, a new year tradition, has over 300 participants in traditional costumes and fox masks, walking to Oji Inari Shrine.\n\nhttps://www.gotokyo.org/en/spot/ev107/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 2,
-   "changed": "2026-12-04T19:48:17Z"
-  },
-  {
    "id": "bf0f3e0a2e",
    "series": "20a57317c0",
    "title": "Hatsumode",
@@ -886,6 +684,36 @@
     "notes": "https://www.gotokyo.org/en/spot/ev110/index.html"
    },
    "firstSeen": "2026-12-01T00:09:57Z"
+  },
+  {
+   "id": "30140659e0",
+   "series": "fb8ce0c30b",
+   "title": "Komatsuna Gourmet Stamp Rally",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "dates": "Jan 1–31",
+   "place": "Participating shops across Edogawa City",
+   "placeLines": "Participating shops across Edogawa City",
+   "region": "EDOGAWA",
+   "category": "FOOD",
+   "cost": "Free",
+   "free": true,
+   "political": true,
+   "summary": "Visit local restaurants and shops featuring Edogawa's signature komatsuna greens to win prizes in a stamp rally.",
+   "url": "https://www.city.edogawa.tokyo.jp/event/komatsunastamp202627.html",
+   "image": "https://www.city.edogawa.tokyo.jp/images/75011/komatsunagourmeposter.png",
+   "imageCredit": "Edogawa City events",
+   "sources": [
+    "Edogawa City events"
+   ],
+   "map": "Participating shops across Edogawa City",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-01-01",
+    "end": "2027-02-01",
+    "notes": "Visit local restaurants and shops featuring Edogawa's signature komatsuna greens to win prizes in a stamp rally.\n\nhttps://www.city.edogawa.tokyo.jp/event/komatsunastamp202627.html"
+   },
+   "firstSeen": "2026-12-31T18:53:54Z"
   },
   {
    "id": "bc894d6659",
@@ -2878,6 +2706,37 @@
    "firstSeen": "2026-12-24T17:50:48Z"
   },
   {
+   "id": "f508f4ff86",
+   "series": "7a81dded5c",
+   "title": "Setsubun Meeting",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "startMinute": 900,
+   "endMinute": 960,
+   "dates": "Wed, Jan 27",
+   "time": "3–4 PM",
+   "place": "Momijigaoka Bunka Center, Fuchu",
+   "placeLines": "Momijigaoka Bunka Center, Fuchu\n2-1 Momijigaoka, Fuchu",
+   "region": "TAMA",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "kids": true,
+   "summary": "Children can enjoy picture-book readings, demon-mask coloring, and bean-throwing for Setsubun.",
+   "url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/momijigaoka/setubun_momiji.html",
+   "sources": [
+    "Fuchu City events"
+   ],
+   "map": "Momijigaoka Bunka Center, 2-1 Momijigaoka, Fuchu",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-27T06:00:00Z",
+    "end": "2027-01-27T07:00:00Z",
+    "notes": "Children can enjoy picture-book readings, demon-mask coloring, and bean-throwing for Setsubun.\n\nhttps://www.city.fuchu.tokyo.jp/bunka/bunkacenter/momijigaoka/setubun_momiji.html"
+   },
+   "firstSeen": "2026-12-31T18:53:54Z"
+  },
+  {
    "id": "d4982f8316",
    "series": "bce7405fc7",
    "title": "Daruma-ichi (Fair)",
@@ -3053,6 +2912,37 @@
    "firstSeen": "2026-12-01T00:09:57Z"
   },
   {
+   "id": "5d2f0eff63",
+   "series": "ea0f43659d",
+   "title": "Sumin Children's Festival",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "startMinute": 600,
+   "endMinute": 780,
+   "dates": "Sat, Jan 30",
+   "time": "10 AM–1 PM",
+   "place": "Sumiyoshi Cultural Center, Fuchu",
+   "placeLines": "Sumiyoshi Cultural Center, Fuchu\n1-61 Sumiyoshicho, Fuchu",
+   "region": "TAMA",
+   "category": "COMMUNITY",
+   "cost": "Free admission (some activities charged)",
+   "free": false,
+   "kids": true,
+   "summary": "Children can enjoy science experiments, games, puppet shows, and snack booths.",
+   "url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/sumiyoshi/suminnkodomomaturi.html",
+   "sources": [
+    "Fuchu City events"
+   ],
+   "map": "Sumiyoshi Cultural Center, 1-61 Sumiyoshicho, Fuchu",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-30T01:00:00Z",
+    "end": "2027-01-30T04:00:00Z",
+    "notes": "Children can enjoy science experiments, games, puppet shows, and snack booths.\n\nhttps://www.city.fuchu.tokyo.jp/bunka/bunkacenter/sumiyoshi/suminnkodomomaturi.html"
+   },
+   "firstSeen": "2026-12-31T18:53:54Z"
+  },
+  {
    "id": "3233080e69",
    "series": "6cb5bbf277",
    "title": "Tokyo Coffee Festival (Winter)",
@@ -3083,6 +2973,35 @@
     "notes": "Hours: 11 AM–5 PM\n\nGet your caffeine fix and then some.\n\nhttps://tokyocheapo.com/events/tokyo-coffee-festival/"
    },
    "firstSeen": "2026-11-06T18:07:45Z"
+  },
+  {
+   "id": "38a8aa32ff",
+   "series": "d9de34739d",
+   "title": "Setsubun Gathering",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "startMinute": 810,
+   "dates": "Sat, Jan 30",
+   "time": "1:30 PM",
+   "place": "Musashidai Cultural Center, Fuchu",
+   "placeLines": "Musashidai Cultural Center, Fuchu\n2-2 Musashidai, Fuchu",
+   "region": "TAMA",
+   "category": "CULTURAL",
+   "cost": "Free",
+   "free": true,
+   "summary": "Visitors can make ogre masks and participate in traditional bean-throwing festivities.",
+   "url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/setsubunnnotsudoimusashidai.html",
+   "sources": [
+    "Fuchu City events"
+   ],
+   "map": "Musashidai Cultural Center, 2-2 Musashidai, Fuchu",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-30T04:30:00Z",
+    "end": "2027-01-30T05:30:00Z",
+    "notes": "Visitors can make ogre masks and participate in traditional bean-throwing festivities.\n\nhttps://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/setsubunnnotsudoimusashidai.html"
+   },
+   "firstSeen": "2026-12-31T18:53:54Z"
   },
   {
    "id": "e29f3e25a1",
@@ -3591,6 +3510,36 @@
    "firstSeen": "2026-12-14T02:33:15Z"
   },
   {
+   "id": "ddfb992750",
+   "series": "70a2aa9ee3",
+   "title": "Machida Sunday Morning Market",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "startMinute": 450,
+   "endMinute": 490,
+   "dates": "Sun, Feb 7",
+   "time": "7:30–8:10 AM",
+   "place": "Welcia Machida Sakai-gawa Store Parking Lot",
+   "placeLines": "Welcia Machida Sakai-gawa Store Parking Lot\n2-10-1 Kiso-higashi, Machida",
+   "region": "TAMA",
+   "category": "FARMERS",
+   "cost": "Free",
+   "free": true,
+   "summary": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.",
+   "url": "https://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html",
+   "sources": [
+    "Machida City sightseeing events"
+   ],
+   "map": "Welcia Machida Sakai-gawa Store Parking Lot, 2-10-1 Kiso-higashi, Machida",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-06T22:30:00Z",
+    "end": "2027-02-06T23:10:00Z",
+    "notes": "Local farmers offer fresh vegetables, eggs, flowers, and regional sweets.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/asaichi.html"
+   },
+   "firstSeen": "2026-12-31T18:53:54Z"
+  },
+  {
    "id": "6f78763fdd",
    "series": "2874187612",
    "title": "MOTTAINAI Flea Market at Nakano Central Park",
@@ -3885,6 +3834,36 @@
     "notes": "Experience Tokunoshima-an island in Kagoshima Prefecture- without leaving Tokyo.\n\nhttps://tokyocheapo.com/events/tokunoshima/"
    },
    "firstSeen": "2026-12-16T05:06:22Z"
+  },
+  {
+   "id": "bc12d0c9f7",
+   "series": "a2e068e555",
+   "title": "Machi-Vege Market",
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "startMinute": 660,
+   "endMinute": 765,
+   "dates": "Mon, Feb 15",
+   "time": "11 AM–12:45 PM",
+   "place": "Machida City Hall Front Entrance",
+   "placeLines": "Machida City Hall Front Entrance\n2-2-22 Morino, Machida",
+   "region": "TAMA",
+   "category": "FARMERS",
+   "cost": "Free",
+   "free": true,
+   "summary": "Certified local farmers sell freshly harvested vegetables directly to consumers.",
+   "url": "https://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/machibejiiti.html",
+   "sources": [
+    "Machida City sightseeing events"
+   ],
+   "map": "Machida City Hall Front Entrance, 2-2-22 Morino, Machida",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-02-15T02:00:00Z",
+    "end": "2027-02-15T03:45:00Z",
+    "notes": "Certified local farmers sell freshly harvested vegetables directly to consumers.\n\nhttps://www.city.machida.tokyo.jp/kanko/sangyo/nougyo/event/machibejiiti.html"
+   },
+   "firstSeen": "2026-12-31T18:53:54Z"
   },
   {
    "id": "7d6cf879b4",
