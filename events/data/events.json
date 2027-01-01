@@ -3,10 +3,10 @@
  "app": "Tokyo Happenings",
  "area": "Tokyo",
  "zone": "Asia/Tokyo",
- "generatedAt": "2026-12-31T18:53:54Z",
+ "generatedAt": "2027-01-01T18:55:59Z",
  "since": "2026-11-04T21:05:06Z",
- "from": "2027-01-01",
- "until": "2027-03-26",
+ "from": "2027-01-02",
+ "until": "2027-03-27",
  "regions": [
   {
    "id": "ADACHI",
@@ -207,7 +207,7 @@
   },
   {
    "name": "GO TOKYO",
-   "events": 11
+   "events": 9
   },
   {
    "name": "Kita City events",
@@ -231,19 +231,19 @@
   },
   {
    "name": "Taito City events",
-   "events": 4
+   "events": 5
   },
   {
    "name": "Tokyo Cheapo",
-   "events": 77
+   "events": 71
   },
   {
    "name": "Tokyo Recycle Movement flea markets",
-   "events": 25
+   "events": 26
   },
   {
    "name": "Tokyo Weekender",
-   "events": 5
+   "events": 4
   },
   {
    "name": "Toshima City events",
@@ -513,156 +513,6 @@
    "firstSeen": "2026-12-18T16:51:14Z"
   },
   {
-   "id": "c67e623468",
-   "series": "12fcad5023",
-   "title": "Oji Fox Parade (Kitsune no Gyoretsu)",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "dates": "Dec 31–Jan 1",
-   "region": "KITA",
-   "category": "COMMUNITY",
-   "url": "https://www.gotokyo.org/en/spot/ev107/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev107/images/ev041_gd10153_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-31",
-    "end": "2027-01-02",
-    "notes": "https://www.gotokyo.org/en/spot/ev107/index.html"
-   },
-   "firstSeen": "2026-11-04T21:05:06Z",
-   "revision": 3,
-   "changed": "2026-12-31T18:53:54Z"
-  },
-  {
-   "id": "7cb89df243",
-   "series": "a9b13dbf2f",
-   "title": "REDCLIFF Countdown Drone Show 2027",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "dates": "Dec 31–Jan 1",
-   "place": "Chiba",
-   "placeLines": "Chiba",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "free": false,
-   "summary": "2,027 drones and a midnight countdown over a Chiba racetrack.",
-   "url": "https://tokyocheapo.com/events/redcliff-countdown-drone-show-funabashi/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/redcliff-drone-show-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Chiba",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-31",
-    "end": "2027-01-02",
-    "notes": "2,027 drones and a midnight countdown over a Chiba racetrack.\n\nhttps://tokyocheapo.com/events/redcliff-countdown-drone-show-funabashi/"
-   },
-   "firstSeen": "2026-12-15T08:47:18Z"
-  },
-  {
-   "id": "d3e10e780d",
-   "series": "a9539d9b11",
-   "title": "Yokosuka Countdown",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "startMinute": 1080,
-   "endMinute": 60,
-   "dates": "Dec 31–Jan 1",
-   "time": "6 PM–1 AM",
-   "place": "Yokosuka",
-   "placeLines": "Yokosuka",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Watch 2025 drift away on the waves, and 2026 light up the skies in Yokosuka.",
-   "url": "https://tokyocheapo.com/events/yokosuka-countdown/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2024/08/GettyImages-2154698917-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Yokosuka",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-31",
-    "end": "2027-01-02",
-    "notes": "Hours: 6 PM–1 AM\n\nWatch 2025 drift away on the waves, and 2026 light up the skies in Yokosuka.\n\nhttps://tokyocheapo.com/events/yokosuka-countdown/"
-   },
-   "firstSeen": "2026-11-18T19:27:00Z"
-  },
-  {
-   "id": "221abe37fc",
-   "series": "c94a18d3ec",
-   "title": "Hanayashiki Countdown 2026/27",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "startMinute": 1140,
-   "endMinute": 120,
-   "dates": "Dec 31–Jan 1",
-   "time": "7 PM–2 AM",
-   "place": "Asakusa",
-   "placeLines": "Asakusa",
-   "region": "TAITO",
-   "category": "SEASONAL",
-   "cost": "¥4,500 (advance sales)",
-   "free": false,
-   "summary": "Looking for a New Year's Eve celebration that all the family can enjoy?",
-   "description": "Looking for a New Year's Eve celebration that all the family can enjoy? Come and join the countdown event taking place at the oldest amusement park in Japan.",
-   "url": "https://tokyocheapo.com/events/hanayashiki-countdown/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2023/12/GettyImages-475032500-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Asakusa",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-31",
-    "end": "2027-01-02",
-    "notes": "Hours: 7 PM–2 AM\n\nLooking for a New Year's Eve celebration that all the family can enjoy?\n\nhttps://tokyocheapo.com/events/hanayashiki-countdown/"
-   },
-   "firstSeen": "2026-11-24T21:23:02Z"
-  },
-  {
-   "id": "38c4d22e93",
-   "series": "2e091f135d",
-   "title": "Taitori Countdown 2026–2027",
-   "start": "2026-12-31",
-   "end": "2027-01-01",
-   "startMinute": 1170,
-   "endMinute": 150,
-   "dates": "Dec 31–Jan 1",
-   "time": "7:30 PM–2:30 AM",
-   "place": "Chiba",
-   "placeLines": "Chiba",
-   "region": "FARTHER",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Count down to 2027 at a free community New Year's Eve event in Inzai, Chiba.",
-   "url": "https://tokyocheapo.com/events/taitori-countdown/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-16-at-12.09.43-362x193.png",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Chiba",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-31",
-    "end": "2027-01-02",
-    "notes": "Hours: 7:30 PM–2:30 AM\n\nCount down to 2027 at a free community New Year's Eve event in Inzai, Chiba.\n\nhttps://tokyocheapo.com/events/taitori-countdown/"
-   },
-   "firstSeen": "2026-12-16T05:06:22Z"
-  },
-  {
    "id": "bf0f3e0a2e",
    "series": "20a57317c0",
    "title": "Hatsumode",
@@ -714,93 +564,6 @@
     "notes": "Visit local restaurants and shops featuring Edogawa's signature komatsuna greens to win prizes in a stamp rally.\n\nhttps://www.city.edogawa.tokyo.jp/event/komatsunastamp202627.html"
    },
    "firstSeen": "2026-12-31T18:53:54Z"
-  },
-  {
-   "id": "bc894d6659",
-   "series": "631e20e4aa",
-   "title": "Mt. Takao Light-Welcoming Festival",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "dates": "Fri, Jan 1",
-   "region": "TAMA",
-   "category": "COMMUNITY",
-   "url": "https://www.gotokyo.org/en/spot/ev182/index.html",
-   "image": "https://www.gotokyo.org/en/spot/ev182/images/ev182_gd10159_main_450.webp",
-   "imageCredit": "GO TOKYO",
-   "sources": [
-    "GO TOKYO"
-   ],
-   "calendar": {
-    "allDay": true,
-    "start": "2027-01-01",
-    "end": "2027-01-02",
-    "notes": "https://www.gotokyo.org/en/spot/ev182/index.html"
-   },
-   "firstSeen": "2026-12-01T00:09:57Z"
-  },
-  {
-   "id": "c7adfcf224",
-   "series": "8c00cee159",
-   "title": "Shibuya Sky First Sunrise and New Year Blessing",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "startMinute": 330,
-   "endMinute": 510,
-   "dates": "Fri, Jan 1",
-   "time": "5:30–8:30 AM",
-   "place": "Shibuya",
-   "placeLines": "Shibuya",
-   "region": "SHIBUYA",
-   "category": "COMMUNITY",
-   "cost": "¥8,200 (advance sales)",
-   "free": false,
-   "summary": "Greet 2027 from Shibuya's open-air roof, with a shrine blessing just after sunrise.",
-   "url": "https://tokyocheapo.com/events/shibuya-sky-first-sunrise/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/shibuya-sky-first-sunrise-roof-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Shibuya",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T20:30:00Z",
-    "end": "2026-12-31T23:30:00Z",
-    "notes": "Greet 2027 from Shibuya's open-air roof, with a shrine blessing just after sunrise.\n\nhttps://tokyocheapo.com/events/shibuya-sky-first-sunrise/"
-   },
-   "firstSeen": "2026-11-25T20:32:05Z"
-  },
-  {
-   "id": "3225e53fcf",
-   "series": "c0c470fa8f",
-   "title": "Tokyo Skytree First Sunrise Special Opening",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "startMinute": 330,
-   "endMinute": 450,
-   "dates": "Fri, Jan 1",
-   "time": "5:30–7:30 AM",
-   "place": "Oshiage",
-   "placeLines": "Oshiage",
-   "region": "SUMIDA",
-   "category": "COMMUNITY",
-   "cost": "¥11,000 (advance sales)",
-   "free": false,
-   "summary": "Watch the first sunrise of the year from 450 meters up, if the lottery picks you.",
-   "url": "https://tokyocheapo.com/events/tokyo-skytree-first-sunrise/",
-   "image": "https://cdn.cheapoguides.com/wp-content/uploads/sites/2/2026/11/tokyo-skytree-first-sunrise-tembo-deck-362x193.jpg",
-   "imageCredit": "Tokyo Cheapo",
-   "sources": [
-    "Tokyo Cheapo"
-   ],
-   "map": "Oshiage",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T20:30:00Z",
-    "end": "2026-12-31T22:30:00Z",
-    "notes": "Watch the first sunrise of the year from 450 meters up, if the lottery picks you.\n\nhttps://tokyocheapo.com/events/tokyo-skytree-first-sunrise/"
-   },
-   "firstSeen": "2026-12-02T09:09:02Z"
   },
   {
    "id": "b537216717",
@@ -865,38 +628,6 @@
     "notes": "Hours: 11 AM–6 PM\n\nOutdoor kotatsu, lion dances, sumo, and lucky bags over the first four days of the year.\n\nhttps://tokyocheapo.com/events/tokyo-dome-city-new-year/"
    },
    "firstSeen": "2026-12-18T16:51:14Z"
-  },
-  {
-   "id": "0340247250",
-   "series": "96a31afb0b",
-   "title": "New Year Sunrise at Yokohama Marine Tower",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "startMinute": 1080,
-   "endMinute": 1200,
-   "dates": "Fri, Jan 1",
-   "time": "6–8 PM",
-   "place": "Yokohama Marine Tower",
-   "placeLines": "Yokohama Marine Tower",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "free": false,
-   "summary": "Celebrate the new year 100 meters aboveground at the Yokohama Marine Tower and enjoy the first sunrise of the year from the observation deck.",
-   "description": "Celebrate the new year 100 meters aboveground at the Yokohama Marine Tower and enjoy the first sunrise of the year from the observation deck. admission ends at 23:55, venue closes at 1:00",
-   "url": "https://www.tokyoweekender.com/event/new-year-sunrise-at-yokohama-marine-tower/",
-   "image": "https://www.tokyoweekender.com/wp-content/uploads/2025/12/u.webp",
-   "imageCredit": "Tokyo Weekender",
-   "sources": [
-    "Tokyo Weekender"
-   ],
-   "map": "Yokohama Marine Tower, Tokyo",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-01T09:00:00Z",
-    "end": "2027-01-01T11:00:00Z",
-    "notes": "Celebrate the new year 100 meters aboveground at the Yokohama Marine Tower and enjoy the first sunrise of the year from the observation deck.\n\nhttps://www.tokyoweekender.com/event/new-year-sunrise-at-yokohama-marine-tower/"
-   },
-   "firstSeen": "2026-12-24T17:50:48Z"
   },
   {
    "id": "96816007d1",
@@ -4711,6 +4442,60 @@
     "notes": "https://trx.jp/en/schejule"
    },
    "firstSeen": "2026-12-29T18:57:08Z"
+  },
+  {
+   "id": "99bb2513a0",
+   "series": "4d79464ba6",
+   "title": "Ohi Racecourse Tokyo City Flea Market",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "dates": "Sat, Mar 27",
+   "place": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "placeLines": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "region": "SHINAGAWA",
+   "category": "NIGHT_MARKET",
+   "url": "https://trx.jp/en/schejule",
+   "sources": [
+    "Tokyo Recycle Movement flea markets"
+   ],
+   "map": "Ohi Racecourse Tokyo City Flea Market, Shinagawa Ward",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-27",
+    "end": "2027-03-28",
+    "notes": "https://trx.jp/en/schejule"
+   },
+   "firstSeen": "2027-01-01T18:55:59Z"
+  },
+  {
+   "id": "464a308eb3",
+   "series": "31f9555023",
+   "title": "Sakurabashi Flower Festival",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "startMinute": 630,
+   "endMinute": 1020,
+   "dates": "Mar 27–28",
+   "time": "10:30 AM–5 PM",
+   "place": "Sumida Park Sanyabori Plaza, Taito",
+   "placeLines": "Sumida Park Sanyabori Plaza, Taito\n7-1 Asakusa, Taito",
+   "region": "TAITO",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Enjoy stage performances by local children and groups, food booths, and a lottery draw.",
+   "url": "https://www.city.taito.lg.jp/event/kanko/39_sakurabashi_fes.html",
+   "sources": [
+    "Taito City events"
+   ],
+   "map": "Sumida Park Sanyabori Plaza, 7-1 Asakusa, Taito",
+   "calendar": {
+    "allDay": true,
+    "start": "2027-03-27",
+    "end": "2027-03-29",
+    "notes": "Hours: 10:30 AM–5 PM\n\nEnjoy stage performances by local children and groups, food booths, and a lottery draw.\n\nhttps://www.city.taito.lg.jp/event/kanko/39_sakurabashi_fes.html"
+   },
+   "firstSeen": "2027-01-01T18:55:59Z"
   },
   {
    "id": "120883b190",
